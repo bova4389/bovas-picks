@@ -1592,5 +1592,21 @@
   "totalBookCount": 8,
   "bucket": 0,
   "fetchedAt": "2026-11-28T10:35:03.378652+00:00"
+ },
+ {
+  "id": "c64ceba13ede564e8658693e3171e7f9",
+  "commenceTime": "2026-11-29T21:05:00Z",
+  "home": "Los Angeles Chargers",
+  "away": "New England Patriots",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.432,
+  "rawAwayProb": 0.6083,
+  "homeWinProb": 0.4152,
+  "awayWinProb": 0.5848,
+  "vig": 0.0403,
+  "total": 35.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-11-28T18:58:54.253786+00:00"
  }
 ]
