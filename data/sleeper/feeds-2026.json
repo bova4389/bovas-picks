@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-11-28T21:52:19.802Z",
+ "generated": "2026-11-29T21:55:29.414Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
@@ -337,17 +337,32 @@
      "complete": false
     },
     "12": {
-     "entrants": 1,
-     "distinctTeams": 1,
+     "entrants": 4,
+     "distinctTeams": 4,
      "picks": [
       {
        "team": "DAL",
        "count": 1,
-       "pct": 100
+       "pct": 25
+      },
+      {
+       "team": "JAC",
+       "count": 1,
+       "pct": 25
+      },
+      {
+       "team": "MIN",
+       "count": 1,
+       "pct": 25
+      },
+      {
+       "team": "NYG",
+       "count": 1,
+       "pct": 25
       }
      ],
      "submitted": 4,
-     "revealed": 1,
+     "revealed": 4,
      "expected": 20,
      "complete": false
     }
@@ -424,7 +439,8 @@
       "8": "WAS",
       "9": "SEA",
       "10": "LAR",
-      "11": "BUF"
+      "11": "BUF",
+      "12": "JAC"
      },
      "problems": [],
      "alive": true,
@@ -439,7 +455,8 @@
       "WAS",
       "SEA",
       "LAR",
-      "BUF"
+      "BUF",
+      "JAC"
      ]
     },
     {
@@ -655,7 +672,8 @@
       "8": "CIN",
       "9": "KC",
       "10": "JAC",
-      "11": "BUF"
+      "11": "BUF",
+      "12": "MIN"
      },
      "problems": [],
      "alive": true,
@@ -670,7 +688,8 @@
       "CIN",
       "KC",
       "JAC",
-      "BUF"
+      "BUF",
+      "MIN"
      ]
     },
     {
@@ -713,7 +732,8 @@
       "8": "NE",
       "9": "SEA",
       "10": "LAR",
-      "11": "DAL"
+      "11": "DAL",
+      "12": "NYG"
      },
      "problems": [],
      "alive": true,
@@ -728,7 +748,8 @@
       "NE",
       "SEA",
       "LAR",
-      "DAL"
+      "DAL",
+      "NYG"
      ]
     },
     {
@@ -843,7 +864,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1795902739664,
+   "fetchedAt": 1795989329299,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -1697,12 +1718,40 @@
     "12": {
      "rows": [
       {
+       "team": "CIN",
+       "count": 18
+      },
+      {
+       "team": "JAC",
+       "count": 18
+      },
+      {
        "team": "DAL",
+       "count": 17
+      },
+      {
+       "team": "MIN",
        "count": 17
       },
       {
        "team": "DEN",
        "count": 15
+      },
+      {
+       "team": "WAS",
+       "count": 15
+      },
+      {
+       "team": "NYG",
+       "count": 14
+      },
+      {
+       "team": "HOU",
+       "count": 13
+      },
+      {
+       "team": "NE",
+       "count": 4
       },
       {
        "team": "CHI",
@@ -1713,13 +1762,25 @@
        "count": 1
       },
       {
+       "team": "LAC",
+       "count": 1
+      },
+      {
        "team": "LAR",
+       "count": 1
+      },
+      {
+       "team": "NYJ",
+       "count": 1
+      },
+      {
+       "team": "SF",
        "count": 1
       }
      ],
      "submitted": 144,
-     "revealed": 36,
-     "locked": 108,
+     "revealed": 138,
+     "locked": 6,
      "entrants": 18
     }
    },
@@ -1841,8 +1902,14 @@
        "CIN"
       ],
       "12": [
+       "WAS",
+       "CIN",
        "DAL",
-       "DEN"
+       "HOU",
+       "JAC",
+       "MIN",
+       "DEN",
+       "LAC"
       ]
      },
      "tiebreakers": {
@@ -2013,7 +2080,13 @@
        "CIN"
       ],
       "12": [
+       "WAS",
+       "CIN",
        "DAL",
+       "HOU",
+       "NYG",
+       "JAC",
+       "MIN",
        "DEN"
       ]
      },
@@ -2182,8 +2255,14 @@
        "CIN"
       ],
       "12": [
+       "WAS",
+       "CIN",
        "DAL",
-       "DEN"
+       "NYG",
+       "JAC",
+       "MIN",
+       "DEN",
+       "NE"
       ]
      },
      "tiebreakers": {
@@ -2361,7 +2440,13 @@
        "CIN"
       ],
       "12": [
+       "WAS",
+       "CIN",
        "DAL",
+       "HOU",
+       "NYG",
+       "JAC",
+       "MIN",
        "DEN"
       ]
      },
@@ -2537,8 +2622,12 @@
        "CIN"
       ],
       "12": [
+       "WAS",
+       "CIN",
        "DAL",
        "CHI",
+       "JAC",
+       "MIN",
        "DEN"
       ]
      },
@@ -2717,7 +2806,13 @@
        "CIN"
       ],
       "12": [
+       "WAS",
+       "CIN",
        "DAL",
+       "NYG",
+       "JAC",
+       "NYJ",
+       "MIN",
        "DEN"
       ]
      },
@@ -2896,8 +2991,13 @@
        "SF"
       ],
       "12": [
+       "WAS",
        "KC",
+       "CIN",
        "DAL",
+       "HOU",
+       "NYG",
+       "JAC",
        "DEN"
       ]
      },
@@ -3075,7 +3175,12 @@
        "CIN"
       ],
       "12": [
+       "CIN",
        "DAL",
+       "HOU",
+       "NYG",
+       "JAC",
+       "MIN",
        "DEN"
       ]
      },
@@ -3244,8 +3349,14 @@
        "JAC"
       ],
       "12": [
+       "WAS",
+       "CIN",
        "DAL",
-       "DEN"
+       "NYG",
+       "JAC",
+       "MIN",
+       "DEN",
+       "SF"
       ]
      },
      "tiebreakers": {
@@ -3375,7 +3486,13 @@
        "CIN"
       ],
       "12": [
+       "WAS",
+       "CIN",
        "DAL",
+       "HOU",
+       "NYG",
+       "JAC",
+       "MIN",
        "DEN"
       ]
      },
@@ -3551,8 +3668,13 @@
        "CIN"
       ],
       "12": [
+       "CIN",
        "DAL",
-       "DEN"
+       "NYG",
+       "JAC",
+       "MIN",
+       "DEN",
+       "NE"
       ]
      },
      "tiebreakers": {
@@ -3693,7 +3815,13 @@
        "SF"
       ],
       "12": [
+       "WAS",
+       "CIN",
        "DAL",
+       "HOU",
+       "NYG",
+       "JAC",
+       "MIN",
        "DEN"
       ]
      },
@@ -3867,8 +3995,14 @@
        "CIN"
       ],
       "12": [
+       "WAS",
+       "CIN",
        "DAL",
-       "CHI"
+       "CHI",
+       "HOU",
+       "NYG",
+       "JAC",
+       "MIN"
       ]
      },
      "tiebreakers": {
@@ -4031,7 +4165,13 @@
        "CIN"
       ],
       "12": [
-       "DAL"
+       "WAS",
+       "CIN",
+       "DAL",
+       "HOU",
+       "NYG",
+       "JAC",
+       "MIN"
       ]
      },
      "tiebreakers": {
@@ -4209,7 +4349,13 @@
        "CIN"
       ],
       "12": [
-       "DAL"
+       "WAS",
+       "CIN",
+       "DAL",
+       "HOU",
+       "NYG",
+       "JAC",
+       "MIN"
       ]
      },
      "tiebreakers": {
@@ -4387,8 +4533,14 @@
        "CIN"
       ],
       "12": [
+       "CIN",
        "DAL",
-       "DEN"
+       "HOU",
+       "NYG",
+       "JAC",
+       "MIN",
+       "DEN",
+       "NE"
       ]
      },
      "tiebreakers": {
@@ -4566,6 +4718,11 @@
        "CIN"
       ],
       "12": [
+       "WAS",
+       "CIN",
+       "HOU",
+       "JAC",
+       "MIN",
        "DEN",
        "LAR"
       ]
@@ -4740,8 +4897,14 @@
        "CIN"
       ],
       "12": [
+       "WAS",
+       "CIN",
        "DAL",
-       "DEN"
+       "HOU",
+       "JAC",
+       "MIN",
+       "DEN",
+       "NE"
       ]
      },
      "tiebreakers": {
@@ -4806,7 +4969,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1795902739799,
+   "fetchedAt": 1795989329413,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
