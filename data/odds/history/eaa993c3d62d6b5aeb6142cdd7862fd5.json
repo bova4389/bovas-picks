@@ -1876,5 +1876,21 @@
   "totalBookCount": 8,
   "bucket": 0,
   "fetchedAt": "2026-11-29T01:22:07.933853+00:00"
+ },
+ {
+  "id": "eaa993c3d62d6b5aeb6142cdd7862fd5",
+  "commenceTime": "2026-11-30T01:20:00Z",
+  "home": "Cleveland Browns",
+  "away": "Las Vegas Raiders",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.7144,
+  "rawAwayProb": 0.3262,
+  "homeWinProb": 0.6865,
+  "awayWinProb": 0.3135,
+  "vig": 0.0406,
+  "total": 38.0,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-11-29T21:45:48.413539+00:00"
  }
 ]
