@@ -1860,5 +1860,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-11-28T18:58:54.253786+00:00"
+ },
+ {
+  "id": "5ea0e3ea5944b0ad5169f21c0787b331",
+  "commenceTime": "2026-11-29T18:00:00Z",
+  "home": "Miami Dolphins",
+  "away": "New York Jets",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.3281,
+  "rawAwayProb": 0.7154,
+  "homeWinProb": 0.3144,
+  "awayWinProb": 0.6856,
+  "vig": 0.0435,
+  "total": 40.0,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-11-29T01:22:07.933853+00:00"
  }
 ]

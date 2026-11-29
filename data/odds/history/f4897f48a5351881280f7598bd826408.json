@@ -1652,5 +1652,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-11-28T18:58:54.253786+00:00"
+ },
+ {
+  "id": "f4897f48a5351881280f7598bd826408",
+  "commenceTime": "2026-12-06T21:05:00Z",
+  "home": "Arizona Cardinals",
+  "away": "Philadelphia Eagles",
+  "bookmakerCount": 4,
+  "rawHomeProb": 0.4103,
+  "rawAwayProb": 0.6342,
+  "homeWinProb": 0.3928,
+  "awayWinProb": 0.6072,
+  "vig": 0.0446,
+  "total": 37.5,
+  "totalBookCount": 7,
+  "bucket": 1,
+  "fetchedAt": "2026-11-29T01:22:07.933853+00:00"
  }
 ]

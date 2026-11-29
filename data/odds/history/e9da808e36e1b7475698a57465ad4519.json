@@ -1844,5 +1844,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-11-28T18:58:54.253786+00:00"
+ },
+ {
+  "id": "e9da808e36e1b7475698a57465ad4519",
+  "commenceTime": "2026-11-29T18:00:00Z",
+  "home": "Indianapolis Colts",
+  "away": "New York Giants",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.3197,
+  "rawAwayProb": 0.7221,
+  "homeWinProb": 0.3068,
+  "awayWinProb": 0.6932,
+  "vig": 0.0418,
+  "total": 41.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-11-29T01:22:07.933853+00:00"
  }
 ]

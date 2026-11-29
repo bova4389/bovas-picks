@@ -1636,5 +1636,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-11-28T18:58:54.253786+00:00"
+ },
+ {
+  "id": "c94419ba8fb818fc36a5b21b526aab75",
+  "commenceTime": "2026-12-06T18:00:00Z",
+  "home": "Atlanta Falcons",
+  "away": "Detroit Lions",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.3709,
+  "rawAwayProb": 0.6706,
+  "homeWinProb": 0.3561,
+  "awayWinProb": 0.6439,
+  "vig": 0.0416,
+  "total": 50.5,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-11-29T01:22:07.933853+00:00"
  }
 ]

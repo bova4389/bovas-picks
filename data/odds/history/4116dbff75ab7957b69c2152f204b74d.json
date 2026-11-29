@@ -1400,5 +1400,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-11-28T18:58:54.253786+00:00"
+ },
+ {
+  "id": "4116dbff75ab7957b69c2152f204b74d",
+  "commenceTime": "2026-12-06T21:25:00Z",
+  "home": "New England Patriots",
+  "away": "Buffalo Bills",
+  "bookmakerCount": 4,
+  "rawHomeProb": 0.1486,
+  "rawAwayProb": 0.8951,
+  "homeWinProb": 0.1424,
+  "awayWinProb": 0.8576,
+  "vig": 0.0437,
+  "total": 44.5,
+  "totalBookCount": 7,
+  "bucket": 1,
+  "fetchedAt": "2026-11-29T01:22:07.933853+00:00"
  }
 ]

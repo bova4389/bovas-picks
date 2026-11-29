@@ -1668,5 +1668,21 @@
   "totalBookCount": 7,
   "bucket": 1,
   "fetchedAt": "2026-11-28T18:58:54.253786+00:00"
+ },
+ {
+  "id": "ae3429e95ee704c7fd001cade20072d0",
+  "commenceTime": "2026-12-06T18:00:00Z",
+  "home": "Tennessee Titans",
+  "away": "Washington Commanders",
+  "bookmakerCount": 4,
+  "rawHomeProb": 0.3535,
+  "rawAwayProb": 0.693,
+  "homeWinProb": 0.3378,
+  "awayWinProb": 0.6622,
+  "vig": 0.0464,
+  "total": 47.5,
+  "totalBookCount": 7,
+  "bucket": 1,
+  "fetchedAt": "2026-11-29T01:22:07.933853+00:00"
  }
 ]
