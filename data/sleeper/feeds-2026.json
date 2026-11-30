@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-11-29T21:55:29.414Z",
+ "generated": "2026-11-30T04:28:58.645Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
@@ -864,7 +864,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1795989329299,
+   "fetchedAt": 1796012938477,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -1750,6 +1750,10 @@
        "count": 13
       },
       {
+       "team": "CLE",
+       "count": 4
+      },
+      {
        "team": "NE",
        "count": 4
       },
@@ -1770,6 +1774,10 @@
        "count": 1
       },
       {
+       "team": "LV",
+       "count": 1
+      },
+      {
        "team": "NYJ",
        "count": 1
       },
@@ -1779,8 +1787,8 @@
       }
      ],
      "submitted": 144,
-     "revealed": 138,
-     "locked": 6,
+     "revealed": 143,
+     "locked": 1,
      "entrants": 18
     }
    },
@@ -2624,6 +2632,7 @@
       "12": [
        "WAS",
        "CIN",
+       "LV",
        "DAL",
        "CHI",
        "JAC",
@@ -3176,6 +3185,7 @@
       ],
       "12": [
        "CIN",
+       "CLE",
        "DAL",
        "HOU",
        "NYG",
@@ -3669,6 +3679,7 @@
       ],
       "12": [
        "CIN",
+       "CLE",
        "DAL",
        "NYG",
        "JAC",
@@ -4167,6 +4178,7 @@
       "12": [
        "WAS",
        "CIN",
+       "CLE",
        "DAL",
        "HOU",
        "NYG",
@@ -4351,6 +4363,7 @@
       "12": [
        "WAS",
        "CIN",
+       "CLE",
        "DAL",
        "HOU",
        "NYG",
@@ -4969,7 +4982,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1795989329413,
+   "fetchedAt": 1796012938643,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
