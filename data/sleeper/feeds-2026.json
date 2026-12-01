@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-11-30T04:28:58.645Z",
+ "generated": "2026-12-01T05:02:16.924Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
@@ -864,7 +864,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1796012938477,
+   "fetchedAt": 1796101336571,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -1784,11 +1784,15 @@
       {
        "team": "SF",
        "count": 1
+      },
+      {
+       "team": "TB",
+       "count": 1
       }
      ],
      "submitted": 144,
-     "revealed": 143,
-     "locked": 1,
+     "revealed": 144,
+     "locked": 0,
      "entrants": 18
     }
    },
@@ -1975,6 +1979,11 @@
        "guess": 61,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 51,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -2328,6 +2337,11 @@
        "guess": 58,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 48,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -2513,6 +2527,11 @@
        "guess": 54,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 37,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -2695,6 +2714,11 @@
        "guess": 47,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 33,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -2880,6 +2904,11 @@
        "guess": 52,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 48,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -3065,6 +3094,11 @@
        "guess": 53,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 45,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -3239,6 +3273,11 @@
        "guess": 53,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 48,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -3379,6 +3418,11 @@
        "guess": 32,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 35,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -3561,6 +3605,11 @@
        "guess": 48,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 44,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -3886,6 +3935,11 @@
        "guess": 52,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 44,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -4241,6 +4295,11 @@
        "guess": 42,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 42,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -4426,6 +4485,11 @@
        "guess": 55,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 41,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -4611,6 +4675,11 @@
        "guess": 48,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 44,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -4737,7 +4806,8 @@
        "JAC",
        "MIN",
        "DEN",
-       "LAR"
+       "LAR",
+       "TB"
       ]
      },
      "tiebreakers": {
@@ -4790,6 +4860,11 @@
        "guess": 57,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 44,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     },
@@ -4975,6 +5050,11 @@
        "guess": 63,
        "away": "CIN",
        "home": "WAS"
+      },
+      "12": {
+       "guess": 38,
+       "away": "CAR",
+       "home": "TB"
       }
      }
     }
@@ -4982,7 +5062,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1796012938643,
+   "fetchedAt": 1796101336922,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
