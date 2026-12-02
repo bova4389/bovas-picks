@@ -1,0 +1,2788 @@
+{
+ "year": 2026,
+ "week": 12,
+ "source": "espn",
+ "complete": true,
+ "gamesScored": 16,
+ "gamesFinal": 16,
+ "pending": [],
+ "ties": [],
+ "tiebreakerTotal": 58,
+ "answerKey": {
+  "1": {
+   "winner": "Rams",
+   "number": 2,
+   "score": "13-26"
+  },
+  "3": {
+   "winner": "Bears",
+   "number": 3,
+   "score": "39-35"
+  },
+  "5": {
+   "winner": "Eagles",
+   "number": 5,
+   "score": "39-38"
+  },
+  "7": {
+   "winner": "Bills",
+   "number": 8,
+   "score": "10-13"
+  },
+  "9": {
+   "winner": "Steelers",
+   "number": 10,
+   "score": "5-27"
+  },
+  "11": {
+   "winner": "Bengals",
+   "number": 12,
+   "score": "9-19"
+  },
+  "13": {
+   "winner": "Raiders",
+   "number": 13,
+   "score": "16-13"
+  },
+  "15": {
+   "winner": "Texans",
+   "number": 16,
+   "score": "23-26"
+  },
+  "17": {
+   "winner": "Giants",
+   "number": 17,
+   "score": "34-30"
+  },
+  "19": {
+   "winner": "Jets",
+   "number": 19,
+   "score": "23-12"
+  },
+  "21": {
+   "winner": "Vikings",
+   "number": 22,
+   "score": "14-28"
+  },
+  "23": {
+   "winner": "Jaguars",
+   "number": 24,
+   "score": "20-37"
+  },
+  "25": {
+   "winner": "Commanders",
+   "number": 25,
+   "score": "27-17"
+  },
+  "27": {
+   "winner": "49ers",
+   "number": 28,
+   "score": "17-20"
+  },
+  "29": {
+   "winner": "Patriots",
+   "number": 29,
+   "score": "35-10"
+  },
+  "31": {
+   "winner": "Panthers",
+   "number": 31,
+   "score": "38-20"
+  }
+ },
+ "winners": [
+  248
+ ],
+ "entries": [
+  {
+   "entry": 248,
+   "name": "Jim Gibbons",
+   "nick": "GoBirds",
+   "correct": 14,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 1
+  },
+  {
+   "entry": 208,
+   "name": "Mike & Mary Harty",
+   "nick": "Harty",
+   "correct": 13,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 2
+  },
+  {
+   "entry": 216,
+   "name": "Cindy Bawden",
+   "nick": "Cinbad",
+   "correct": 13,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 3
+  },
+  {
+   "entry": 257,
+   "name": "Frank Popolo",
+   "nick": "Chicago Frank",
+   "correct": 13,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 4
+  },
+  {
+   "entry": 84,
+   "name": "Delphine",
+   "nick": "What's this do Tommy",
+   "correct": 13,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 5
+  },
+  {
+   "entry": 94,
+   "name": "Blake Ginther",
+   "nick": "Ginner",
+   "correct": 13,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 5
+  },
+  {
+   "entry": 213,
+   "name": "Dan Napadano",
+   "nick": "Nap",
+   "correct": 13,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 7
+  },
+  {
+   "entry": 256,
+   "name": "David Mandell",
+   "nick": "DMAN805",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 57,
+   "mnfDiff": 1,
+   "rank": 8
+  },
+  {
+   "entry": 132,
+   "name": null,
+   "nick": "Big Mike 2",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 55,
+   "mnfDiff": 3,
+   "rank": 9
+  },
+  {
+   "entry": 284,
+   "name": "Audry Rich",
+   "nick": "Audry Rich",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 54,
+   "mnfDiff": 4,
+   "rank": 10
+  },
+  {
+   "entry": 212,
+   "name": "Bret Peruzzi",
+   "nick": "Bperuze",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 52,
+   "mnfDiff": 6,
+   "rank": 11
+  },
+  {
+   "entry": 167,
+   "name": "Charley Bohley",
+   "nick": "Tuna",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 50,
+   "mnfDiff": 8,
+   "rank": 12
+  },
+  {
+   "entry": 95,
+   "name": "Dan Brodoff",
+   "nick": "Brody",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 13
+  },
+  {
+   "entry": 247,
+   "name": "Ed Marenburg",
+   "nick": "EDZO 17",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 14
+  },
+  {
+   "entry": 43,
+   "name": "Steve Acquafresca",
+   "nick": "Freshwater",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 15
+  },
+  {
+   "entry": 173,
+   "name": "Ervin Funke",
+   "nick": "Swingin",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 15
+  },
+  {
+   "entry": 176,
+   "name": "James D'Amico",
+   "nick": "James D",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 15
+  },
+  {
+   "entry": 224,
+   "name": "Skip Vigars",
+   "nick": "Skip",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 15
+  },
+  {
+   "entry": 226,
+   "name": "Mac Rollins",
+   "nick": "Momoneymac",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 15
+  },
+  {
+   "entry": 170,
+   "name": "Dick EnDres",
+   "nick": "ID",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 20
+  },
+  {
+   "entry": 273,
+   "name": "Matt Coyle",
+   "nick": "Matt Coyle",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 20
+  },
+  {
+   "entry": 55,
+   "name": "Cheri Gradwell",
+   "nick": "Cheri",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 22
+  },
+  {
+   "entry": 68,
+   "name": "Franks Wife",
+   "nick": "DBLJ",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 22
+  },
+  {
+   "entry": 73,
+   "name": "Tiffany Williams",
+   "nick": "Cheesehead",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 22
+  },
+  {
+   "entry": 22,
+   "name": "John Lettieri",
+   "nick": "John The Destroyer",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 25
+  },
+  {
+   "entry": 188,
+   "name": "Don Jones",
+   "nick": "DJFL",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 25
+  },
+  {
+   "entry": 200,
+   "name": "Lori Schwab",
+   "nick": "Dr Lori",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 25
+  },
+  {
+   "entry": 258,
+   "name": "Cory Lytle NNCC ",
+   "nick": "Cory NNCC",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 25
+  },
+  {
+   "entry": 107,
+   "name": "Romeo",
+   "nick": "Romeo",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 29
+  },
+  {
+   "entry": 130,
+   "name": "Doc Mike",
+   "nick": "Doc Mike",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 29
+  },
+  {
+   "entry": 27,
+   "name": null,
+   "nick": "B&W",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 31
+  },
+  {
+   "entry": 155,
+   "name": "Josh Louis",
+   "nick": "Josh",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 31
+  },
+  {
+   "entry": 195,
+   "name": "Nick Diaz",
+   "nick": "Nick Diaz",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 31
+  },
+  {
+   "entry": 36,
+   "name": "Jacueline Grimm",
+   "nick": "You serious Clark",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 34
+  },
+  {
+   "entry": 223,
+   "name": "Mike Gallagher",
+   "nick": "Gallagher",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 40,
+   "mnfDiff": 18,
+   "rank": 35
+  },
+  {
+   "entry": 279,
+   "name": "John Sissman (LJ)",
+   "nick": "Arrowhead",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 39,
+   "mnfDiff": 19,
+   "rank": 36
+  },
+  {
+   "entry": 33,
+   "name": null,
+   "nick": "Blake",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 35,
+   "mnfDiff": 23,
+   "rank": 37
+  },
+  {
+   "entry": 112,
+   "name": "Timothy McDonald",
+   "nick": "Willis MVP",
+   "correct": 12,
+   "picks": 16,
+   "mnf": 31,
+   "mnfDiff": 27,
+   "rank": 38
+  },
+  {
+   "entry": 99,
+   "name": "Thaddius Longsworth",
+   "nick": "Thaddius",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 55,
+   "mnfDiff": 3,
+   "rank": 39
+  },
+  {
+   "entry": 131,
+   "name": "Big Mike",
+   "nick": "Big Mike 1",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 55,
+   "mnfDiff": 3,
+   "rank": 39
+  },
+  {
+   "entry": 53,
+   "name": "Meredith Parsons",
+   "nick": "Meredith",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 51,
+   "mnfDiff": 7,
+   "rank": 41
+  },
+  {
+   "entry": 70,
+   "name": "Rachel Linse (Joe J wife)",
+   "nick": "Sharkdiver",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 66,
+   "mnfDiff": 8,
+   "rank": 42
+  },
+  {
+   "entry": 6,
+   "name": "Tyler Harris",
+   "nick": "Harrisite",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 43
+  },
+  {
+   "entry": 16,
+   "name": "Luke Nealon",
+   "nick": "Crown Eden",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 43
+  },
+  {
+   "entry": 210,
+   "name": "Robert Parry",
+   "nick": "Buffalo Bob",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 43
+  },
+  {
+   "entry": 229,
+   "name": "Sean Gould",
+   "nick": "Big Sean",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 43
+  },
+  {
+   "entry": 30,
+   "name": "Mary (son) Jeral",
+   "nick": "Slim Pickens",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 47
+  },
+  {
+   "entry": 105,
+   "name": "Kyle Rayburn",
+   "nick": "Lil Kyle",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 47
+  },
+  {
+   "entry": 144,
+   "name": "Steve Roling",
+   "nick": "Jackson",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 47
+  },
+  {
+   "entry": 172,
+   "name": "Gail Funke",
+   "nick": "Gfunk",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 47
+  },
+  {
+   "entry": 209,
+   "name": "Chris Griffin",
+   "nick": "Chris Griffin",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 47
+  },
+  {
+   "entry": 222,
+   "name": "Brian Croke",
+   "nick": "Brian Child",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 47
+  },
+  {
+   "entry": 277,
+   "name": "John Hofmann",
+   "nick": "Hofdaddy",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 47
+  },
+  {
+   "entry": 2,
+   "name": "Sandy O'Donnell",
+   "nick": "Bills Fan",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 54
+  },
+  {
+   "entry": 121,
+   "name": "Michael Cenzi",
+   "nick": "Cenzinator92",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 54
+  },
+  {
+   "entry": 230,
+   "name": "Dustin Burns",
+   "nick": "Pickled Willie's",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 54
+  },
+  {
+   "entry": 63,
+   "name": "Chris Falco",
+   "nick": "Halfsighted",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 57
+  },
+  {
+   "entry": 156,
+   "name": "Billy Ignace",
+   "nick": "Shark",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 57
+  },
+  {
+   "entry": 163,
+   "name": "Patricia Vince",
+   "nick": "Cryin Colts Fan",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 57
+  },
+  {
+   "entry": 179,
+   "name": "Patty Strohn",
+   "nick": "Xray Lady",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 57
+  },
+  {
+   "entry": 185,
+   "name": "Susan Cook",
+   "nick": "Ward 2 Watt",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 57
+  },
+  {
+   "entry": 5,
+   "name": "Deb Gaudry",
+   "nick": "Deb",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 62
+  },
+  {
+   "entry": 113,
+   "name": "Maerisa Trafficante",
+   "nick": "MaerisaT",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 62
+  },
+  {
+   "entry": 160,
+   "name": "Aaron Jackson",
+   "nick": "Aaron Jackson",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 62
+  },
+  {
+   "entry": 9,
+   "name": null,
+   "nick": "Victoria",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 65
+  },
+  {
+   "entry": 21,
+   "name": "Krista Marsh",
+   "nick": "MamaMarsh",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 65
+  },
+  {
+   "entry": 28,
+   "name": "Tom Sr (sue dad)",
+   "nick": "Tom Sr",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 65
+  },
+  {
+   "entry": 96,
+   "name": "Dave Copello",
+   "nick": "D.C.",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 65
+  },
+  {
+   "entry": 97,
+   "name": "Jeffery Copello",
+   "nick": "JC",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 65
+  },
+  {
+   "entry": 137,
+   "name": "Cathy Prosise",
+   "nick": "Cathy P",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 65
+  },
+  {
+   "entry": 148,
+   "name": "Melissa Petry",
+   "nick": "Melissa",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 65
+  },
+  {
+   "entry": 149,
+   "name": "Ashley Minge",
+   "nick": "Ashley M",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 65
+  },
+  {
+   "entry": 154,
+   "name": "Bob Orioli",
+   "nick": "Rocketman",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 65
+  },
+  {
+   "entry": 189,
+   "name": "Matt Kohn",
+   "nick": "Matt Kohn",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 65
+  },
+  {
+   "entry": 192,
+   "name": "Christine Giles",
+   "nick": "Cricket",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 65
+  },
+  {
+   "entry": 193,
+   "name": "Kyle Hamer",
+   "nick": "Hammertime",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 65
+  },
+  {
+   "entry": 274,
+   "name": "Michelle Coyle",
+   "nick": "Michelle Coyle",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 65
+  },
+  {
+   "entry": 58,
+   "name": "Tim Barrington",
+   "nick": "The U SUCKS!",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 78
+  },
+  {
+   "entry": 108,
+   "name": "Leslie Kugel",
+   "nick": "Kugeliscious1",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 78
+  },
+  {
+   "entry": 152,
+   "name": "Nancy Valencic",
+   "nick": "Florida's Finest",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 78
+  },
+  {
+   "entry": 260,
+   "name": "Kenny King",
+   "nick": "Kenny King Kong",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 78
+  },
+  {
+   "entry": 34,
+   "name": "Tom Reese",
+   "nick": "The Bone",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 82
+  },
+  {
+   "entry": 38,
+   "name": "Mike Grimm",
+   "nick": "The MGs in SC",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 82
+  },
+  {
+   "entry": 115,
+   "name": "Chris Russo son",
+   "nick": "Chris R",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 82
+  },
+  {
+   "entry": 153,
+   "name": "Joe Valencic sr",
+   "nick": "HEFE1122",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 82
+  },
+  {
+   "entry": 168,
+   "name": "Larry Niedert",
+   "nick": "DLN",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 82
+  },
+  {
+   "entry": 206,
+   "name": "Mark Miller",
+   "nick": "Mark Miller",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 82
+  },
+  {
+   "entry": 4,
+   "name": "Alicia Wolfe",
+   "nick": "Rotar523",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 10,
+   "name": "Brian Kirk",
+   "nick": "NaplesNDFan",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 25,
+   "name": "Josh (Jacks)",
+   "nick": "Juice 1",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 66,
+   "name": "Michael Paul",
+   "nick": "Michael Paul",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 72,
+   "name": "Andrea Weldemeyer",
+   "nick": "Hail Andi",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 79,
+   "name": "Karen Kiedrowski tom mom",
+   "nick": "Karen K",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 90,
+   "name": "Bobby nese",
+   "nick": "Mr Vegas ",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 138,
+   "name": "Ike Faulkenberry",
+   "nick": "Ike",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 183,
+   "name": "Austin Beach",
+   "nick": "Waddle into the playoffs",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 194,
+   "name": "Jake Diaz",
+   "nick": "Jacob Diaz",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 205,
+   "name": "Nick Batelli",
+   "nick": "Nick B",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 232,
+   "name": "Dino Barbounis",
+   "nick": "Docdinob",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 272,
+   "name": "Beau Wood",
+   "nick": "Te-Beau take the wheel",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 283,
+   "name": "Phil Oliver",
+   "nick": "Rosie 500",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 88
+  },
+  {
+   "entry": 60,
+   "name": "Greg ",
+   "nick": "Hurricane Boi",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 40,
+   "mnfDiff": 18,
+   "rank": 102
+  },
+  {
+   "entry": 98,
+   "name": "Samuel Bennett",
+   "nick": "DJS",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 40,
+   "mnfDiff": 18,
+   "rank": 102
+  },
+  {
+   "entry": 139,
+   "name": "Lynne Howell",
+   "nick": "Lynne H",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 40,
+   "mnfDiff": 18,
+   "rank": 102
+  },
+  {
+   "entry": 190,
+   "name": "Jimmy Nagaj",
+   "nick": "Clydes Clippers 33",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 39,
+   "mnfDiff": 19,
+   "rank": 105
+  },
+  {
+   "entry": 20,
+   "name": "Jacob marsh",
+   "nick": "Marshmadness",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 38,
+   "mnfDiff": 20,
+   "rank": 106
+  },
+  {
+   "entry": 136,
+   "name": "Joe (Gator) Oliver",
+   "nick": "Gator Joe",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 38,
+   "mnfDiff": 20,
+   "rank": 106
+  },
+  {
+   "entry": 52,
+   "name": "Joalis Arends",
+   "nick": "Joalis",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 29,
+   "mnfDiff": 29,
+   "rank": 108
+  },
+  {
+   "entry": 220,
+   "name": "Mike Brunke",
+   "nick": "Brickster 34",
+   "correct": 11,
+   "picks": 16,
+   "mnf": 24,
+   "mnfDiff": 34,
+   "rank": 109
+  },
+  {
+   "entry": 69,
+   "name": "Joe Janisch",
+   "nick": "Scuba Joe",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 59,
+   "mnfDiff": 1,
+   "rank": 110
+  },
+  {
+   "entry": 186,
+   "name": "Kaleigh Cook",
+   "nick": "Turn Down for Watt",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 57,
+   "mnfDiff": 1,
+   "rank": 110
+  },
+  {
+   "entry": 280,
+   "name": "Brandon Jacobson",
+   "nick": "BigBLuvslilb",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 59,
+   "mnfDiff": 1,
+   "rank": 110
+  },
+  {
+   "entry": 249,
+   "name": "Lauren Meehan",
+   "nick": "Penelope",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 56,
+   "mnfDiff": 2,
+   "rank": 113
+  },
+  {
+   "entry": 119,
+   "name": "Tim Brooks",
+   "nick": "Spyder",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 55,
+   "mnfDiff": 3,
+   "rank": 114
+  },
+  {
+   "entry": 191,
+   "name": "Dave Giles",
+   "nick": "SokkerJock",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 55,
+   "mnfDiff": 3,
+   "rank": 114
+  },
+  {
+   "entry": 261,
+   "name": "Sol Malo",
+   "nick": "Fireball",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 61,
+   "mnfDiff": 3,
+   "rank": 114
+  },
+  {
+   "entry": 240,
+   "name": "Marcy Martinowich",
+   "nick": "Marcy",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 53,
+   "mnfDiff": 5,
+   "rank": 117
+  },
+  {
+   "entry": 18,
+   "name": "Thomas Santangelo",
+   "nick": "Tsanta",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 52,
+   "mnfDiff": 6,
+   "rank": 118
+  },
+  {
+   "entry": 101,
+   "name": "Angie Munk",
+   "nick": "Turtle",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 52,
+   "mnfDiff": 6,
+   "rank": 118
+  },
+  {
+   "entry": 19,
+   "name": "Jon Pratt",
+   "nick": "E Coli",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 51,
+   "mnfDiff": 7,
+   "rank": 120
+  },
+  {
+   "entry": 238,
+   "name": "Matt Bova",
+   "nick": "Bova",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 51,
+   "mnfDiff": 7,
+   "rank": 120
+  },
+  {
+   "entry": 49,
+   "name": "Paul Jackson",
+   "nick": "Shelby Man",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 122
+  },
+  {
+   "entry": 102,
+   "name": "Josh Colvenback",
+   "nick": "WhoDat",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 122
+  },
+  {
+   "entry": 123,
+   "name": "Jerry Thigpen",
+   "nick": "Jerry Thigpen",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 122
+  },
+  {
+   "entry": 157,
+   "name": "Kris Trouteaud",
+   "nick": "Kris Trouteaud",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 122
+  },
+  {
+   "entry": 184,
+   "name": "AL Cook",
+   "nick": "Blitzburgh",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 122
+  },
+  {
+   "entry": 67,
+   "name": "Frank Hendricks",
+   "nick": "Colonel",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 127
+  },
+  {
+   "entry": 82,
+   "name": "Matt Moran",
+   "nick": "Matt Mo",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 127
+  },
+  {
+   "entry": 83,
+   "name": "Jason Kondra(jkon22@yahoo,com)",
+   "nick": "Jason Cuse",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 127
+  },
+  {
+   "entry": 110,
+   "name": "Dan Radick",
+   "nick": "Fuzzy",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 127
+  },
+  {
+   "entry": 114,
+   "name": "Allie Scuffil",
+   "nick": "Allie",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 127
+  },
+  {
+   "entry": 166,
+   "name": "Jason Dean",
+   "nick": "Deanmachine",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 127
+  },
+  {
+   "entry": 180,
+   "name": "Paul Hardie",
+   "nick": "Big Blue",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 127
+  },
+  {
+   "entry": 181,
+   "name": "Matthew Hardie",
+   "nick": "Sagttgrandma",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 127
+  },
+  {
+   "entry": 41,
+   "name": "Anthony (Jacks)",
+   "nick": "Doody",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 135
+  },
+  {
+   "entry": 46,
+   "name": "Rusty Moore",
+   "nick": "Irishgunslinger",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 135
+  },
+  {
+   "entry": 91,
+   "name": "Chad Gernstein",
+   "nick": "Omaha",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 135
+  },
+  {
+   "entry": 116,
+   "name": "Tom Corliss",
+   "nick": "Trockout",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 135
+  },
+  {
+   "entry": 218,
+   "name": "Chris Licout",
+   "nick": "Chrissy",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 135
+  },
+  {
+   "entry": 227,
+   "name": "David Rollins",
+   "nick": "Steelcurtain31",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 135
+  },
+  {
+   "entry": 255,
+   "name": "Taylor Mikell",
+   "nick": "Tmac217",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 135
+  },
+  {
+   "entry": 265,
+   "name": "Kevin Melley",
+   "nick": "Crab Rangoon",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 135
+  },
+  {
+   "entry": 74,
+   "name": "Byron Williams",
+   "nick": "Dark Passenger",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 143
+  },
+  {
+   "entry": 126,
+   "name": "Austin Nicodemus",
+   "nick": "Paxton",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 143
+  },
+  {
+   "entry": 159,
+   "name": "Mike Tiseo",
+   "nick": "MNT-2026-Champ",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 143
+  },
+  {
+   "entry": 221,
+   "name": "Brian Croke",
+   "nick": "Quincy",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 143
+  },
+  {
+   "entry": 24,
+   "name": "Jim McLean",
+   "nick": "Jim McLean",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 147
+  },
+  {
+   "entry": 42,
+   "name": "Joe Ercolani",
+   "nick": "Joey Erc",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 147
+  },
+  {
+   "entry": 75,
+   "name": "Matt Heksel",
+   "nick": "Mr Matt",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 147
+  },
+  {
+   "entry": 106,
+   "name": "Justin Santangelo",
+   "nick": "Justin Santangelo",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 147
+  },
+  {
+   "entry": 151,
+   "name": "Joe Valencic",
+   "nick": "Buster Balls",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 147
+  },
+  {
+   "entry": 203,
+   "name": "Kymi Ferris",
+   "nick": "SheHawk Tuah",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 147
+  },
+  {
+   "entry": 204,
+   "name": "Louis Batelli",
+   "nick": "Frankie D",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 147
+  },
+  {
+   "entry": 231,
+   "name": "Amanda Ferguson",
+   "nick": "BAMF",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 147
+  },
+  {
+   "entry": 259,
+   "name": "Thomas McGuire",
+   "nick": "TractorTom76",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 147
+  },
+  {
+   "entry": 45,
+   "name": "Brent Wadhams",
+   "nick": "Brent",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 156
+  },
+  {
+   "entry": 80,
+   "name": "Tom Weiler",
+   "nick": "Tee Time",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 156
+  },
+  {
+   "entry": 85,
+   "name": "Matt Symons",
+   "nick": "Symons",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 156
+  },
+  {
+   "entry": 161,
+   "name": "Chris Oneill",
+   "nick": "Monsters of the Midway",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 156
+  },
+  {
+   "entry": 177,
+   "name": "Kevin Wood",
+   "nick": "Creepin Pats",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 156
+  },
+  {
+   "entry": 202,
+   "name": "Ken Watts",
+   "nick": "Watts",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 156
+  },
+  {
+   "entry": 214,
+   "name": "John Fowle",
+   "nick": "Foul Ball",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 156
+  },
+  {
+   "entry": 217,
+   "name": "Leslie Duke",
+   "nick": "Lduke",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 156
+  },
+  {
+   "entry": 268,
+   "name": "Bryces friend(Mack)",
+   "nick": "Mackpool",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 156
+  },
+  {
+   "entry": 269,
+   "name": "Stan Zielinski",
+   "nick": "Bear Down",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 156
+  },
+  {
+   "entry": 23,
+   "name": "Nancy Kane",
+   "nick": "Grammy Kane",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 166
+  },
+  {
+   "entry": 65,
+   "name": "Marty Moran",
+   "nick": "Marty Moran",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 166
+  },
+  {
+   "entry": 162,
+   "name": "Kathleen McGinnis",
+   "nick": "Bengals / Bucs",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 166
+  },
+  {
+   "entry": 211,
+   "name": "Stacy Hering",
+   "nick": "FinsUp",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 166
+  },
+  {
+   "entry": 215,
+   "name": "Steve Cronwell",
+   "nick": "Cobb",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 166
+  },
+  {
+   "entry": 39,
+   "name": "Gina Freeman",
+   "nick": "GFreeRio",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 171
+  },
+  {
+   "entry": 64,
+   "name": "Lisa Dupes (Falco friend)",
+   "nick": "Lisa D",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 171
+  },
+  {
+   "entry": 125,
+   "name": "Lynn Lilly",
+   "nick": "Lynn",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 171
+  },
+  {
+   "entry": 128,
+   "name": "Tobin Walcott",
+   "nick": "Ironman 87",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 171
+  },
+  {
+   "entry": 158,
+   "name": "Dave Trouteaud",
+   "nick": "Dave Trouteaud",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 171
+  },
+  {
+   "entry": 187,
+   "name": "Evan(Mark) Jones",
+   "nick": "AppStateAlum",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 171
+  },
+  {
+   "entry": 207,
+   "name": "Craig Hicks",
+   "nick": "South Detroiter",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 171
+  },
+  {
+   "entry": 233,
+   "name": "Tiffany Merchant",
+   "nick": "Tiff Merch",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 171
+  },
+  {
+   "entry": 11,
+   "name": "Max Kirk",
+   "nick": "Maxbkirk",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 179
+  },
+  {
+   "entry": 48,
+   "name": "Jon Paul Jackson",
+   "nick": "Ball & Achane",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 179
+  },
+  {
+   "entry": 59,
+   "name": "Tim Barrington",
+   "nick": "Ladyhawke",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 179
+  },
+  {
+   "entry": 71,
+   "name": null,
+   "nick": "Bryant Whittaker",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 179
+  },
+  {
+   "entry": 146,
+   "name": "Curtis Gunther",
+   "nick": "Gunther ",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 179
+  },
+  {
+   "entry": 219,
+   "name": "Mike Locout",
+   "nick": "Mike Mike",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 40,
+   "mnfDiff": 18,
+   "rank": 184
+  },
+  {
+   "entry": 225,
+   "name": "Nancy Lappi",
+   "nick": "Lappin",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 40,
+   "mnfDiff": 18,
+   "rank": 184
+  },
+  {
+   "entry": 236,
+   "name": "Cory Laabs",
+   "nick": "Cory L",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 40,
+   "mnfDiff": 18,
+   "rank": 184
+  },
+  {
+   "entry": 254,
+   "name": "Crystal Stahl",
+   "nick": "Stilltawlkin23",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 40,
+   "mnfDiff": 18,
+   "rank": 184
+  },
+  {
+   "entry": 31,
+   "name": null,
+   "nick": "Nutty Buddys",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 39,
+   "mnfDiff": 19,
+   "rank": 188
+  },
+  {
+   "entry": 103,
+   "name": "Aaron Lewelling",
+   "nick": "Alew",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 38,
+   "mnfDiff": 20,
+   "rank": 189
+  },
+  {
+   "entry": 129,
+   "name": "Kevin Saba",
+   "nick": "The Mayor",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 38,
+   "mnfDiff": 20,
+   "rank": 189
+  },
+  {
+   "entry": 237,
+   "name": "John Knoy",
+   "nick": "Gator John",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 38,
+   "mnfDiff": 20,
+   "rank": 189
+  },
+  {
+   "entry": 281,
+   "name": "Doloris Callea",
+   "nick": "Callea Family",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 38,
+   "mnfDiff": 20,
+   "rank": 189
+  },
+  {
+   "entry": 47,
+   "name": "Parker Jackson",
+   "nick": "TW Fish",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 37,
+   "mnfDiff": 21,
+   "rank": 193
+  },
+  {
+   "entry": 198,
+   "name": "Alex Salas",
+   "nick": "Alexis 20",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 37,
+   "mnfDiff": 21,
+   "rank": 193
+  },
+  {
+   "entry": 7,
+   "name": "Tony Seeger",
+   "nick": "Dr T",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 36,
+   "mnfDiff": 22,
+   "rank": 195
+  },
+  {
+   "entry": 50,
+   "name": "Nancy Jackson",
+   "nick": "Fancy Nancy",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 36,
+   "mnfDiff": 22,
+   "rank": 195
+  },
+  {
+   "entry": 29,
+   "name": null,
+   "nick": "Ms. Mac",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 34,
+   "mnfDiff": 24,
+   "rank": 197
+  },
+  {
+   "entry": 275,
+   "name": "Jeremy Jones",
+   "nick": "Double J",
+   "correct": 10,
+   "picks": 16,
+   "mnf": 27,
+   "mnfDiff": 31,
+   "rank": 198
+  },
+  {
+   "entry": 242,
+   "name": "Lori Collins",
+   "nick": "Lori C",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 53,
+   "mnfDiff": 5,
+   "rank": 199
+  },
+  {
+   "entry": 44,
+   "name": "Taylor Ives",
+   "nick": "Huskies",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 52,
+   "mnfDiff": 6,
+   "rank": 200
+  },
+  {
+   "entry": 201,
+   "name": "Angalina Jefferies",
+   "nick": "Angelina",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 52,
+   "mnfDiff": 6,
+   "rank": 200
+  },
+  {
+   "entry": 266,
+   "name": "Rene Zona",
+   "nick": "Watch Me NeNe",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 52,
+   "mnfDiff": 6,
+   "rank": 200
+  },
+  {
+   "entry": 252,
+   "name": "Joel Duncan",
+   "nick": "JD21",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 203
+  },
+  {
+   "entry": 262,
+   "name": "Lois Malo",
+   "nick": "Jersey Girl",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 203
+  },
+  {
+   "entry": 54,
+   "name": "Kerri Yakel",
+   "nick": "KerBear",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 205
+  },
+  {
+   "entry": 244,
+   "name": "Albert Layne",
+   "nick": "Bad Insomniac",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 48,
+   "mnfDiff": 10,
+   "rank": 205
+  },
+  {
+   "entry": 12,
+   "name": "Don Nealon",
+   "nick": "DaCanes",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 207
+  },
+  {
+   "entry": 51,
+   "name": "Amy Totherow",
+   "nick": "Porch Swing Angel",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 207
+  },
+  {
+   "entry": 111,
+   "name": "Patty &Rick",
+   "nick": "Patty Smack",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 207
+  },
+  {
+   "entry": 235,
+   "name": "Kevin Kenny",
+   "nick": "Thirsty Siblings",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 207
+  },
+  {
+   "entry": 1,
+   "name": "Mike Lowe",
+   "nick": "Budman",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 211
+  },
+  {
+   "entry": 164,
+   "name": "Scott Pohl",
+   "nick": "Blues Brother",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 211
+  },
+  {
+   "entry": 77,
+   "name": "Rick Wojcik",
+   "nick": "Rick Wojo",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 213
+  },
+  {
+   "entry": 178,
+   "name": "Rob Glessner",
+   "nick": "Rob Comedy",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 213
+  },
+  {
+   "entry": 251,
+   "name": "Deb & Steve Tatum",
+   "nick": "Grandy",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 213
+  },
+  {
+   "entry": 15,
+   "name": "Bryce Nealon",
+   "nick": "Fitznews",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 216
+  },
+  {
+   "entry": 122,
+   "name": "Alyssa Cenzi",
+   "nick": "BabaLou",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 216
+  },
+  {
+   "entry": 124,
+   "name": "Renee Thigpen",
+   "nick": "Renee Thigpen",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 216
+  },
+  {
+   "entry": 135,
+   "name": "Dan Noyes",
+   "nick": "Noyesmaker",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 216
+  },
+  {
+   "entry": 141,
+   "name": "Jim Young",
+   "nick": "Jimmy Y",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 216
+  },
+  {
+   "entry": 143,
+   "name": "Steve Roling",
+   "nick": "Steve",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 216
+  },
+  {
+   "entry": 243,
+   "name": "Dick Degroat",
+   "nick": "Bills Dad",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 216
+  },
+  {
+   "entry": 250,
+   "name": "Steve Boyle",
+   "nick": "Fugettaboutit",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 44,
+   "mnfDiff": 14,
+   "rank": 216
+  },
+  {
+   "entry": 32,
+   "name": "Tom Jr (Sue Brother)",
+   "nick": "Tom Jr",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 224
+  },
+  {
+   "entry": 104,
+   "name": "Gregg Lazzaro",
+   "nick": "Isakama",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 224
+  },
+  {
+   "entry": 140,
+   "name": "Mark Hershey",
+   "nick": "Kaz",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 224
+  },
+  {
+   "entry": 147,
+   "name": "Anita McKenize",
+   "nick": "Anita",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 224
+  },
+  {
+   "entry": 86,
+   "name": "Matt Symons wife",
+   "nick": "Comanea",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 228
+  },
+  {
+   "entry": 174,
+   "name": "Jason Hart",
+   "nick": "Jazon",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 228
+  },
+  {
+   "entry": 182,
+   "name": "Joe Failla",
+   "nick": "Dolpfan 72",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 228
+  },
+  {
+   "entry": 241,
+   "name": "John Martinowich",
+   "nick": "Johnmartinowich",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 228
+  },
+  {
+   "entry": 3,
+   "name": "Sharon Dwyer",
+   "nick": "Nites321",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 232
+  },
+  {
+   "entry": 150,
+   "name": "Errol(Guy) Valencic",
+   "nick": "Mule Charger",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 232
+  },
+  {
+   "entry": 100,
+   "name": "Linda Munk(little lori mom)",
+   "nick": "Bootz8910",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 40,
+   "mnfDiff": 18,
+   "rank": 234
+  },
+  {
+   "entry": 169,
+   "name": "Herb Sandborn",
+   "nick": "Handyman Herb",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 39,
+   "mnfDiff": 19,
+   "rank": 235
+  },
+  {
+   "entry": 35,
+   "name": "Jennifer Reese ",
+   "nick": "Hummas Rules",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 38,
+   "mnfDiff": 20,
+   "rank": 236
+  },
+  {
+   "entry": 57,
+   "name": "Tim Barrington",
+   "nick": "7-11 Guy",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 38,
+   "mnfDiff": 20,
+   "rank": 236
+  },
+  {
+   "entry": 56,
+   "name": "Tim Barrington",
+   "nick": "Silence of the Lamb",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 36,
+   "mnfDiff": 22,
+   "rank": 238
+  },
+  {
+   "entry": 134,
+   "name": "Jerome Gulvis",
+   "nick": "Beer Money",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 36,
+   "mnfDiff": 22,
+   "rank": 238
+  },
+  {
+   "entry": 142,
+   "name": "Katie O Rhoades",
+   "nick": "MoveThoseChains8",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 36,
+   "mnfDiff": 22,
+   "rank": 238
+  },
+  {
+   "entry": 199,
+   "name": "Jamy Hillaker",
+   "nick": "Bulldogge Mom",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 36,
+   "mnfDiff": 22,
+   "rank": 238
+  },
+  {
+   "entry": 81,
+   "name": "Grant ",
+   "nick": "Grant ",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 33,
+   "mnfDiff": 25,
+   "rank": 242
+  },
+  {
+   "entry": 270,
+   "name": "Jack Kirk",
+   "nick": "Jack K",
+   "correct": 9,
+   "picks": 16,
+   "mnf": 33,
+   "mnfDiff": 25,
+   "rank": 242
+  },
+  {
+   "entry": 13,
+   "name": "Shane Oconnor",
+   "nick": "Coltstud2001",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 53,
+   "mnfDiff": 5,
+   "rank": 244
+  },
+  {
+   "entry": 92,
+   "name": "Patti Thomas",
+   "nick": "Love Donation",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 52,
+   "mnfDiff": 6,
+   "rank": 245
+  },
+  {
+   "entry": 118,
+   "name": "Joe Valenza",
+   "nick": "Opuesto",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 50,
+   "mnfDiff": 8,
+   "rank": 246
+  },
+  {
+   "entry": 8,
+   "name": "Pat Kirk",
+   "nick": "Irish Cowboy",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 247
+  },
+  {
+   "entry": 14,
+   "name": "Morgan Byces GF",
+   "nick": "Ravens99",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 248
+  },
+  {
+   "entry": 93,
+   "name": "Scott McHenry",
+   "nick": "Scott McHenry",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 248
+  },
+  {
+   "entry": 145,
+   "name": "Rackley/Romeo",
+   "nick": "Home Team",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 248
+  },
+  {
+   "entry": 278,
+   "name": "Clarence Zimmerman",
+   "nick": "Jen-Z",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 45,
+   "mnfDiff": 13,
+   "rank": 251
+  },
+  {
+   "entry": 120,
+   "name": "George Mallous",
+   "nick": "The Riddler",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 252
+  },
+  {
+   "entry": 175,
+   "name": "Brad Thomas",
+   "nick": "BradT",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 252
+  },
+  {
+   "entry": 62,
+   "name": "Troy Peck",
+   "nick": "D-Troy",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 41,
+   "mnfDiff": 17,
+   "rank": 254
+  },
+  {
+   "entry": 26,
+   "name": "Sue",
+   "nick": "Sue ",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 40,
+   "mnfDiff": 18,
+   "rank": 255
+  },
+  {
+   "entry": 61,
+   "name": "Matt Colla",
+   "nick": "Gino",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 40,
+   "mnfDiff": 18,
+   "rank": 255
+  },
+  {
+   "entry": 171,
+   "name": "Shawn Roman",
+   "nick": "Lehigh Lions",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 39,
+   "mnfDiff": 19,
+   "rank": 257
+  },
+  {
+   "entry": 234,
+   "name": "Kevin Kenny",
+   "nick": "Trask",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 38,
+   "mnfDiff": 20,
+   "rank": 258
+  },
+  {
+   "entry": 89,
+   "name": "Hamilton Abreu",
+   "nick": "NJ Gernerals",
+   "correct": 8,
+   "picks": 16,
+   "mnf": 37,
+   "mnfDiff": 21,
+   "rank": 259
+  },
+  {
+   "entry": 133,
+   "name": "Mike Richards",
+   "nick": "Detroit Mike",
+   "correct": 7,
+   "picks": 16,
+   "mnf": 52,
+   "mnfDiff": 6,
+   "rank": 260
+  },
+  {
+   "entry": 76,
+   "name": "Jackie Heksel",
+   "nick": "Jackie H",
+   "correct": 7,
+   "picks": 16,
+   "mnf": 51,
+   "mnfDiff": 7,
+   "rank": 261
+  },
+  {
+   "entry": 271,
+   "name": "Patrick JR",
+   "nick": "Paddy the Baddy",
+   "correct": 7,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 262
+  },
+  {
+   "entry": 40,
+   "name": "Matt Gradowski(flex)",
+   "nick": "MattG",
+   "correct": 7,
+   "picks": 16,
+   "mnf": 47,
+   "mnfDiff": 11,
+   "rank": 263
+  },
+  {
+   "entry": 37,
+   "name": null,
+   "nick": "Jacdash",
+   "correct": 7,
+   "picks": 16,
+   "mnf": 46,
+   "mnfDiff": 12,
+   "rank": 264
+  },
+  {
+   "entry": 109,
+   "name": "Leslie Kugel",
+   "nick": "Kugeliscious2",
+   "correct": 7,
+   "picks": 16,
+   "mnf": 42,
+   "mnfDiff": 16,
+   "rank": 265
+  },
+  {
+   "entry": 246,
+   "name": "Jeanene Cassels",
+   "nick": "Johnny Hockey",
+   "correct": 7,
+   "picks": 16,
+   "mnf": 29,
+   "mnfDiff": 29,
+   "rank": 266
+  },
+  {
+   "entry": 165,
+   "name": "Bruce Westemeier",
+   "nick": "Bruce",
+   "correct": 6,
+   "picks": 16,
+   "mnf": 49,
+   "mnfDiff": 9,
+   "rank": 267
+  },
+  {
+   "entry": 228,
+   "name": "Janie Thomas",
+   "nick": "Jfinfanatic",
+   "correct": 6,
+   "picks": 16,
+   "mnf": 43,
+   "mnfDiff": 15,
+   "rank": 268
+  },
+  {
+   "entry": 127,
+   "name": "Carol Roming",
+   "nick": "Red Zone",
+   "correct": 6,
+   "picks": 16,
+   "mnf": 35,
+   "mnfDiff": 23,
+   "rank": 269
+  }
+ ]
+}

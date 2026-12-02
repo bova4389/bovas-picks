@@ -232,7 +232,7 @@
             "cols": [1, 2, 8, 7, 9, 3, 5, 4, 6, 0],
             "rows": [2, 0, 9, 5, 1, 8, 4, 3, 7, 6]
           },
-          "result": null
+          "result": {"awayScore": 34, "homeScore": 30, "awayLine": [6, 14, 0, 14], "homeLine": [7, 16, 0, 7], "detail": "Final"}
         },
         {
           "week": 13,
