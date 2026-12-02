@@ -1444,5 +1444,21 @@
   "totalBookCount": 9,
   "bucket": 1,
   "fetchedAt": "2026-12-01T04:41:12.137268+00:00"
+ },
+ {
+  "id": "a5495c3360b3bb13da76ba23a675c9ef",
+  "commenceTime": "2026-12-06T18:00:00Z",
+  "home": "New York Giants",
+  "away": "San Francisco 49ers",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.2999,
+  "rawAwayProb": 0.7424,
+  "homeWinProb": 0.2877,
+  "awayWinProb": 0.7123,
+  "vig": 0.0423,
+  "total": 46.0,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-02T12:26:49.557997+00:00"
  }
 ]

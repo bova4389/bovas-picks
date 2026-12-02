@@ -1700,5 +1700,21 @@
   "totalBookCount": 2,
   "bucket": 1,
   "fetchedAt": "2026-12-01T04:41:12.137268+00:00"
+ },
+ {
+  "id": "f8a92363386bd337975650879086cca6",
+  "commenceTime": "2026-12-06T18:00:00Z",
+  "home": "Tampa Bay Buccaneers",
+  "away": "Los Angeles Chargers",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.7751,
+  "rawAwayProb": 0.2668,
+  "homeWinProb": 0.7439,
+  "awayWinProb": 0.2561,
+  "vig": 0.0419,
+  "total": 40.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-02T12:26:49.557997+00:00"
  }
 ]

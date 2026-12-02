@@ -1524,5 +1524,21 @@
   "totalBookCount": 1,
   "bucket": 13,
   "fetchedAt": "2026-09-13T01:05:53.012441+00:00"
+ },
+ {
+  "id": "a31f461ccd92e1072f23ccfae281ae9a",
+  "commenceTime": "2026-12-13T18:00:00Z",
+  "home": "Detroit Lions",
+  "away": "Tennessee Titans",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.9002,
+  "rawAwayProb": 0.1413,
+  "homeWinProb": 0.8643,
+  "awayWinProb": 0.1357,
+  "vig": 0.0415,
+  "total": 55.0,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-12-02T12:26:49.557997+00:00"
  }
 ]

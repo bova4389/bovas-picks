@@ -1636,5 +1636,21 @@
   "totalBookCount": 8,
   "bucket": 1,
   "fetchedAt": "2026-12-01T04:41:12.137268+00:00"
+ },
+ {
+  "id": "26bf8e165d2d273ed0772a355f07ab16",
+  "commenceTime": "2026-12-07T01:20:00Z",
+  "home": "Pittsburgh Steelers",
+  "away": "Houston Texans",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.4646,
+  "rawAwayProb": 0.5767,
+  "homeWinProb": 0.4462,
+  "awayWinProb": 0.5538,
+  "vig": 0.0413,
+  "total": 39.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-02T12:26:49.557997+00:00"
  }
 ]

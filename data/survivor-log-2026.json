@@ -468,6 +468,32 @@
           "teamsLeft": 21
         }
       ]
+    },
+    "13": {
+      "week": 13,
+      "builtAt": "2026-12-02T12:26:53.932Z",
+      "oddsFetchedAt": "2026-12-02T12:26:49.557997+00:00",
+      "confidence": "provisional",
+      "exposure": {
+        "tickets": 1,
+        "games": 1,
+        "pAllLose": 0.0924
+      },
+      "picks": [
+        {
+          "pool": "deadpool",
+          "team": "DEN",
+          "p": 0.9076,
+          "gap": 0,
+          "fvCost": 0.0056,
+          "share": null,
+          "basis": "win-probability",
+          "entrants": 20,
+          "swappedFrom": null,
+          "swapClause": null,
+          "teamsLeft": 20
+        }
+      ]
     }
   }
 }

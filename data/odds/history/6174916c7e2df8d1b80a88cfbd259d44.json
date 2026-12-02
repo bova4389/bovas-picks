@@ -1332,5 +1332,21 @@
   "totalBookCount": 1,
   "bucket": 13,
   "fetchedAt": "2026-09-10T22:38:50.494283+00:00"
+ },
+ {
+  "id": "6174916c7e2df8d1b80a88cfbd259d44",
+  "commenceTime": "2026-12-13T21:25:00Z",
+  "home": "San Francisco 49ers",
+  "away": "Los Angeles Rams",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.6576,
+  "rawAwayProb": 0.3844,
+  "homeWinProb": 0.6311,
+  "awayWinProb": 0.3689,
+  "vig": 0.042,
+  "total": 47.25,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-12-02T12:26:49.557997+00:00"
  }
 ]

@@ -1524,5 +1524,21 @@
   "totalBookCount": 2,
   "bucket": 13,
   "fetchedAt": "2026-09-13T01:05:53.012441+00:00"
+ },
+ {
+  "id": "180b5fa7ea6bd0d2d9ddb9ba5ee38cc0",
+  "commenceTime": "2026-12-13T18:00:00Z",
+  "home": "Cincinnati Bengals",
+  "away": "Kansas City Chiefs",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.5481,
+  "rawAwayProb": 0.4959,
+  "homeWinProb": 0.525,
+  "awayWinProb": 0.475,
+  "vig": 0.0441,
+  "total": 49.5,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-12-02T12:26:49.557997+00:00"
  }
 ]

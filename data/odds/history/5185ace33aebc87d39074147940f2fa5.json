@@ -1524,5 +1524,21 @@
   "totalBookCount": 1,
   "bucket": 13,
   "fetchedAt": "2026-09-13T01:05:53.012441+00:00"
+ },
+ {
+  "id": "5185ace33aebc87d39074147940f2fa5",
+  "commenceTime": "2026-12-13T18:00:00Z",
+  "home": "New York Jets",
+  "away": "Denver Broncos",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.4105,
+  "rawAwayProb": 0.6327,
+  "homeWinProb": 0.3935,
+  "awayWinProb": 0.6065,
+  "vig": 0.0432,
+  "total": 42.25,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-12-02T12:26:49.557997+00:00"
  }
 ]
