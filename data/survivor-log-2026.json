@@ -471,21 +471,21 @@
     },
     "13": {
       "week": 13,
-      "builtAt": "2026-12-02T12:26:53.932Z",
-      "oddsFetchedAt": "2026-12-02T12:26:49.557997+00:00",
-      "confidence": "provisional",
+      "builtAt": "2026-12-03T16:34:06.389Z",
+      "oddsFetchedAt": "2026-12-03T16:34:01.738307+00:00",
+      "confidence": "firming",
       "exposure": {
         "tickets": 1,
         "games": 1,
-        "pAllLose": 0.0924
+        "pAllLose": 0.0949
       },
       "picks": [
         {
           "pool": "deadpool",
           "team": "DEN",
-          "p": 0.9076,
+          "p": 0.9051,
           "gap": 0,
-          "fvCost": 0.0056,
+          "fvCost": 0.0198,
           "share": null,
           "basis": "win-probability",
           "entrants": 20,
