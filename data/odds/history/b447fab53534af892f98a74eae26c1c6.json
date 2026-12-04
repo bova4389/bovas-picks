@@ -1748,5 +1748,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-04T03:17:41.174050+00:00"
+ },
+ {
+  "id": "b447fab53534af892f98a74eae26c1c6",
+  "commenceTime": "2026-12-06T18:00:00Z",
+  "home": "Cleveland Browns",
+  "away": "Cincinnati Bengals",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.261,
+  "rawAwayProb": 0.7804,
+  "homeWinProb": 0.2506,
+  "awayWinProb": 0.7494,
+  "vig": 0.0414,
+  "total": 42.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-04T14:01:20.888404+00:00"
  }
 ]

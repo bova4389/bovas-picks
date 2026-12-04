@@ -1748,5 +1748,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-04T03:17:41.174050+00:00"
+ },
+ {
+  "id": "c186c605febd6370b292469c9151cfb3",
+  "commenceTime": "2026-12-06T21:25:00Z",
+  "home": "Minnesota Vikings",
+  "away": "Carolina Panthers",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.7649,
+  "rawAwayProb": 0.2779,
+  "homeWinProb": 0.7335,
+  "awayWinProb": 0.2665,
+  "vig": 0.0428,
+  "total": 44.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-04T14:01:20.888404+00:00"
  }
 ]
