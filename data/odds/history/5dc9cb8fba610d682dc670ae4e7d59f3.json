@@ -1514,5 +1514,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-12-03T16:34:01.738307+00:00"
+ },
+ {
+  "id": "5dc9cb8fba610d682dc670ae4e7d59f3",
+  "commenceTime": "2026-12-13T18:00:00Z",
+  "home": "Washington Commanders",
+  "away": "Houston Texans",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.4703,
+  "rawAwayProb": 0.5738,
+  "homeWinProb": 0.4504,
+  "awayWinProb": 0.5496,
+  "vig": 0.0441,
+  "total": 45.5,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-12-04T03:17:41.174050+00:00"
  }
 ]

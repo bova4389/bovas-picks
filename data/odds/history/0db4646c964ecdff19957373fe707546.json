@@ -1464,5 +1464,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-03T16:34:01.738307+00:00"
+ },
+ {
+  "id": "0db4646c964ecdff19957373fe707546",
+  "commenceTime": "2026-12-08T01:15:00Z",
+  "home": "Seattle Seahawks",
+  "away": "Dallas Cowboys",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.7528,
+  "rawAwayProb": 0.2887,
+  "homeWinProb": 0.7228,
+  "awayWinProb": 0.2772,
+  "vig": 0.0415,
+  "total": 51.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-04T03:17:41.174050+00:00"
  }
 ]
