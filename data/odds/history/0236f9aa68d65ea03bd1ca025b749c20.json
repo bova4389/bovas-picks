@@ -1780,5 +1780,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-05T14:27:23.776504+00:00"
+ },
+ {
+  "id": "0236f9aa68d65ea03bd1ca025b749c20",
+  "commenceTime": "2026-12-06T18:00:00Z",
+  "home": "Chicago Bears",
+  "away": "Jacksonville Jaguars",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.6256,
+  "rawAwayProb": 0.4141,
+  "homeWinProb": 0.6017,
+  "awayWinProb": 0.3983,
+  "vig": 0.0396,
+  "total": 43.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-05T23:17:26.325538+00:00"
  }
 ]
