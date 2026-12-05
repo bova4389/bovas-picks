@@ -471,9 +471,9 @@
     },
     "13": {
       "week": 13,
-      "builtAt": "2026-12-05T04:25:54.885Z",
-      "oddsFetchedAt": "2026-12-05T04:25:50.859514+00:00",
-      "confidence": "firming",
+      "builtAt": "2026-12-05T14:27:28.479Z",
+      "oddsFetchedAt": "2026-12-05T14:27:23.776504+00:00",
+      "confidence": "final",
       "exposure": {
         "tickets": 1,
         "games": 1,
