@@ -102,6 +102,13 @@ python scripts/parse_pool_picks.py "path/to/Weekly picks 26.xlsx" 2026 [week]
 → `data/raw/entries-<year>-w<NN>.json` — names + individual cards, **tracked**
 → `data/popularity/pop-<year>-w<NN>.json` — aggregate percentages only, **tracked**
 
+**Then record the owner's own card in `data/picks-sent-<year>.json`** if that week is not already
+there (entry nick `Bova`, `picks` → `numbers`, `mnf` → `points`). The Schedule tab's pick'em
+highlights and the Pick Sheet read that file (see `docs/claude/pick-sheet.md`, "My Picks"), so a
+week left out shows scores with no picks on every device. Lock normally writes it; when Lock was
+not tapped, the workbook is the record. Skipped once, 12/6/2026 (Week 13), and the owner noticed
+the blank Schedule tab mid-Sunday.
+
 **We grade the week ourselves; Mike's answer key is the check, not the source** (decided
 2026-09-13). He fills in Week N's results by hand and mails them with Week N+1's picks, so
 waiting on him leaves a week ungraded for most of the next week. `scripts/grade_week.py` derives
