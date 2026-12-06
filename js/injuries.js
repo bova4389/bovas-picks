@@ -34,7 +34,7 @@
 
 import { toAbbr } from './teamIdentity.js';
 
-const URL = 'https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries';
+const URL = 'https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/injuries';
 
 /* Ten minutes. Practice reports move on a daily cadence, not a live one, so
    re-fetching per render would be pure waste -- but the cache still has to

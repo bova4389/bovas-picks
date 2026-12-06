@@ -37,7 +37,7 @@ import sys
 import urllib.error
 import urllib.request
 
-SCOREBOARD = ('https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard'
+SCOREBOARD = ('https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard'
               '?dates={year}&seasontype=2&week={week}')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 

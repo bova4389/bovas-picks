@@ -15,16 +15,21 @@
    carries live clock, possession, and red-zone state that the CDN schedule
    payload does not. So:
 
-       browser  -> site.api.espn.com/.../scoreboard     (this file)
+       browser  -> site.web.api.espn.com/.../scoreboard (this file)
        CI / CLI -> cdn.espn.com/core/nfl/schedule       (fetch_schedule.py)
 
    If live scores ever go blank while the committed schedule keeps updating,
    that split is the first thing to check.
 
+   HOST CHANGED 2026-12-06: site.api.espn.com started answering 403 with no
+   CORS header to browsers too, so the Refresh button silently fell back to
+   the committed schedule. site.web.api.espn.com serves the identical payload
+   (live clock and situation included) with Access-Control-Allow-Origin: *.
+
    NEVER add a ?v= to this file — see data.js's note on module identity.
    ========================================================================== */
 
-const BASE = 'https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard';
+const BASE = 'https://site.web.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard';
 
 /** Cached responses keyed by season+week, with the instant they were fetched.
  *  Callers pass their own freshness tolerance: the Schedule tab wants ~25s
