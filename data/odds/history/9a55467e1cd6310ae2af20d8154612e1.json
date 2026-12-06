@@ -1764,5 +1764,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-05T23:17:26.325538+00:00"
+ },
+ {
+  "id": "9a55467e1cd6310ae2af20d8154612e1",
+  "commenceTime": "2026-12-06T21:05:34Z",
+  "home": "Denver Broncos",
+  "away": "Miami Dolphins",
+  "bookmakerCount": 6,
+  "rawHomeProb": 0.9721,
+  "rawAwayProb": 0.0816,
+  "homeWinProb": 0.9226,
+  "awayWinProb": 0.0774,
+  "vig": 0.0537,
+  "total": 37.5,
+  "totalBookCount": 6,
+  "bucket": 0,
+  "fetchedAt": "2026-12-06T21:52:37.521929+00:00"
  }
 ]
