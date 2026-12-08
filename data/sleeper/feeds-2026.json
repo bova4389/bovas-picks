@@ -1,10 +1,10 @@
 {
  "season": 2026,
- "generated": "2026-12-08T03:47:00.489Z",
+ "generated": "2026-12-08T11:14:19.402Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
-   "currentWeek": 13,
+   "currentWeek": 14,
    "weeks": {
     "1": {
      "entrants": 20,
@@ -383,6 +383,15 @@
      ],
      "submitted": 4,
      "revealed": 4,
+     "expected": 20,
+     "complete": false
+    },
+    "14": {
+     "entrants": 0,
+     "distinctTeams": 0,
+     "picks": [],
+     "submitted": 0,
+     "revealed": 0,
      "expected": 20,
      "complete": false
     }
@@ -892,7 +901,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1796701620243,
+   "fetchedAt": 1796728459274,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -901,7 +910,7 @@
   },
   "1400511807180828672": {
    "year": 2026,
-   "currentWeek": 13,
+   "currentWeek": 14,
    "weeks": {
     "1": {
      "rows": [
@@ -1880,6 +1889,13 @@
      ],
      "submitted": 143,
      "revealed": 143,
+     "locked": 0,
+     "entrants": 18
+    },
+    "14": {
+     "rows": [],
+     "submitted": 0,
+     "revealed": 0,
      "locked": 0,
      "entrants": 18
     }
@@ -5399,7 +5415,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1796701620484,
+   "fetchedAt": 1796728459400,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
