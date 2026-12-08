@@ -1652,5 +1652,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-12-05T23:17:26.325538+00:00"
+ },
+ {
+  "id": "690e2ee2ed5f0875f7cbaecdc51373f5",
+  "commenceTime": "2026-12-15T01:15:00Z",
+  "home": "Jacksonville Jaguars",
+  "away": "Pittsburgh Steelers",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.74,
+  "rawAwayProb": 0.302,
+  "homeWinProb": 0.7102,
+  "awayWinProb": 0.2898,
+  "vig": 0.042,
+  "total": 41.0,
+  "totalBookCount": 9,
+  "bucket": 1,
+  "fetchedAt": "2026-12-08T03:31:14.454303+00:00"
  }
 ]

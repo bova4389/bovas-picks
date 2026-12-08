@@ -1652,5 +1652,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-12-05T23:17:26.325538+00:00"
+ },
+ {
+  "id": "dcc7b377d3b3ec990304612bbef47d3d",
+  "commenceTime": "2026-12-13T18:00:00Z",
+  "home": "Carolina Panthers",
+  "away": "New Orleans Saints",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.7116,
+  "rawAwayProb": 0.33,
+  "homeWinProb": 0.6832,
+  "awayWinProb": 0.3168,
+  "vig": 0.0417,
+  "total": 45.5,
+  "totalBookCount": 8,
+  "bucket": 1,
+  "fetchedAt": "2026-12-08T03:31:14.454303+00:00"
  }
 ]
