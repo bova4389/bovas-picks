@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-07T04:33:00.662Z",
+ "generated": "2026-12-08T03:47:00.489Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
@@ -892,7 +892,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1796617980545,
+   "fetchedAt": 1796701620243,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -1858,6 +1858,10 @@
        "count": 12
       },
       {
+       "team": "SEA",
+       "count": 7
+      },
+      {
        "team": "PHI",
        "count": 6
       },
@@ -1875,8 +1879,8 @@
       }
      ],
      "submitted": 143,
-     "revealed": 136,
-     "locked": 7,
+     "revealed": 143,
+     "locked": 0,
      "entrants": 18
     }
    },
@@ -2078,6 +2082,11 @@
        "guess": 51,
        "away": "CAR",
        "home": "TB"
+      },
+      "13": {
+       "guess": 55,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     },
@@ -2256,6 +2265,11 @@
        "guess": 42,
        "away": "CIN",
        "home": "WAS"
+      },
+      "13": {
+       "guess": 58,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     },
@@ -2392,6 +2406,7 @@
        "BUF",
        "GB",
        "SF",
+       "SEA",
        "WAS"
       ]
      },
@@ -2455,6 +2470,11 @@
        "guess": 48,
        "away": "CAR",
        "home": "TB"
+      },
+      "13": {
+       "guess": 48,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     },
@@ -2591,7 +2611,8 @@
        "MIN",
        "BUF",
        "GB",
-       "SF"
+       "SF",
+       "SEA"
       ]
      },
      "tiebreakers": {
@@ -2851,6 +2872,11 @@
        "guess": 33,
        "away": "CAR",
        "home": "TB"
+      },
+      "13": {
+       "guess": 52,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     },
@@ -3051,6 +3077,11 @@
        "guess": 48,
        "away": "CAR",
        "home": "TB"
+      },
+      "13": {
+       "guess": 46,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     },
@@ -3251,6 +3282,11 @@
        "guess": 45,
        "away": "CAR",
        "home": "TB"
+      },
+      "13": {
+       "guess": 51,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     },
@@ -3385,7 +3421,8 @@
        "CIN",
        "MIN",
        "GB",
-       "SF"
+       "SF",
+       "SEA"
       ]
      },
      "tiebreakers": {
@@ -3438,6 +3475,11 @@
        "guess": 48,
        "away": "CAR",
        "home": "TB"
+      },
+      "13": {
+       "guess": 57,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     },
@@ -3574,6 +3616,7 @@
        "BUF",
        "GB",
        "SF",
+       "SEA",
        "WAS"
       ]
      },
@@ -3789,6 +3832,11 @@
        "guess": 44,
        "away": "CAR",
        "home": "TB"
+      },
+      "13": {
+       "guess": 46,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     },
@@ -4139,6 +4187,11 @@
        "guess": 44,
        "away": "CAR",
        "home": "TB"
+      },
+      "13": {
+       "guess": 51,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     },
@@ -4275,6 +4328,7 @@
        "MIN",
        "BUF",
        "SF",
+       "SEA",
        "TB"
       ]
      },
@@ -4518,6 +4572,11 @@
        "guess": 42,
        "away": "CAR",
        "home": "TB"
+      },
+      "13": {
+       "guess": 42,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     },
@@ -4718,6 +4777,11 @@
        "guess": 41,
        "away": "CAR",
        "home": "TB"
+      },
+      "13": {
+       "guess": 54,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     },
@@ -4854,7 +4918,8 @@
        "MIN",
        "BUF",
        "GB",
-       "SF"
+       "SF",
+       "SEA"
       ]
      },
      "tiebreakers": {
@@ -4917,6 +4982,11 @@
        "guess": 44,
        "away": "CAR",
        "home": "TB"
+      },
+      "13": {
+       "guess": 38,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     },
@@ -5112,6 +5182,11 @@
        "guess": 44,
        "away": "CAR",
        "home": "TB"
+      },
+      "13": {
+       "guess": 53,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     },
@@ -5248,6 +5323,7 @@
        "MIN",
        "BUF",
        "GB",
+       "SEA",
        "TB"
       ]
      },
@@ -5311,6 +5387,11 @@
        "guess": 38,
        "away": "CAR",
        "home": "TB"
+      },
+      "13": {
+       "guess": 61,
+       "away": "DAL",
+       "home": "SEA"
       }
      }
     }
@@ -5318,7 +5399,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1796617980659,
+   "fetchedAt": 1796701620484,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
