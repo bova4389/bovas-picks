@@ -494,6 +494,32 @@
           "teamsLeft": 20
         }
       ]
+    },
+    "14": {
+      "week": 14,
+      "builtAt": "2026-12-09T00:41:42.625Z",
+      "oddsFetchedAt": "2026-12-09T00:41:38.375374+00:00",
+      "confidence": "provisional",
+      "exposure": {
+        "tickets": 1,
+        "games": 1,
+        "pAllLose": 0.0817
+      },
+      "picks": [
+        {
+          "pool": "deadpool",
+          "team": "CHI",
+          "p": 0.9183,
+          "gap": 0,
+          "fvCost": -0.0267,
+          "share": null,
+          "basis": "win-probability",
+          "entrants": 20,
+          "swappedFrom": null,
+          "swapClause": null,
+          "teamsLeft": 19
+        }
+      ]
     }
   }
 }

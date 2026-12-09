@@ -1668,5 +1668,21 @@
   "totalBookCount": 8,
   "bucket": 1,
   "fetchedAt": "2026-12-08T03:31:14.454303+00:00"
+ },
+ {
+  "id": "bec99e2f2b4c80e345731d69ee38d831",
+  "commenceTime": "2026-12-13T18:00:00Z",
+  "home": "Baltimore Ravens",
+  "away": "Tampa Bay Buccaneers",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.574,
+  "rawAwayProb": 0.4698,
+  "homeWinProb": 0.5499,
+  "awayWinProb": 0.4501,
+  "vig": 0.0439,
+  "total": 43.5,
+  "totalBookCount": 8,
+  "bucket": 0,
+  "fetchedAt": "2026-12-09T00:41:38.375374+00:00"
  }
 ]

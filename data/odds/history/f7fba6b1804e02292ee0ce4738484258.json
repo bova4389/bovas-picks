@@ -1668,5 +1668,21 @@
   "totalBookCount": 8,
   "bucket": 1,
   "fetchedAt": "2026-12-08T03:31:14.454303+00:00"
+ },
+ {
+  "id": "f7fba6b1804e02292ee0ce4738484258",
+  "commenceTime": "2026-12-13T18:00:00Z",
+  "home": "Cleveland Browns",
+  "away": "Atlanta Falcons",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.6827,
+  "rawAwayProb": 0.3587,
+  "homeWinProb": 0.6556,
+  "awayWinProb": 0.3444,
+  "vig": 0.0414,
+  "total": 36.0,
+  "totalBookCount": 8,
+  "bucket": 0,
+  "fetchedAt": "2026-12-09T00:41:38.375374+00:00"
  }
 ]
