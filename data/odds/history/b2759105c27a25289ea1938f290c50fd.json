@@ -1304,5 +1304,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-12-10T05:01:56.976472+00:00"
+ },
+ {
+  "id": "b2759105c27a25289ea1938f290c50fd",
+  "commenceTime": "2026-12-22T01:15:00Z",
+  "home": "Kansas City Chiefs",
+  "away": "New England Patriots",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.8488,
+  "rawAwayProb": 0.1944,
+  "homeWinProb": 0.8136,
+  "awayWinProb": 0.1864,
+  "vig": 0.0432,
+  "total": 42.0,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-12-10T16:56:51.194903+00:00"
  }
 ]
