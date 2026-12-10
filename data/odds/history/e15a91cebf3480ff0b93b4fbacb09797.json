@@ -1540,5 +1540,21 @@
   "totalBookCount": 5,
   "bucket": 1,
   "fetchedAt": "2026-12-09T00:41:38.375374+00:00"
+ },
+ {
+  "id": "e15a91cebf3480ff0b93b4fbacb09797",
+  "commenceTime": "2026-12-20T18:00:00Z",
+  "home": "Tampa Bay Buccaneers",
+  "away": "New Orleans Saints",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.7162,
+  "rawAwayProb": 0.3272,
+  "homeWinProb": 0.6864,
+  "awayWinProb": 0.3136,
+  "vig": 0.0434,
+  "total": 42.5,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-12-10T05:01:56.976472+00:00"
  }
 ]
