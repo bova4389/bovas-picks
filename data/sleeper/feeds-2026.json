@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-10T05:14:20.041Z",
+ "generated": "2026-12-11T07:17:26.953Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
@@ -901,7 +901,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1796879659811,
+   "fetchedAt": 1796973446782,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -1893,10 +1893,15 @@
      "entrants": 18
     },
     "14": {
-     "rows": [],
-     "submitted": 83,
-     "revealed": 0,
-     "locked": 83,
+     "rows": [
+      {
+       "team": "MIN",
+       "count": 8
+      }
+     ],
+     "submitted": 116,
+     "revealed": 8,
+     "locked": 108,
      "entrants": 18
     }
    },
@@ -2234,6 +2239,9 @@
        "GB",
        "SF",
        "WAS"
+      ],
+      "14": [
+       "MIN"
       ]
      },
      "tiebreakers": {
@@ -2629,6 +2637,9 @@
        "GB",
        "SF",
        "SEA"
+      ],
+      "14": [
+       "MIN"
       ]
      },
      "tiebreakers": {
@@ -2826,6 +2837,9 @@
        "GB",
        "SF",
        "WAS"
+      ],
+      "14": [
+       "MIN"
       ]
      },
      "tiebreakers": {
@@ -3031,6 +3045,9 @@
        "GB",
        "SF",
        "WAS"
+      ],
+      "14": [
+       "MIN"
       ]
      },
      "tiebreakers": {
@@ -3439,6 +3456,9 @@
        "GB",
        "SF",
        "SEA"
+      ],
+      "14": [
+       "MIN"
       ]
      },
      "tiebreakers": {
@@ -4346,6 +4366,9 @@
        "SF",
        "SEA",
        "TB"
+      ],
+      "14": [
+       "MIN"
       ]
      },
      "tiebreakers": {
@@ -5141,6 +5164,9 @@
        "SF",
        "HOU",
        "WAS"
+      ],
+      "14": [
+       "MIN"
       ]
      },
      "tiebreakers": {
@@ -5341,6 +5367,9 @@
        "GB",
        "SEA",
        "TB"
+      ],
+      "14": [
+       "MIN"
       ]
      },
      "tiebreakers": {
@@ -5415,7 +5444,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1796879660038,
+   "fetchedAt": 1796973446950,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
