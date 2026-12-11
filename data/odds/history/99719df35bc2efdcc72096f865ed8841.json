@@ -1572,5 +1572,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-12-10T16:56:51.194903+00:00"
+ },
+ {
+  "id": "99719df35bc2efdcc72096f865ed8841",
+  "commenceTime": "2026-12-20T18:00:00Z",
+  "home": "Green Bay Packers",
+  "away": "Miami Dolphins",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.9217,
+  "rawAwayProb": 0.1225,
+  "homeWinProb": 0.8827,
+  "awayWinProb": 0.1173,
+  "vig": 0.0442,
+  "total": 42.5,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-12-11T08:33:22.354736+00:00"
  }
 ]

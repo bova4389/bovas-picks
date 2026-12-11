@@ -1448,5 +1448,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-10T16:56:51.194903+00:00"
+ },
+ {
+  "id": "f5ab9d8455daf9e2a6c4c443fe0cd19f",
+  "commenceTime": "2026-12-13T21:25:00Z",
+  "home": "Seattle Seahawks",
+  "away": "New York Giants",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.8069,
+  "rawAwayProb": 0.236,
+  "homeWinProb": 0.7737,
+  "awayWinProb": 0.2263,
+  "vig": 0.0429,
+  "total": 40.0,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-11T08:33:22.354736+00:00"
  }
 ]

@@ -497,19 +497,19 @@
     },
     "14": {
       "week": 14,
-      "builtAt": "2026-12-10T16:56:55.368Z",
-      "oddsFetchedAt": "2026-12-10T16:56:51.194903+00:00",
+      "builtAt": "2026-12-11T08:33:25.888Z",
+      "oddsFetchedAt": "2026-12-11T08:33:22.354736+00:00",
       "confidence": "firming",
       "exposure": {
         "tickets": 1,
         "games": 1,
-        "pAllLose": 0.096
+        "pAllLose": 0.0948
       },
       "picks": [
         {
           "pool": "deadpool",
           "team": "CHI",
-          "p": 0.904,
+          "p": 0.9052,
           "gap": 0,
           "fvCost": -0.0769,
           "share": null,
