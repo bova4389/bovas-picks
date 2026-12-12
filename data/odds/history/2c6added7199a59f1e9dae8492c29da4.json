@@ -1732,5 +1732,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-11T08:33:22.354736+00:00"
+ },
+ {
+  "id": "2c6added7199a59f1e9dae8492c29da4",
+  "commenceTime": "2026-12-13T18:00:00Z",
+  "home": "Miami Dolphins",
+  "away": "Chicago Bears",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.0959,
+  "rawAwayProb": 0.9446,
+  "homeWinProb": 0.0922,
+  "awayWinProb": 0.9078,
+  "vig": 0.0405,
+  "total": 40.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-12T04:17:52.502135+00:00"
  }
 ]
