@@ -1764,5 +1764,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-12T20:51:01.041693+00:00"
+ },
+ {
+  "id": "c4877c048defcb80e0ab37c0688f37f6",
+  "commenceTime": "2026-12-14T01:20:00Z",
+  "home": "Green Bay Packers",
+  "away": "Buffalo Bills",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.4507,
+  "rawAwayProb": 0.5912,
+  "homeWinProb": 0.4326,
+  "awayWinProb": 0.5674,
+  "vig": 0.0419,
+  "total": 50.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-13T10:02:02.736085+00:00"
  }
 ]
