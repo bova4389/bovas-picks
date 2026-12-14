@@ -1636,5 +1636,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-12-13T10:02:02.736085+00:00"
+ },
+ {
+  "id": "1cb23c83ae4af84cffcdae6b31d06e83",
+  "commenceTime": "2026-12-20T18:00:00Z",
+  "home": "New York Giants",
+  "away": "Cleveland Browns",
+  "bookmakerCount": 8,
+  "rawHomeProb": 0.5939,
+  "rawAwayProb": 0.4482,
+  "homeWinProb": 0.5699,
+  "awayWinProb": 0.4301,
+  "vig": 0.0421,
+  "total": 38.5,
+  "totalBookCount": 7,
+  "bucket": 1,
+  "fetchedAt": "2026-12-14T05:04:01.202826+00:00"
  }
 ]

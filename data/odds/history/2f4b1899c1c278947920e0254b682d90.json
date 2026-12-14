@@ -1636,5 +1636,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-12-13T10:02:02.736085+00:00"
+ },
+ {
+  "id": "2f4b1899c1c278947920e0254b682d90",
+  "commenceTime": "2026-12-20T18:00:00Z",
+  "home": "Pittsburgh Steelers",
+  "away": "Baltimore Ravens",
+  "bookmakerCount": 5,
+  "rawHomeProb": 0.6141,
+  "rawAwayProb": 0.43,
+  "homeWinProb": 0.5882,
+  "awayWinProb": 0.4118,
+  "vig": 0.0441,
+  "total": 39.5,
+  "totalBookCount": 7,
+  "bucket": 1,
+  "fetchedAt": "2026-12-14T05:04:01.202826+00:00"
  }
 ]
