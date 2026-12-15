@@ -1,10 +1,10 @@
 {
  "season": 2026,
- "generated": "2026-12-14T05:18:23.111Z",
+ "generated": "2026-12-15T11:40:19.111Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
-   "currentWeek": 14,
+   "currentWeek": 15,
    "weeks": {
     "1": {
      "entrants": 20,
@@ -410,6 +410,15 @@
      "revealed": 4,
      "expected": 20,
      "complete": false
+    },
+    "15": {
+     "entrants": 0,
+     "distinctTeams": 0,
+     "picks": [],
+     "submitted": 0,
+     "revealed": 0,
+     "expected": 20,
+     "complete": false
     }
    },
    "entries": [
@@ -727,7 +736,7 @@
       "14": "LV"
      },
      "problems": [],
-     "alive": true,
+     "alive": false,
      "used": [
       "CHI",
       "SF",
@@ -925,7 +934,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1797225502886,
+   "fetchedAt": 1797334818957,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -934,7 +943,7 @@
   },
   "1400511807180828672": {
    "year": 2026,
-   "currentWeek": 14,
+   "currentWeek": 15,
    "weeks": {
     "1": {
      "rows": [
@@ -1943,6 +1952,10 @@
        "count": 11
       },
       {
+       "team": "JAC",
+       "count": 10
+      },
+      {
        "team": "SF",
        "count": 10
       },
@@ -1996,8 +2009,15 @@
       }
      ],
      "submitted": 144,
-     "revealed": 134,
-     "locked": 10,
+     "revealed": 144,
+     "locked": 0,
+     "entrants": 18
+    },
+    "15": {
+     "rows": [],
+     "submitted": 0,
+     "revealed": 0,
+     "locked": 0,
      "entrants": 18
     }
    },
@@ -2140,6 +2160,7 @@
       ],
       "14": [
        "DET",
+       "JAC",
        "CHI",
        "DEN",
        "LV",
@@ -2213,6 +2234,11 @@
        "guess": 55,
        "away": "DAL",
        "home": "SEA"
+      },
+      "14": {
+       "guess": 41,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -2348,6 +2374,7 @@
       "14": [
        "CLE",
        "DET",
+       "JAC",
        "CHI",
        "MIN",
        "DEN",
@@ -2548,6 +2575,7 @@
        "CLE",
        "DET",
        "BUF",
+       "JAC",
        "CHI",
        "DEN",
        "PHI",
@@ -2619,6 +2647,11 @@
        "guess": 48,
        "away": "DAL",
        "home": "SEA"
+      },
+      "14": {
+       "guess": 42,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -2762,6 +2795,7 @@
        "CAR",
        "CLE",
        "DET",
+       "JAC",
        "CHI",
        "MIN",
        "SEA",
@@ -2828,6 +2862,11 @@
        "guess": 37,
        "away": "CAR",
        "home": "TB"
+      },
+      "14": {
+       "guess": 38,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -3040,6 +3079,11 @@
        "guess": 52,
        "away": "DAL",
        "home": "SEA"
+      },
+      "14": {
+       "guess": 38,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -3181,6 +3225,7 @@
       ],
       "14": [
        "DET",
+       "JAC",
        "CHI",
        "MIN",
        "DEN",
@@ -3254,6 +3299,11 @@
        "guess": 46,
        "away": "DAL",
        "home": "SEA"
+      },
+      "14": {
+       "guess": 38,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -3469,6 +3519,11 @@
        "guess": 51,
        "away": "DAL",
        "home": "SEA"
+      },
+      "14": {
+       "guess": 35,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -3672,6 +3727,11 @@
        "guess": 57,
        "away": "DAL",
        "home": "SEA"
+      },
+      "14": {
+       "guess": 42,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -3815,6 +3875,7 @@
        "CAR",
        "CLE",
        "DET",
+       "JAC",
        "CHI",
        "DEN",
        "SEA",
@@ -3836,6 +3897,11 @@
        "guess": 35,
        "away": "CAR",
        "home": "TB"
+      },
+      "14": {
+       "guess": 35,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -4048,6 +4114,11 @@
        "guess": 46,
        "away": "DAL",
        "home": "SEA"
+      },
+      "14": {
+       "guess": 44,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -4356,6 +4427,7 @@
        "BAL",
        "CAR",
        "DET",
+       "JAC",
        "CHI",
        "LV",
        "SEA",
@@ -4422,6 +4494,11 @@
        "guess": 51,
        "away": "DAL",
        "home": "SEA"
+      },
+      "14": {
+       "guess": 44,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -4612,6 +4689,11 @@
        "guess": 55,
        "away": "CIN",
        "home": "WAS"
+      },
+      "14": {
+       "guess": 45,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -4756,6 +4838,7 @@
        "CLE",
        "DET",
        "BUF",
+       "JAC",
        "CHI",
        "SEA",
        "SF"
@@ -4826,6 +4909,11 @@
        "guess": 42,
        "away": "DAL",
        "home": "SEA"
+      },
+      "14": {
+       "guess": 42,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -4968,6 +5056,7 @@
       "14": [
        "DET",
        "BUF",
+       "JAC",
        "CHI",
        "DEN",
        "SEA",
@@ -5255,6 +5344,11 @@
        "guess": 38,
        "away": "DAL",
        "home": "SEA"
+      },
+      "14": {
+       "guess": 38,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -5398,6 +5492,7 @@
        "CAR",
        "DET",
        "BUF",
+       "JAC",
        "CHI",
        "MIN",
        "DEN",
@@ -5464,6 +5559,11 @@
        "guess": 53,
        "away": "DAL",
        "home": "SEA"
+      },
+      "14": {
+       "guess": 48,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     },
@@ -5679,6 +5779,11 @@
        "guess": 61,
        "away": "DAL",
        "home": "SEA"
+      },
+      "14": {
+       "guess": 52,
+       "away": "PIT",
+       "home": "JAC"
       }
      }
     }
@@ -5686,7 +5791,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1797225503109,
+   "fetchedAt": 1797334819109,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
