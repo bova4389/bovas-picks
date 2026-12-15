@@ -1652,5 +1652,21 @@
   "totalBookCount": 8,
   "bucket": 1,
   "fetchedAt": "2026-12-14T05:04:01.202826+00:00"
+ },
+ {
+  "id": "3b696c07ff6a1ef461d023a73db17584",
+  "commenceTime": "2026-12-20T18:00:00Z",
+  "home": "Tennessee Titans",
+  "away": "Indianapolis Colts",
+  "bookmakerCount": 6,
+  "rawHomeProb": 0.5324,
+  "rawAwayProb": 0.5146,
+  "homeWinProb": 0.5085,
+  "awayWinProb": 0.4915,
+  "vig": 0.047,
+  "total": 48.0,
+  "totalBookCount": 9,
+  "bucket": 1,
+  "fetchedAt": "2026-12-15T11:26:14.273453+00:00"
  }
 ]

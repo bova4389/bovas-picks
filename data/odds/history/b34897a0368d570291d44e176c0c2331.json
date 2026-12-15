@@ -1652,5 +1652,21 @@
   "totalBookCount": 7,
   "bucket": 1,
   "fetchedAt": "2026-12-14T05:04:01.202826+00:00"
+ },
+ {
+  "id": "b34897a0368d570291d44e176c0c2331",
+  "commenceTime": "2026-12-21T01:20:00Z",
+  "home": "Minnesota Vikings",
+  "away": "Detroit Lions",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.6632,
+  "rawAwayProb": 0.377,
+  "homeWinProb": 0.6376,
+  "awayWinProb": 0.3624,
+  "vig": 0.0402,
+  "total": 45.5,
+  "totalBookCount": 9,
+  "bucket": 1,
+  "fetchedAt": "2026-12-15T11:26:14.273453+00:00"
  }
 ]
