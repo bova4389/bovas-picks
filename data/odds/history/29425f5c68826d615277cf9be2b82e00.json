@@ -1524,5 +1524,21 @@
   "totalBookCount": 1,
   "bucket": 15,
   "fetchedAt": "2026-09-13T01:05:53.012441+00:00"
+ },
+ {
+  "id": "29425f5c68826d615277cf9be2b82e00",
+  "commenceTime": "2026-12-27T18:00:00Z",
+  "home": "Las Vegas Raiders",
+  "away": "Tennessee Titans",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.594,
+  "rawAwayProb": 0.4505,
+  "homeWinProb": 0.5687,
+  "awayWinProb": 0.4313,
+  "vig": 0.0445,
+  "total": 49.5,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-12-16T06:58:15.166842+00:00"
  }
 ]

@@ -1668,5 +1668,21 @@
   "totalBookCount": 8,
   "bucket": 1,
   "fetchedAt": "2026-12-15T11:26:14.273453+00:00"
+ },
+ {
+  "id": "000fc688beb4fc004ecdad115d9adb1c",
+  "commenceTime": "2026-12-20T18:00:00Z",
+  "home": "Carolina Panthers",
+  "away": "Cincinnati Bengals",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.3784,
+  "rawAwayProb": 0.6619,
+  "homeWinProb": 0.3637,
+  "awayWinProb": 0.6363,
+  "vig": 0.0403,
+  "total": 55.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-16T06:58:15.166842+00:00"
  }
 ]

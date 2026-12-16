@@ -1272,5 +1272,21 @@
   "vig": 0.0431,
   "bucket": 15,
   "fetchedAt": "2026-09-09T17:50:05.219979+00:00"
+ },
+ {
+  "id": "669a7b568c2a64f9a136dadb0eda1da8",
+  "commenceTime": "2026-12-27T18:00:00Z",
+  "home": "New York Jets",
+  "away": "New England Patriots",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.5827,
+  "rawAwayProb": 0.4616,
+  "homeWinProb": 0.558,
+  "awayWinProb": 0.442,
+  "vig": 0.0443,
+  "total": 41.25,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-12-16T06:58:15.166842+00:00"
  }
 ]
