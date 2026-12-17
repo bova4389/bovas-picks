@@ -1448,5 +1448,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-16T22:11:57.391715+00:00"
+ },
+ {
+  "id": "171aba127aaad3dcbe32a02fc194eb32",
+  "commenceTime": "2026-12-19T22:00:00Z",
+  "home": "Philadelphia Eagles",
+  "away": "Seattle Seahawks",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.1728,
+  "rawAwayProb": 0.8698,
+  "homeWinProb": 0.1657,
+  "awayWinProb": 0.8343,
+  "vig": 0.0426,
+  "total": 39.0,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-17T08:33:15.468606+00:00"
  }
 ]

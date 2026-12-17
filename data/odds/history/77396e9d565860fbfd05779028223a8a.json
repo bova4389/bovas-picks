@@ -1508,5 +1508,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-16T22:11:57.391715+00:00"
+ },
+ {
+  "id": "77396e9d565860fbfd05779028223a8a",
+  "commenceTime": "2026-12-20T21:25:00Z",
+  "home": "Los Angeles Rams",
+  "away": "Dallas Cowboys",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.6533,
+  "rawAwayProb": 0.3863,
+  "homeWinProb": 0.6284,
+  "awayWinProb": 0.3716,
+  "vig": 0.0396,
+  "total": 51.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-17T08:33:15.468606+00:00"
  }
 ]
