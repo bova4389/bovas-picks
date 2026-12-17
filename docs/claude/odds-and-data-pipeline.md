@@ -88,7 +88,12 @@ failure** until the answer is recorded in `TIEBREAKERS[<year>][<week>]` by away 
 soften this into "take the later game" or "take the last one on the sheet": the whole reason the
 flag exists is the week where that heuristic picks the wrong one of two, and a wrong tiebreaker
 loses the week silently, in the one week the tiebreaker mattered. 2026 weeks 1–15 all have exactly
-one Monday game, so the override table is empty; weeks 16–18 arrive later.
+one Monday game, so the override table is empty. Weeks 16–18 were parsed 2026-12-17 from Mike's
+"15 thru 18" workbook and merged in (the parser rewrites the whole file, so a partial workbook is
+parsed to scratch and its weeks merged, never written over weeks 1–14). Week 16 (Christmas) numbers
+all 16 games, Thursday included. **Week 18 has no Monday game** — the sheet prints the points box
+but every game is Sunday, flex times TBD — so it has no tiebreaker flag and the parser exits
+non-zero for that week. Once Mike says which game the points go on, set `tiebreaker: true` on it.
 
 **2. "Weekly picks" — every Sunday once games kick off.** Every entrant's card for the week: entry
 number, real name, nickname, their picked numbers, and their Monday-night tiebreaker guess. Row 2

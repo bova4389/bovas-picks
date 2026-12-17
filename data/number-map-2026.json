@@ -2046,6 +2046,444 @@
     "homeNum": 30,
     "tiebreaker": true
    }
+  ],
+  "16": [
+   {
+    "day": "Thursday",
+    "away": "Texans",
+    "home": "Eagles",
+    "counts": true,
+    "awayNum": 1,
+    "homeNum": 2,
+    "tiebreaker": false
+   },
+   {
+    "day": "Friday",
+    "away": "Packers",
+    "home": "Bears",
+    "counts": true,
+    "awayNum": 3,
+    "homeNum": 4,
+    "tiebreaker": false
+   },
+   {
+    "day": "Friday",
+    "away": "Bills",
+    "home": "Broncos",
+    "counts": true,
+    "awayNum": 5,
+    "homeNum": 6,
+    "tiebreaker": false
+   },
+   {
+    "day": "Friday",
+    "away": "Rams",
+    "home": "Seahawks",
+    "counts": true,
+    "awayNum": 7,
+    "homeNum": 8,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Bengals",
+    "home": "Colts",
+    "counts": true,
+    "awayNum": 9,
+    "homeNum": 10,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Commanders",
+    "home": "Vikings",
+    "counts": true,
+    "awayNum": 11,
+    "homeNum": 12,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Buccaneers",
+    "home": "Falcons",
+    "counts": true,
+    "awayNum": 13,
+    "homeNum": 14,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Panthers",
+    "home": "Steelers",
+    "counts": true,
+    "awayNum": 15,
+    "homeNum": 16,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Browns",
+    "home": "Ravens",
+    "counts": true,
+    "awayNum": 17,
+    "homeNum": 18,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Chargers",
+    "home": "Dolphins",
+    "counts": true,
+    "awayNum": 19,
+    "homeNum": 20,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Cardinals",
+    "home": "Saints",
+    "counts": true,
+    "awayNum": 21,
+    "homeNum": 22,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Patriots",
+    "home": "Jets",
+    "counts": true,
+    "awayNum": 23,
+    "homeNum": 24,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Titans",
+    "home": "Raiders",
+    "counts": true,
+    "awayNum": 25,
+    "homeNum": 26,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "49ers",
+    "home": "Chiefs",
+    "counts": true,
+    "awayNum": 27,
+    "homeNum": 28,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Jaguars",
+    "home": "Cowboys",
+    "counts": true,
+    "awayNum": 29,
+    "homeNum": 30,
+    "tiebreaker": false
+   },
+   {
+    "day": "Monday",
+    "away": "Giants",
+    "home": "Lions",
+    "counts": true,
+    "awayNum": 31,
+    "homeNum": 32,
+    "tiebreaker": true
+   }
+  ],
+  "17": [
+   {
+    "day": "Thursday",
+    "away": "Ravens",
+    "home": "Bengals",
+    "counts": false,
+    "awayNum": null,
+    "homeNum": null,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Saints",
+    "home": "Falcons",
+    "counts": true,
+    "awayNum": 1,
+    "homeNum": 2,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Seahawks",
+    "home": "Panthers",
+    "counts": true,
+    "awayNum": 3,
+    "homeNum": 4,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Colts",
+    "home": "Browns",
+    "counts": true,
+    "awayNum": 5,
+    "homeNum": 6,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Giants",
+    "home": "Cowboys",
+    "counts": true,
+    "awayNum": 7,
+    "homeNum": 8,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Bills",
+    "home": "Dolphins",
+    "counts": true,
+    "awayNum": 9,
+    "homeNum": 10,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Vikings",
+    "home": "Jets",
+    "counts": true,
+    "awayNum": 11,
+    "homeNum": 12,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Steelers",
+    "home": "Titans",
+    "counts": true,
+    "awayNum": 13,
+    "homeNum": 14,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Raiders",
+    "home": "Cardinals",
+    "counts": true,
+    "awayNum": 15,
+    "homeNum": 16,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Lions",
+    "home": "Bears",
+    "counts": true,
+    "awayNum": 17,
+    "homeNum": 18,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Eagles",
+    "home": "49ers",
+    "counts": true,
+    "awayNum": 19,
+    "homeNum": 20,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Commanders",
+    "home": "Jaguars",
+    "counts": true,
+    "awayNum": 21,
+    "homeNum": 22,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Chiefs",
+    "home": "Chargers",
+    "counts": true,
+    "awayNum": 23,
+    "homeNum": 24,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Broncos",
+    "home": "Patriots",
+    "counts": true,
+    "awayNum": 25,
+    "homeNum": 26,
+    "tiebreaker": false
+   },
+   {
+    "day": "Saturday",
+    "away": "Rams",
+    "home": "Buccaneers",
+    "counts": true,
+    "awayNum": 27,
+    "homeNum": 28,
+    "tiebreaker": false
+   },
+   {
+    "day": "Monday",
+    "away": "Texans",
+    "home": "Packers",
+    "counts": true,
+    "awayNum": 29,
+    "homeNum": 30,
+    "tiebreaker": true
+   }
+  ],
+  "18": [
+   {
+    "day": "Sunday",
+    "away": "49ers",
+    "home": "Cardinals",
+    "counts": true,
+    "awayNum": 1,
+    "homeNum": 2,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Steelers",
+    "home": "Ravens",
+    "counts": true,
+    "awayNum": 3,
+    "homeNum": 4,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Jets",
+    "home": "Bills",
+    "counts": true,
+    "awayNum": 5,
+    "homeNum": 6,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Falcons",
+    "home": "Panthers",
+    "counts": true,
+    "awayNum": 7,
+    "homeNum": 8,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Browns",
+    "home": "Bengals",
+    "counts": true,
+    "awayNum": 9,
+    "homeNum": 10,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Chargers",
+    "home": "Broncos",
+    "counts": true,
+    "awayNum": 11,
+    "homeNum": 12,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Lions",
+    "home": "Packers",
+    "counts": true,
+    "awayNum": 13,
+    "homeNum": 14,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Titans",
+    "home": "Texans",
+    "counts": true,
+    "awayNum": 15,
+    "homeNum": 16,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Jaguars",
+    "home": "Colts",
+    "counts": true,
+    "awayNum": 17,
+    "homeNum": 18,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Raiders",
+    "home": "Chiefs",
+    "counts": true,
+    "awayNum": 19,
+    "homeNum": 20,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Seahawks",
+    "home": "Rams",
+    "counts": true,
+    "awayNum": 21,
+    "homeNum": 22,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Bears",
+    "home": "Vikings",
+    "counts": true,
+    "awayNum": 23,
+    "homeNum": 24,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Dolphins",
+    "home": "Patriots",
+    "counts": true,
+    "awayNum": 25,
+    "homeNum": 26,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Buccaneers",
+    "home": "Saints",
+    "counts": true,
+    "awayNum": 27,
+    "homeNum": 28,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Eagles",
+    "home": "Giants",
+    "counts": true,
+    "awayNum": 29,
+    "homeNum": 30,
+    "tiebreaker": false
+   },
+   {
+    "day": "Sunday",
+    "away": "Cowboys",
+    "home": "Commanders",
+    "counts": true,
+    "awayNum": 31,
+    "homeNum": 32,
+    "tiebreaker": false
+   }
   ]
  },
  "byes": {
@@ -2104,6 +2542,9 @@
    "Cardinals",
    "Cowboys"
   ],
-  "15": []
+  "15": [],
+  "16": [],
+  "17": [],
+  "18": []
  }
 }
