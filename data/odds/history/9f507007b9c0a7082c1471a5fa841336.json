@@ -1732,5 +1732,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-17T17:14:27.341278+00:00"
+ },
+ {
+  "id": "9f507007b9c0a7082c1471a5fa841336",
+  "commenceTime": "2026-12-20T21:25:00Z",
+  "home": "Las Vegas Raiders",
+  "away": "Denver Broncos",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.2854,
+  "rawAwayProb": 0.756,
+  "homeWinProb": 0.2741,
+  "awayWinProb": 0.7259,
+  "vig": 0.0414,
+  "total": 45.0,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-17T21:21:17.019678+00:00"
  }
 ]
