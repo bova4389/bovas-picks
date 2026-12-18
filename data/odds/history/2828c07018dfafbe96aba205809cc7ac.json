@@ -1620,5 +1620,21 @@
   "totalBookCount": 8,
   "bucket": 1,
   "fetchedAt": "2026-12-18T02:28:07.532240+00:00"
+ },
+ {
+  "id": "2828c07018dfafbe96aba205809cc7ac",
+  "commenceTime": "2026-12-25T18:00:00Z",
+  "home": "Chicago Bears",
+  "away": "Green Bay Packers",
+  "bookmakerCount": 5,
+  "rawHomeProb": 0.7002,
+  "rawAwayProb": 0.3444,
+  "homeWinProb": 0.6703,
+  "awayWinProb": 0.3297,
+  "vig": 0.0447,
+  "total": 49.0,
+  "totalBookCount": 8,
+  "bucket": 1,
+  "fetchedAt": "2026-12-18T11:25:37.952672+00:00"
  }
 ]
