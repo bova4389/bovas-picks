@@ -1428,5 +1428,21 @@
   "totalBookCount": 3,
   "bucket": 1,
   "fetchedAt": "2026-12-18T18:59:11.821511+00:00"
+ },
+ {
+  "id": "fc7cce3ae7c73cc7151357829e11b6d5",
+  "commenceTime": "2026-12-27T21:25:00Z",
+  "home": "Kansas City Chiefs",
+  "away": "San Francisco 49ers",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.4616,
+  "rawAwayProb": 0.5831,
+  "homeWinProb": 0.4419,
+  "awayWinProb": 0.5581,
+  "vig": 0.0447,
+  "total": 48.5,
+  "totalBookCount": 3,
+  "bucket": 1,
+  "fetchedAt": "2026-12-18T23:44:34.133776+00:00"
  }
 ]
