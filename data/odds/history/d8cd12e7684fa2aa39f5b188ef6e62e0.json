@@ -1844,5 +1844,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-19T14:17:17.175353+00:00"
+ },
+ {
+  "id": "d8cd12e7684fa2aa39f5b188ef6e62e0",
+  "commenceTime": "2026-12-20T21:05:00Z",
+  "home": "Arizona Cardinals",
+  "away": "New York Jets",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.3446,
+  "rawAwayProb": 0.6977,
+  "homeWinProb": 0.3306,
+  "awayWinProb": 0.6694,
+  "vig": 0.0424,
+  "total": 43.0,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-19T20:19:18.510095+00:00"
  }
 ]

@@ -1700,5 +1700,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-12-19T14:17:17.175353+00:00"
+ },
+ {
+  "id": "ca92c191ebf7361ea56f9bbc09a5f51b",
+  "commenceTime": "2026-12-29T01:15:00Z",
+  "home": "Detroit Lions",
+  "away": "New York Giants",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.7482,
+  "rawAwayProb": 0.2963,
+  "homeWinProb": 0.7163,
+  "awayWinProb": 0.2837,
+  "vig": 0.0444,
+  "total": 49.5,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-12-19T20:19:18.510095+00:00"
  }
 ]

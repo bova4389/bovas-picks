@@ -1448,5 +1448,21 @@
   "totalBookCount": 8,
   "bucket": 1,
   "fetchedAt": "2026-12-19T14:17:17.175353+00:00"
+ },
+ {
+  "id": "f1af9705dbd2bbe4f1555f080ad06ba2",
+  "commenceTime": "2026-12-26T01:15:00Z",
+  "home": "Seattle Seahawks",
+  "away": "Los Angeles Rams",
+  "bookmakerCount": 5,
+  "rawHomeProb": 0.7006,
+  "rawAwayProb": 0.3433,
+  "homeWinProb": 0.6711,
+  "awayWinProb": 0.3289,
+  "vig": 0.0438,
+  "total": 40.5,
+  "totalBookCount": 8,
+  "bucket": 1,
+  "fetchedAt": "2026-12-19T20:19:18.510095+00:00"
  }
 ]
