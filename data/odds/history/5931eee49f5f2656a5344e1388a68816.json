@@ -1828,5 +1828,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-19T08:01:27.643048+00:00"
+ },
+ {
+  "id": "5931eee49f5f2656a5344e1388a68816",
+  "commenceTime": "2026-12-20T18:00:00Z",
+  "home": "Washington Commanders",
+  "away": "Atlanta Falcons",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.7205,
+  "rawAwayProb": 0.3212,
+  "homeWinProb": 0.6916,
+  "awayWinProb": 0.3084,
+  "vig": 0.0418,
+  "total": 41.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-19T14:17:17.175353+00:00"
  }
 ]
