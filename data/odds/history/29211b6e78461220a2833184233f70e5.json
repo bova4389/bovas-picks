@@ -1812,5 +1812,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-18T23:44:34.133776+00:00"
+ },
+ {
+  "id": "29211b6e78461220a2833184233f70e5",
+  "commenceTime": "2026-12-20T18:00:00Z",
+  "home": "Houston Texans",
+  "away": "Jacksonville Jaguars",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.6713,
+  "rawAwayProb": 0.3695,
+  "homeWinProb": 0.645,
+  "awayWinProb": 0.355,
+  "vig": 0.0408,
+  "total": 40.0,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-19T08:01:27.643048+00:00"
  }
 ]

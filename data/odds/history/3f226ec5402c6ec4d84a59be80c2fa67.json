@@ -1668,5 +1668,21 @@
   "totalBookCount": 8,
   "bucket": 1,
   "fetchedAt": "2026-12-18T23:44:34.133776+00:00"
+ },
+ {
+  "id": "3f226ec5402c6ec4d84a59be80c2fa67",
+  "commenceTime": "2026-12-25T01:15:00Z",
+  "home": "Philadelphia Eagles",
+  "away": "Houston Texans",
+  "bookmakerCount": 5,
+  "rawHomeProb": 0.2957,
+  "rawAwayProb": 0.7479,
+  "homeWinProb": 0.2833,
+  "awayWinProb": 0.7167,
+  "vig": 0.0436,
+  "total": 40.75,
+  "totalBookCount": 8,
+  "bucket": 1,
+  "fetchedAt": "2026-12-19T08:01:27.643048+00:00"
  }
 ]
