@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-20T18:49:08.749Z",
+ "generated": "2026-12-21T00:40:05.126Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
@@ -951,7 +951,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1797792548538,
+   "fetchedAt": 1797813604997,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -2041,6 +2041,10 @@
        "count": 16
       },
       {
+       "team": "DEN",
+       "count": 15
+      },
+      {
        "team": "SF",
        "count": 13
       },
@@ -2057,12 +2061,24 @@
        "count": 11
       },
       {
+       "team": "LAR",
+       "count": 7
+      },
+      {
+       "team": "NYJ",
+       "count": 6
+      },
+      {
        "team": "IND",
        "count": 4
       },
       {
        "team": "PIT",
        "count": 3
+      },
+      {
+       "team": "ARI",
+       "count": 1
       },
       {
        "team": "BUF",
@@ -2082,8 +2098,8 @@
       }
      ],
      "submitted": 143,
-     "revealed": 95,
-     "locked": 48,
+     "revealed": 124,
+     "locked": 19,
      "entrants": 18
     }
    },
@@ -2238,6 +2254,7 @@
        "BUF",
        "CIN",
        "GB",
+       "DEN",
        "SEA",
        "TB",
        "IND",
@@ -2457,6 +2474,7 @@
        "SF"
       ],
       "15": [
+       "NYJ",
        "CIN",
        "GB",
        "SEA",
@@ -2668,6 +2686,7 @@
        "CIN",
        "GB",
        "HOU",
+       "DEN",
        "SEA",
        "SF",
        "WAS"
@@ -2893,7 +2912,9 @@
        "SF"
       ],
       "15": [
+       "NYJ",
        "GB",
+       "DEN",
        "SEA",
        "SF",
        "TB",
@@ -3112,6 +3133,7 @@
        "HOU"
       ],
       "15": [
+       "NYJ",
        "CIN",
        "GB",
        "SEA",
@@ -3340,9 +3362,12 @@
        "SF"
       ],
       "15": [
+       "NYJ",
        "GB",
+       "DEN",
        "SEA",
        "SF",
+       "LAR",
        "WAS"
       ]
      },
@@ -3566,8 +3591,11 @@
        "IND"
       ],
       "15": [
+       "ARI",
        "GB",
        "CLE",
+       "DEN",
+       "LAR",
        "TB",
        "WAS"
       ]
@@ -3792,6 +3820,7 @@
       "15": [
        "CIN",
        "GB",
+       "DEN",
        "SEA",
        "PIT",
        "WAS"
@@ -4008,6 +4037,7 @@
       ],
       "15": [
        "GB",
+       "DEN",
        "SEA",
        "SF",
        "TB",
@@ -4183,7 +4213,9 @@
       "15": [
        "CIN",
        "GB",
+       "DEN",
        "PIT",
+       "LAR",
        "TB",
        "WAS"
       ]
@@ -4405,8 +4437,10 @@
        "SF"
       ],
       "15": [
+       "NYJ",
        "CIN",
        "GB",
+       "DEN",
        "SEA",
        "TB",
        "IND"
@@ -4581,6 +4615,7 @@
       ],
       "15": [
        "GB",
+       "DEN",
        "SEA",
        "SF",
        "TB",
@@ -4804,6 +4839,7 @@
       "15": [
        "CIN",
        "GB",
+       "DEN",
        "SEA",
        "SF",
        "TB",
@@ -5005,9 +5041,12 @@
        "SF"
       ],
       "15": [
+       "NYJ",
        "GB",
+       "DEN",
        "SEA",
        "SF",
+       "LAR",
        "WAS"
       ]
      },
@@ -5233,6 +5272,7 @@
       "15": [
        "CIN",
        "GB",
+       "DEN",
        "SEA",
        "SF",
        "TB",
@@ -5455,9 +5495,11 @@
       ],
       "15": [
        "GB",
+       "DEN",
        "SEA",
        "PIT",
        "SF",
+       "LAR",
        "TB"
       ]
      },
@@ -5683,8 +5725,10 @@
       "15": [
        "CIN",
        "GB",
+       "DEN",
        "SEA",
        "SF",
+       "LAR",
        "TB"
       ]
      },
@@ -5908,6 +5952,7 @@
        "JAC",
        "SEA",
        "SF",
+       "LAR",
        "TB"
       ]
      },
@@ -5988,7 +6033,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1797792548746,
+   "fetchedAt": 1797813605123,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
