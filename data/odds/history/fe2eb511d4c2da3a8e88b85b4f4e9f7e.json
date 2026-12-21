@@ -1716,5 +1716,21 @@
   "totalBookCount": 4,
   "bucket": 1,
   "fetchedAt": "2026-12-20T01:58:39.470435+00:00"
+ },
+ {
+  "id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
+  "commenceTime": "2026-12-27T18:00:00Z",
+  "home": "Miami Dolphins",
+  "away": "Los Angeles Chargers",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.3503,
+  "rawAwayProb": 0.6924,
+  "homeWinProb": 0.3359,
+  "awayWinProb": 0.6641,
+  "vig": 0.0427,
+  "total": 41.5,
+  "totalBookCount": 9,
+  "bucket": 1,
+  "fetchedAt": "2026-12-21T22:04:17.575449+00:00"
  }
 ]

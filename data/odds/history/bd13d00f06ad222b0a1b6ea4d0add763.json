@@ -1732,5 +1732,21 @@
   "totalBookCount": 7,
   "bucket": 1,
   "fetchedAt": "2026-12-20T01:58:39.470435+00:00"
+ },
+ {
+  "id": "bd13d00f06ad222b0a1b6ea4d0add763",
+  "commenceTime": "2026-12-27T18:00:00Z",
+  "home": "Atlanta Falcons",
+  "away": "Tampa Bay Buccaneers",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.4249,
+  "rawAwayProb": 0.6158,
+  "homeWinProb": 0.4083,
+  "awayWinProb": 0.5917,
+  "vig": 0.0407,
+  "total": 42.5,
+  "totalBookCount": 9,
+  "bucket": 1,
+  "fetchedAt": "2026-12-21T22:04:17.575449+00:00"
  }
 ]

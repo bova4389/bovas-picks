@@ -1732,5 +1732,21 @@
   "totalBookCount": 7,
   "bucket": 1,
   "fetchedAt": "2026-12-20T01:58:39.470435+00:00"
+ },
+ {
+  "id": "cf5cefa5556bcd0156bd394171ef6c8e",
+  "commenceTime": "2026-12-27T01:00:00Z",
+  "home": "Minnesota Vikings",
+  "away": "Washington Commanders",
+  "bookmakerCount": 6,
+  "rawHomeProb": 0.7664,
+  "rawAwayProb": 0.2765,
+  "homeWinProb": 0.7349,
+  "awayWinProb": 0.2651,
+  "vig": 0.0429,
+  "total": 41.5,
+  "totalBookCount": 7,
+  "bucket": 1,
+  "fetchedAt": "2026-12-21T22:04:17.575449+00:00"
  }
 ]

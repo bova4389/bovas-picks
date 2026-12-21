@@ -1732,5 +1732,21 @@
   "totalBookCount": 7,
   "bucket": 1,
   "fetchedAt": "2026-12-20T01:58:39.470435+00:00"
+ },
+ {
+  "id": "b1c4ec04c3398a9efa25492000858384",
+  "commenceTime": "2026-12-28T01:20:00Z",
+  "home": "Dallas Cowboys",
+  "away": "Jacksonville Jaguars",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.3677,
+  "rawAwayProb": 0.6731,
+  "homeWinProb": 0.3533,
+  "awayWinProb": 0.6467,
+  "vig": 0.0408,
+  "total": 53.5,
+  "totalBookCount": 9,
+  "bucket": 1,
+  "fetchedAt": "2026-12-21T22:04:17.575449+00:00"
  }
 ]
