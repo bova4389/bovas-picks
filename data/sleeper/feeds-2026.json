@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-21T00:40:05.126Z",
+ "generated": "2026-12-21T06:14:31.382Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
@@ -951,7 +951,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1797813604997,
+   "fetchedAt": 1797833671260,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -2077,6 +2077,10 @@
        "count": 3
       },
       {
+       "team": "DET",
+       "count": 2
+      },
+      {
        "team": "ARI",
        "count": 1
       },
@@ -2095,11 +2099,15 @@
       {
        "team": "JAC",
        "count": 1
+      },
+      {
+       "team": "MIN",
+       "count": 1
       }
      ],
      "submitted": 143,
-     "revealed": 124,
-     "locked": 19,
+     "revealed": 127,
+     "locked": 16,
      "entrants": 18
     }
    },
@@ -3593,6 +3601,7 @@
       "15": [
        "ARI",
        "GB",
+       "DET",
        "CLE",
        "DEN",
        "LAR",
@@ -3820,6 +3829,7 @@
       "15": [
        "CIN",
        "GB",
+       "MIN",
        "DEN",
        "SEA",
        "PIT",
@@ -4037,6 +4047,7 @@
       ],
       "15": [
        "GB",
+       "DET",
        "DEN",
        "SEA",
        "SF",
@@ -6033,7 +6044,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1797813605123,
+   "fetchedAt": 1797833671380,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
