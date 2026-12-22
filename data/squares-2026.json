@@ -280,7 +280,7 @@
             "cols": [1, 7, 6, 2, 5, 9, 3, 4, 0, 8],
             "rows": [1, 5, 4, 6, 3, 8, 2, 7, 0, 9]
           },
-          "result": null
+          "result": {"awayScore": 14, "homeScore": 20, "awayLine": [0, 7, 7, 0], "homeLine": [14, 6, 0, 0], "detail": "Final"}
         },
         {
           "week": 16,
