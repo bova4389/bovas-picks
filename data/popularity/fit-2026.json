@@ -1,8 +1,8 @@
 {
   "season": 2026,
-  "k": 2.49,
-  "n": 334,
-  "games": 167,
+  "k": 2.38,
+  "n": 450,
+  "games": 225,
   "weeks": [
     1,
     2,
@@ -15,17 +15,21 @@
     9,
     10,
     11,
-    12
+    12,
+    13,
+    14,
+    15,
+    16
   ],
-  "rmse": 0.0875,
+  "rmse": 0.1003,
   "priceRule": "last odds snapshot before kickoff",
   "record": {
-    "intercept": -0.3067,
-    "price": 1.8791,
-    "record": 1.1809,
-    "games": 167,
-    "rmse": 0.0755,
-    "rmseK": 0.0875
+    "intercept": -0.2679,
+    "price": 1.8036,
+    "record": 1.4003,
+    "games": 225,
+    "rmse": 0.0869,
+    "rmseK": 0.1003
   },
-  "fittedAt": "2026-11-26T14:58:01Z"
+  "fittedAt": "2026-12-24T16:31:59Z"
 }
