@@ -24,12 +24,12 @@
   "rmse": 0.1003,
   "priceRule": "last odds snapshot before kickoff",
   "record": {
-    "intercept": -0.2679,
-    "price": 1.8036,
+    "intercept": -0.268,
+    "price": 1.8035,
     "record": 1.4003,
     "games": 225,
     "rmse": 0.0869,
     "rmseK": 0.1003
   },
-  "fittedAt": "2026-12-24T16:31:59Z"
+  "fittedAt": "2026-12-24T16:37:30Z"
 }

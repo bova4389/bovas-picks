@@ -2117,7 +2117,7 @@
    "k": 2.38,
    "cards": {
     "actual": {
-     "chance": 0.01041,
+     "chance": 0.01008,
      "correct": 6,
      "dogs": [
       {
@@ -2160,7 +2160,7 @@
      "mnf": 45
     },
     "rules": {
-     "chance": 0.01041,
+     "chance": 0.01008,
      "correct": 6,
      "dogs": [
       {
@@ -2197,7 +2197,7 @@
      "mnf": 45
     },
     "rulesKnown": {
-     "chance": 0.01834,
+     "chance": 0.01767,
      "correct": 8,
      "dogs": [
       {
@@ -2234,7 +2234,7 @@
      "mnf": 45
     },
     "best": {
-     "chance": 0.01834,
+     "chance": 0.01767,
      "correct": 8,
      "dogs": [
       {
@@ -2272,7 +2272,7 @@
     }
    },
    "random": 0.00385,
-   "actualWithRuleTiebreak": 0.01041,
+   "actualWithRuleTiebreak": 0.01008,
    "rank": 257,
    "myCorrect": 6,
    "top": 13,

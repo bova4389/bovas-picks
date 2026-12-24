@@ -1,7 +1,22 @@
 {
  "year": 2026,
  "week": 14,
- "answerKey": {},
+ "answerKey": {
+  "4": 1,
+  "5": 4,
+  "6": 6,
+  "7": 8,
+  "8": 9,
+  "9": 11,
+  "10": 13,
+  "11": 16,
+  "12": 17,
+  "13": 20,
+  "14": 22,
+  "15": 24,
+  "16": 25,
+  "17": 28
+ },
  "entries": [
   {
    "entry": 1,
@@ -24,7 +39,7 @@
     28
    ],
    "mnf": 51,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 2,
@@ -47,7 +62,7 @@
     28
    ],
    "mnf": 49,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 3,
@@ -70,7 +85,7 @@
     28
    ],
    "mnf": 28,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 6,
@@ -93,7 +108,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 7,
@@ -116,7 +131,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 8,
@@ -139,7 +154,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 6
   },
   {
    "entry": 9,
@@ -162,7 +177,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 10,
@@ -185,7 +200,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 7
   },
   {
    "entry": 11,
@@ -208,7 +223,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 7
   },
   {
    "entry": 12,
@@ -231,7 +246,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 13,
@@ -254,7 +269,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 14,
@@ -277,7 +292,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 15,
@@ -300,7 +315,7 @@
     27
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 16,
@@ -323,7 +338,7 @@
     27
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 18,
@@ -346,7 +361,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 19,
@@ -369,7 +384,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 12
   },
   {
    "entry": 20,
@@ -392,7 +407,7 @@
     28
    ],
    "mnf": 43,
-   "correct": null
+   "correct": 6
   },
   {
    "entry": 21,
@@ -415,7 +430,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 22,
@@ -438,7 +453,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 23,
@@ -461,7 +476,7 @@
     28
    ],
    "mnf": 43,
-   "correct": null
+   "correct": 12
   },
   {
    "entry": 24,
@@ -484,7 +499,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 25,
@@ -507,7 +522,7 @@
     28
    ],
    "mnf": 49,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 26,
@@ -530,7 +545,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 12
   },
   {
    "entry": 27,
@@ -553,7 +568,7 @@
     27
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 28,
@@ -576,7 +591,7 @@
     28
    ],
    "mnf": 37,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 29,
@@ -599,7 +614,7 @@
     28
    ],
    "mnf": 34,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 30,
@@ -622,7 +637,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 31,
@@ -645,7 +660,7 @@
     28
    ],
    "mnf": 36,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 32,
@@ -668,7 +683,7 @@
     28
    ],
    "mnf": 43,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 33,
@@ -691,7 +706,7 @@
     28
    ],
    "mnf": 31,
-   "correct": null
+   "correct": 7
   },
   {
    "entry": 35,
@@ -714,7 +729,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 36,
@@ -737,7 +752,7 @@
     28
    ],
    "mnf": 46,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 37,
@@ -760,7 +775,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 38,
@@ -783,7 +798,7 @@
     28
    ],
    "mnf": 35,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 39,
@@ -806,7 +821,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 40,
@@ -829,7 +844,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 41,
@@ -852,7 +867,7 @@
     28
    ],
    "mnf": 47,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 42,
@@ -875,7 +890,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 43,
@@ -898,7 +913,7 @@
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 44,
@@ -921,7 +936,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 45,
@@ -944,7 +959,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 46,
@@ -967,7 +982,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 47,
@@ -990,7 +1005,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 48,
@@ -1013,7 +1028,7 @@
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 49,
@@ -1036,7 +1051,7 @@
     28
    ],
    "mnf": 49,
-   "correct": null
+   "correct": 13
   },
   {
    "entry": 50,
@@ -1059,7 +1074,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 51,
@@ -1082,7 +1097,7 @@
     27
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 52,
@@ -1105,7 +1120,7 @@
     27
    ],
    "mnf": 34,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 53,
@@ -1128,7 +1143,7 @@
     27
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 54,
@@ -1151,7 +1166,7 @@
     28
    ],
    "mnf": 43,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 55,
@@ -1174,7 +1189,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 56,
@@ -1197,7 +1212,7 @@
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 57,
@@ -1220,7 +1235,7 @@
     28
    ],
    "mnf": 37,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 58,
@@ -1243,7 +1258,7 @@
     27
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 7
   },
   {
    "entry": 59,
@@ -1266,7 +1281,7 @@
     27
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 60,
@@ -1289,7 +1304,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 61,
@@ -1312,7 +1327,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 62,
@@ -1335,7 +1350,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 63,
@@ -1358,7 +1373,7 @@
     28
    ],
    "mnf": 46,
-   "correct": null
+   "correct": 7
   },
   {
    "entry": 64,
@@ -1381,7 +1396,7 @@
     27
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 7
   },
   {
    "entry": 65,
@@ -1404,7 +1419,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 66,
@@ -1427,7 +1442,7 @@
     28
    ],
    "mnf": 35,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 67,
@@ -1450,7 +1465,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 68,
@@ -1473,7 +1488,7 @@
     27
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 5
   },
   {
    "entry": 69,
@@ -1496,7 +1511,7 @@
     28
    ],
    "mnf": 37,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 70,
@@ -1519,7 +1534,7 @@
     28
    ],
    "mnf": 47,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 71,
@@ -1542,7 +1557,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 72,
@@ -1565,7 +1580,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 73,
@@ -1588,7 +1603,7 @@
     28
    ],
    "mnf": 36,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 74,
@@ -1611,7 +1626,7 @@
     28
    ],
    "mnf": 46,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 75,
@@ -1634,7 +1649,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 76,
@@ -1657,7 +1672,7 @@
     28
    ],
    "mnf": 35,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 77,
@@ -1680,7 +1695,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 78,
@@ -1703,7 +1718,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 79,
@@ -1726,7 +1741,7 @@
     27
    ],
    "mnf": 30,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 80,
@@ -1749,7 +1764,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 81,
@@ -1772,7 +1787,7 @@
     28
    ],
    "mnf": 32,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 82,
@@ -1795,7 +1810,7 @@
     27
    ],
    "mnf": 49,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 83,
@@ -1818,7 +1833,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 84,
@@ -1841,7 +1856,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 85,
@@ -1864,7 +1879,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 86,
@@ -1887,7 +1902,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 7
   },
   {
    "entry": 89,
@@ -1910,7 +1925,7 @@
     28
    ],
    "mnf": 36,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 90,
@@ -1933,7 +1948,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 91,
@@ -1956,7 +1971,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 92,
@@ -1979,7 +1994,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 93,
@@ -2002,7 +2017,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 94,
@@ -2025,7 +2040,7 @@
     28
    ],
    "mnf": 43,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 95,
@@ -2048,7 +2063,7 @@
     28
    ],
    "mnf": 46,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 96,
@@ -2071,7 +2086,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 97,
@@ -2094,7 +2109,7 @@
     28
    ],
    "mnf": 37,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 98,
@@ -2110,14 +2125,14 @@
     14,
     15,
     17,
-    91,
+    19,
     22,
     23,
     25,
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 99,
@@ -2140,7 +2155,7 @@
     28
    ],
    "mnf": 37,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 100,
@@ -2163,7 +2178,7 @@
     28
    ],
    "mnf": 49,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 101,
@@ -2186,7 +2201,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 102,
@@ -2209,7 +2224,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 103,
@@ -2232,7 +2247,7 @@
     27
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 104,
@@ -2255,7 +2270,7 @@
     28
    ],
    "mnf": 43,
-   "correct": null
+   "correct": 12
   },
   {
    "entry": 105,
@@ -2278,7 +2293,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 106,
@@ -2301,7 +2316,7 @@
     28
    ],
    "mnf": 43,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 107,
@@ -2324,7 +2339,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 108,
@@ -2347,7 +2362,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 109,
@@ -2370,7 +2385,7 @@
     27
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 111,
@@ -2393,7 +2408,7 @@
     28
    ],
    "mnf": 31,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 112,
@@ -2416,7 +2431,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 114,
@@ -2439,7 +2454,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 115,
@@ -2462,7 +2477,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 116,
@@ -2485,7 +2500,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 117,
@@ -2508,7 +2523,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 118,
@@ -2531,7 +2546,7 @@
     27
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 7
   },
   {
    "entry": 119,
@@ -2554,7 +2569,7 @@
     28
    ],
    "mnf": 55,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 120,
@@ -2576,7 +2591,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 7
   },
   {
    "entry": 121,
@@ -2599,7 +2614,7 @@
     28
    ],
    "mnf": 33,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 122,
@@ -2622,7 +2637,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 123,
@@ -2645,7 +2660,7 @@
     28
    ],
    "mnf": 49,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 124,
@@ -2668,7 +2683,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 125,
@@ -2691,7 +2706,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 126,
@@ -2714,7 +2729,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 127,
@@ -2737,7 +2752,7 @@
     28
    ],
    "mnf": 30,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 128,
@@ -2760,7 +2775,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 129,
@@ -2783,7 +2798,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 130,
@@ -2806,7 +2821,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 131,
@@ -2829,7 +2844,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 132,
@@ -2852,7 +2867,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 6
   },
   {
    "entry": 133,
@@ -2875,7 +2890,7 @@
     28
    ],
    "mnf": 46,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 134,
@@ -2898,7 +2913,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 135,
@@ -2921,7 +2936,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 136,
@@ -2944,7 +2959,7 @@
     28
    ],
    "mnf": 36,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 137,
@@ -2967,7 +2982,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 138,
@@ -2990,7 +3005,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 139,
@@ -3013,7 +3028,7 @@
     28
    ],
    "mnf": 37,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 140,
@@ -3036,7 +3051,7 @@
     28
    ],
    "mnf": 43,
-   "correct": null
+   "correct": 7
   },
   {
    "entry": 141,
@@ -3059,7 +3074,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 142,
@@ -3082,7 +3097,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 143,
@@ -3105,7 +3120,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 144,
@@ -3128,7 +3143,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 7
   },
   {
    "entry": 145,
@@ -3151,7 +3166,7 @@
     28
    ],
    "mnf": 46,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 146,
@@ -3174,7 +3189,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 147,
@@ -3197,7 +3212,7 @@
     27
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 148,
@@ -3220,7 +3235,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 149,
@@ -3243,7 +3258,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 150,
@@ -3266,7 +3281,7 @@
     28
    ],
    "mnf": 34,
-   "correct": null
+   "correct": 12
   },
   {
    "entry": 151,
@@ -3289,7 +3304,7 @@
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 152,
@@ -3312,7 +3327,7 @@
     27
    ],
    "mnf": 43,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 153,
@@ -3335,7 +3350,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 12
   },
   {
    "entry": 154,
@@ -3358,7 +3373,7 @@
     28
    ],
    "mnf": 58,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 155,
@@ -3381,7 +3396,7 @@
     28
    ],
    "mnf": 46,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 156,
@@ -3403,7 +3418,7 @@
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 157,
@@ -3426,7 +3441,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 158,
@@ -3449,7 +3464,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 159,
@@ -3472,7 +3487,7 @@
     28
    ],
    "mnf": 47,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 160,
@@ -3495,7 +3510,7 @@
     27
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 161,
@@ -3518,7 +3533,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 162,
@@ -3541,7 +3556,7 @@
     28
    ],
    "mnf": 53,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 163,
@@ -3564,7 +3579,7 @@
     28
    ],
    "mnf": 50,
-   "correct": null
+   "correct": 12
   },
   {
    "entry": 164,
@@ -3587,7 +3602,7 @@
     28
    ],
    "mnf": 33,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 165,
@@ -3610,7 +3625,7 @@
     28
    ],
    "mnf": 49,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 166,
@@ -3633,7 +3648,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 12
   },
   {
    "entry": 167,
@@ -3656,7 +3671,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 168,
@@ -3679,7 +3694,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 12
   },
   {
    "entry": 170,
@@ -3702,7 +3717,7 @@
     28
    ],
    "mnf": 37,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 171,
@@ -3725,7 +3740,7 @@
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 172,
@@ -3748,7 +3763,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 173,
@@ -3771,7 +3786,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 174,
@@ -3794,7 +3809,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 175,
@@ -3817,7 +3832,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 176,
@@ -3840,7 +3855,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 177,
@@ -3863,7 +3878,7 @@
     28
    ],
    "mnf": 37,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 178,
@@ -3886,7 +3901,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 179,
@@ -3909,7 +3924,7 @@
     27
    ],
    "mnf": 36,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 180,
@@ -3932,7 +3947,7 @@
     28
    ],
    "mnf": 58,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 181,
@@ -3955,7 +3970,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 182,
@@ -3978,7 +3993,7 @@
     28
    ],
    "mnf": 36,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 183,
@@ -4001,7 +4016,7 @@
     27
    ],
    "mnf": 26,
-   "correct": null
+   "correct": 6
   },
   {
    "entry": 184,
@@ -4024,7 +4039,7 @@
     27
    ],
    "mnf": 37,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 185,
@@ -4047,7 +4062,7 @@
     27
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 186,
@@ -4070,7 +4085,7 @@
     27
    ],
    "mnf": 32,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 187,
@@ -4093,7 +4108,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 188,
@@ -4116,7 +4131,7 @@
     28
    ],
    "mnf": 34,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 189,
@@ -4139,7 +4154,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 190,
@@ -4162,7 +4177,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 191,
@@ -4185,7 +4200,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 192,
@@ -4208,7 +4223,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 193,
@@ -4231,7 +4246,7 @@
     28
    ],
    "mnf": 37,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 194,
@@ -4254,7 +4269,7 @@
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 195,
@@ -4277,7 +4292,7 @@
     28
    ],
    "mnf": 36,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 198,
@@ -4300,7 +4315,7 @@
     28
    ],
    "mnf": 37,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 199,
@@ -4323,7 +4338,7 @@
     28
    ],
    "mnf": 46,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 200,
@@ -4346,7 +4361,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 201,
@@ -4369,7 +4384,7 @@
     28
    ],
    "mnf": 34,
-   "correct": null
+   "correct": 7
   },
   {
    "entry": 202,
@@ -4392,7 +4407,7 @@
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 203,
@@ -4415,7 +4430,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 204,
@@ -4438,7 +4453,7 @@
     28
    ],
    "mnf": 30,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 205,
@@ -4461,7 +4476,7 @@
     28
    ],
    "mnf": 35,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 207,
@@ -4484,7 +4499,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 208,
@@ -4507,7 +4522,7 @@
     28
    ],
    "mnf": 50,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 209,
@@ -4530,7 +4545,7 @@
     28
    ],
    "mnf": 47,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 210,
@@ -4553,7 +4568,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 211,
@@ -4576,7 +4591,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 212,
@@ -4599,7 +4614,7 @@
     28
    ],
    "mnf": 43,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 213,
@@ -4622,7 +4637,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 214,
@@ -4645,7 +4660,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 215,
@@ -4668,7 +4683,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 216,
@@ -4691,7 +4706,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 217,
@@ -4714,7 +4729,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 218,
@@ -4737,7 +4752,7 @@
     27
    ],
    "mnf": 43,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 219,
@@ -4760,7 +4775,7 @@
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 220,
@@ -4783,7 +4798,7 @@
     28
    ],
    "mnf": 28,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 221,
@@ -4806,7 +4821,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 222,
@@ -4829,7 +4844,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 223,
@@ -4852,7 +4867,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 224,
@@ -4875,7 +4890,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 225,
@@ -4898,7 +4913,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 227,
@@ -4921,7 +4936,7 @@
     27
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 229,
@@ -4944,7 +4959,7 @@
     28
    ],
    "mnf": 36,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 230,
@@ -4967,7 +4982,7 @@
     28
    ],
    "mnf": 49,
-   "correct": null
+   "correct": 12
   },
   {
    "entry": 231,
@@ -4990,7 +5005,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 232,
@@ -5013,7 +5028,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 233,
@@ -5036,7 +5051,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 234,
@@ -5059,7 +5074,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 235,
@@ -5082,7 +5097,7 @@
     27
    ],
    "mnf": 37,
-   "correct": null
+   "correct": 6
   },
   {
    "entry": 236,
@@ -5105,7 +5120,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 238,
@@ -5128,7 +5143,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 6
   },
   {
    "entry": 239,
@@ -5151,7 +5166,7 @@
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 7
   },
   {
    "entry": 240,
@@ -5174,7 +5189,7 @@
     28
    ],
    "mnf": 36,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 241,
@@ -5197,7 +5212,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 242,
@@ -5220,7 +5235,7 @@
     28
    ],
    "mnf": 51,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 243,
@@ -5243,7 +5258,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 244,
@@ -5266,7 +5281,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 12
   },
   {
    "entry": 245,
@@ -5289,7 +5304,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 247,
@@ -5312,7 +5327,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 248,
@@ -5335,7 +5350,7 @@
     28
    ],
    "mnf": 52,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 251,
@@ -5358,7 +5373,7 @@
     28
    ],
    "mnf": 45,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 252,
@@ -5381,7 +5396,7 @@
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 253,
@@ -5404,7 +5419,7 @@
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 254,
@@ -5427,7 +5442,7 @@
     28
    ],
    "mnf": 50,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 255,
@@ -5450,7 +5465,7 @@
     28
    ],
    "mnf": 53,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 256,
@@ -5473,7 +5488,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 257,
@@ -5496,7 +5511,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 258,
@@ -5519,7 +5534,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 259,
@@ -5542,7 +5557,7 @@
     28
    ],
    "mnf": 38,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 260,
@@ -5565,7 +5580,7 @@
     28
    ],
    "mnf": 40,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 261,
@@ -5588,7 +5603,7 @@
     27
    ],
    "mnf": 61,
-   "correct": null
+   "correct": 4
   },
   {
    "entry": 262,
@@ -5611,7 +5626,7 @@
     27
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 265,
@@ -5634,7 +5649,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 6
   },
   {
    "entry": 266,
@@ -5657,7 +5672,7 @@
     28
    ],
    "mnf": 51,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 268,
@@ -5680,7 +5695,7 @@
     28
    ],
    "mnf": 43,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 269,
@@ -5703,7 +5718,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 6
   },
   {
    "entry": 271,
@@ -5726,7 +5741,7 @@
     28
    ],
    "mnf": 34,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 272,
@@ -5749,7 +5764,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 273,
@@ -5772,7 +5787,7 @@
     28
    ],
    "mnf": 42,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 274,
@@ -5795,7 +5810,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 275,
@@ -5818,7 +5833,7 @@
     28
    ],
    "mnf": 44,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 277,
@@ -5841,7 +5856,7 @@
     27
    ],
    "mnf": 46,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 278,
@@ -5864,7 +5879,7 @@
     28
    ],
    "mnf": 41,
-   "correct": null
+   "correct": 8
   },
   {
    "entry": 279,
@@ -5887,7 +5902,7 @@
     28
    ],
    "mnf": 39,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 280,
@@ -5910,7 +5925,7 @@
     28
    ],
    "mnf": 59,
-   "correct": null
+   "correct": 10
   },
   {
    "entry": 281,
@@ -5933,7 +5948,7 @@
     28
    ],
    "mnf": 48,
-   "correct": null
+   "correct": 11
   },
   {
    "entry": 283,
@@ -5956,7 +5971,7 @@
     28
    ],
    "mnf": 47,
-   "correct": null
+   "correct": 9
   },
   {
    "entry": 284,
@@ -5979,7 +5994,7 @@
     28
    ],
    "mnf": 27,
-   "correct": null
+   "correct": 10
   }
  ]
 }
