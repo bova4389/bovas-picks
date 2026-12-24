@@ -1572,5 +1572,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-12-24T08:57:44.336040+00:00"
+ },
+ {
+  "id": "08abdb683fcb6d77f66baed136f47283",
+  "commenceTime": "2027-01-03T21:05:00Z",
+  "home": "Arizona Cardinals",
+  "away": "Las Vegas Raiders",
+  "bookmakerCount": 4,
+  "rawHomeProb": 0.4154,
+  "rawAwayProb": 0.6299,
+  "homeWinProb": 0.3974,
+  "awayWinProb": 0.6026,
+  "vig": 0.0453,
+  "total": 45.5,
+  "totalBookCount": 7,
+  "bucket": 1,
+  "fetchedAt": "2026-12-24T17:48:02.787030+00:00"
  }
 ]
