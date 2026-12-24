@@ -1556,5 +1556,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-12-23T19:58:03.682000+00:00"
+ },
+ {
+  "id": "c96a3e9e40569b4ed5a546dff131c61d",
+  "commenceTime": "2027-01-02T21:30:00Z",
+  "home": "Jacksonville Jaguars",
+  "away": "Washington Commanders",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.8181,
+  "rawAwayProb": 0.2223,
+  "homeWinProb": 0.7863,
+  "awayWinProb": 0.2137,
+  "vig": 0.0404,
+  "total": 46.5,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-12-24T08:57:44.336040+00:00"
  }
 ]
