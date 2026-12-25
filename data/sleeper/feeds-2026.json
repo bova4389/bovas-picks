@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-24T20:13:57.029Z",
+ "generated": "2026-12-25T06:58:45.855Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
@@ -960,7 +960,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1798143236894,
+   "fetchedAt": 1798181925720,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -2128,10 +2128,15 @@
      "entrants": 18
     },
     "16": {
-     "rows": [],
-     "submitted": 87,
-     "revealed": 0,
-     "locked": 87,
+     "rows": [
+      {
+       "team": "HOU",
+       "count": 11
+      }
+     ],
+     "submitted": 110,
+     "revealed": 11,
+     "locked": 99,
      "entrants": 18
     }
    },
@@ -2291,6 +2296,9 @@
        "TB",
        "IND",
        "WAS"
+      ],
+      "16": [
+       "HOU"
       ]
      },
      "tiebreakers": {
@@ -2519,6 +2527,9 @@
        "SF",
        "TB",
        "IND"
+      ],
+      "16": [
+       "HOU"
       ]
      },
      "tiebreakers": {
@@ -2729,6 +2740,9 @@
        "SEA",
        "SF",
        "WAS"
+      ],
+      "16": [
+       "HOU"
       ]
      },
      "tiebreakers": {
@@ -3191,6 +3205,9 @@
        "SF",
        "IND",
        "WAS"
+      ],
+      "16": [
+       "HOU"
       ]
      },
      "tiebreakers": {
@@ -3421,6 +3438,9 @@
        "SF",
        "LAR",
        "WAS"
+      ],
+      "16": [
+       "HOU"
       ]
      },
      "tiebreakers": {
@@ -3656,6 +3676,9 @@
        "LAR",
        "TB",
        "WAS"
+      ],
+      "16": [
+       "HOU"
       ]
      },
      "tiebreakers": {
@@ -4935,6 +4958,9 @@
        "SF",
        "TB",
        "WAS"
+      ],
+      "16": [
+       "HOU"
       ]
      },
      "tiebreakers": {
@@ -5145,6 +5171,9 @@
        "SF",
        "LAR",
        "WAS"
+      ],
+      "16": [
+       "HOU"
       ]
      },
      "tiebreakers": {
@@ -5380,6 +5409,9 @@
        "SF",
        "TB",
        "WAS"
+      ],
+      "16": [
+       "HOU"
       ]
      },
      "tiebreakers": {
@@ -5605,6 +5637,9 @@
        "SF",
        "LAR",
        "TB"
+      ],
+      "16": [
+       "HOU"
       ]
      },
      "tiebreakers": {
@@ -5840,6 +5875,9 @@
        "SF",
        "LAR",
        "TB"
+      ],
+      "16": [
+       "HOU"
       ]
      },
      "tiebreakers": {
@@ -6154,7 +6192,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1798143237023,
+   "fetchedAt": 1798181925852,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
