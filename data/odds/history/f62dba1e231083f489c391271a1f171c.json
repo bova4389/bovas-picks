@@ -1336,5 +1336,21 @@
   "totalBookCount": 7,
   "bucket": 1,
   "fetchedAt": "2026-12-24T17:48:02.787030+00:00"
+ },
+ {
+  "id": "f62dba1e231083f489c391271a1f171c",
+  "commenceTime": "2027-01-04T01:20:00Z",
+  "home": "New England Patriots",
+  "away": "Denver Broncos",
+  "bookmakerCount": 4,
+  "rawHomeProb": 0.4069,
+  "rawAwayProb": 0.639,
+  "homeWinProb": 0.3891,
+  "awayWinProb": 0.6109,
+  "vig": 0.0459,
+  "total": 39.0,
+  "totalBookCount": 7,
+  "bucket": 1,
+  "fetchedAt": "2026-12-25T00:20:24.567443+00:00"
  }
 ]

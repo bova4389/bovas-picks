@@ -1588,5 +1588,21 @@
   "totalBookCount": 7,
   "bucket": 1,
   "fetchedAt": "2026-12-24T17:48:02.787030+00:00"
+ },
+ {
+  "id": "be268ce293cf4fad1c0c867a3ca4c257",
+  "commenceTime": "2027-01-01T01:15:00Z",
+  "home": "Cincinnati Bengals",
+  "away": "Baltimore Ravens",
+  "bookmakerCount": 4,
+  "rawHomeProb": 0.7591,
+  "rawAwayProb": 0.2857,
+  "homeWinProb": 0.7266,
+  "awayWinProb": 0.2734,
+  "vig": 0.0448,
+  "total": 50.5,
+  "totalBookCount": 7,
+  "bucket": 1,
+  "fetchedAt": "2026-12-25T00:20:24.567443+00:00"
  }
 ]
