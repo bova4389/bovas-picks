@@ -1844,5 +1844,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-25T09:08:41.965429+00:00"
+ },
+ {
+  "id": "ca8982dccb6c3ae01525800317287f02",
+  "commenceTime": "2026-12-26T21:30:00Z",
+  "home": "Indianapolis Colts",
+  "away": "Cincinnati Bengals",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.2403,
+  "rawAwayProb": 0.8029,
+  "homeWinProb": 0.2304,
+  "awayWinProb": 0.7696,
+  "vig": 0.0432,
+  "total": 54.0,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-25T17:49:35.554803+00:00"
  }
 ]
