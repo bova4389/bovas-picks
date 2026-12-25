@@ -1604,5 +1604,21 @@
   "totalBookCount": 7,
   "bucket": 1,
   "fetchedAt": "2026-12-25T00:20:24.567443+00:00"
+ },
+ {
+  "id": "37bc346543da471e067b695b862ccfe9",
+  "commenceTime": "2027-01-05T01:15:00Z",
+  "home": "Green Bay Packers",
+  "away": "Houston Texans",
+  "bookmakerCount": 2,
+  "rawHomeProb": 0.6875,
+  "rawAwayProb": 0.3572,
+  "homeWinProb": 0.6581,
+  "awayWinProb": 0.3419,
+  "vig": 0.0446,
+  "total": 46.5,
+  "totalBookCount": 2,
+  "bucket": 1,
+  "fetchedAt": "2026-12-25T09:08:41.965429+00:00"
  }
 ]
