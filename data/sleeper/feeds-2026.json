@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-25T06:58:45.855Z",
+ "generated": "2026-12-25T20:05:41.283Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
@@ -432,11 +432,17 @@
      "complete": false
     },
     "16": {
-     "entrants": 0,
-     "distinctTeams": 0,
-     "picks": [],
+     "entrants": 1,
+     "distinctTeams": 1,
+     "picks": [
+      {
+       "team": "CHI",
+       "count": 1,
+       "pct": 100
+      }
+     ],
      "submitted": 3,
-     "revealed": 0,
+     "revealed": 1,
      "expected": 20,
      "complete": false
     }
@@ -820,7 +826,8 @@
       "12": "NYG",
       "13": "DEN",
       "14": "DET",
-      "15": "GB"
+      "15": "GB",
+      "16": "CHI"
      },
      "problems": [],
      "alive": true,
@@ -839,7 +846,8 @@
       "NYG",
       "DEN",
       "DET",
-      "GB"
+      "GB",
+      "CHI"
      ]
     },
     {
@@ -960,7 +968,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1798181925720,
+   "fetchedAt": 1798229141149,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -2132,11 +2140,15 @@
       {
        "team": "HOU",
        "count": 11
+      },
+      {
+       "team": "CHI",
+       "count": 6
       }
      ],
-     "submitted": 110,
-     "revealed": 11,
-     "locked": 99,
+     "submitted": 118,
+     "revealed": 17,
+     "locked": 101,
      "entrants": 18
     }
    },
@@ -2978,6 +2990,9 @@
        "SF",
        "TB",
        "WAS"
+      ],
+      "16": [
+       "CHI"
       ]
      },
      "tiebreakers": {
@@ -3678,6 +3693,7 @@
        "WAS"
       ],
       "16": [
+       "CHI",
        "HOU"
       ]
      },
@@ -4960,6 +4976,7 @@
        "WAS"
       ],
       "16": [
+       "CHI",
        "HOU"
       ]
      },
@@ -5173,6 +5190,7 @@
        "WAS"
       ],
       "16": [
+       "CHI",
        "HOU"
       ]
      },
@@ -5411,6 +5429,7 @@
        "WAS"
       ],
       "16": [
+       "CHI",
        "HOU"
       ]
      },
@@ -5639,6 +5658,7 @@
        "TB"
       ],
       "16": [
+       "CHI",
        "HOU"
       ]
      },
@@ -6192,7 +6212,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1798181925852,
+   "fetchedAt": 1798229141280,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
