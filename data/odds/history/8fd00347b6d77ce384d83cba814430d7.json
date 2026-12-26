@@ -1860,5 +1860,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-25T17:49:35.554803+00:00"
+ },
+ {
+  "id": "8fd00347b6d77ce384d83cba814430d7",
+  "commenceTime": "2026-12-27T18:00:00Z",
+  "home": "New Orleans Saints",
+  "away": "Arizona Cardinals",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.7348,
+  "rawAwayProb": 0.3073,
+  "homeWinProb": 0.7051,
+  "awayWinProb": 0.2949,
+  "vig": 0.0421,
+  "total": 45.0,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-26T00:11:13.715223+00:00"
  }
 ]

@@ -1844,5 +1844,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-25T17:49:35.554803+00:00"
+ },
+ {
+  "id": "126f27c71e8130ef87de0d137e833d9b",
+  "commenceTime": "2026-12-25T21:40:27Z",
+  "home": "Denver Broncos",
+  "away": "Buffalo Bills",
+  "bookmakerCount": 5,
+  "rawHomeProb": 0.6762,
+  "rawAwayProb": 0.3975,
+  "homeWinProb": 0.6298,
+  "awayWinProb": 0.3702,
+  "vig": 0.0737,
+  "total": 37.5,
+  "totalBookCount": 6,
+  "bucket": 0,
+  "fetchedAt": "2026-12-26T00:11:13.715223+00:00"
  }
 ]

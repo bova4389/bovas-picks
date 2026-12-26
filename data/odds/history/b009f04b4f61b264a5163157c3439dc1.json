@@ -1384,5 +1384,21 @@
   "totalBookCount": 7,
   "bucket": 1,
   "fetchedAt": "2026-12-25T17:49:35.554803+00:00"
+ },
+ {
+  "id": "b009f04b4f61b264a5163157c3439dc1",
+  "commenceTime": "2027-01-03T18:00:00Z",
+  "home": "Carolina Panthers",
+  "away": "Seattle Seahawks",
+  "bookmakerCount": 4,
+  "rawHomeProb": 0.3831,
+  "rawAwayProb": 0.661,
+  "homeWinProb": 0.3669,
+  "awayWinProb": 0.6331,
+  "vig": 0.0442,
+  "total": 45.5,
+  "totalBookCount": 7,
+  "bucket": 1,
+  "fetchedAt": "2026-12-26T00:11:13.715223+00:00"
  }
 ]
