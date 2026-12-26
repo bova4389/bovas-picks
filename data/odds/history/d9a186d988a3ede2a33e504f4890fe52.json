@@ -1636,5 +1636,21 @@
   "totalBookCount": 7,
   "bucket": 1,
   "fetchedAt": "2026-12-25T17:49:35.554803+00:00"
+ },
+ {
+  "id": "d9a186d988a3ede2a33e504f4890fe52",
+  "commenceTime": "2027-01-03T18:00:00Z",
+  "home": "Miami Dolphins",
+  "away": "Buffalo Bills",
+  "bookmakerCount": 3,
+  "rawHomeProb": 0.1004,
+  "rawAwayProb": 0.9429,
+  "homeWinProb": 0.0963,
+  "awayWinProb": 0.9037,
+  "vig": 0.0433,
+  "total": 46.5,
+  "totalBookCount": 4,
+  "bucket": 1,
+  "fetchedAt": "2026-12-26T08:45:39.716326+00:00"
  }
 ]
