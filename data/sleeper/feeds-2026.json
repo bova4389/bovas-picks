@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-27T19:07:57.144Z",
+ "generated": "2026-12-27T21:34:05.589Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
@@ -975,7 +975,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1798398477007,
+   "fetchedAt": 1798407245425,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -2185,6 +2185,10 @@
        "count": 5
       },
       {
+       "team": "LV",
+       "count": 5
+      },
+      {
        "team": "CLE",
        "count": 4
       },
@@ -2193,17 +2197,25 @@
        "count": 4
       },
       {
+       "team": "SF",
+       "count": 3
+      },
+      {
        "team": "DEN",
        "count": 2
       },
       {
        "team": "ATL",
        "count": 1
+      },
+      {
+       "team": "KC",
+       "count": 1
       }
      ],
      "submitted": 127,
-     "revealed": 96,
-     "locked": 31,
+     "revealed": 105,
+     "locked": 22,
      "entrants": 18
     }
    },
@@ -2368,6 +2380,7 @@
        "TB",
        "BUF",
        "CIN",
+       "KC",
        "LAC",
        "HOU",
        "CAR"
@@ -2604,6 +2617,7 @@
        "BUF",
        "MIN",
        "NO",
+       "LV",
        "HOU"
       ]
      },
@@ -3301,6 +3315,7 @@
        "MIN",
        "NO",
        "NE",
+       "LV",
        "HOU",
        "CAR"
       ]
@@ -4247,6 +4262,7 @@
       "16": [
        "TB",
        "CLE",
+       "SF",
        "LAC",
        "MIN",
        "NE",
@@ -4439,7 +4455,8 @@
        "BUF",
        "CIN",
        "MIN",
-       "NE"
+       "NE",
+       "LV"
       ]
      },
      "tiebreakers": {
@@ -4677,8 +4694,10 @@
        "CLE",
        "DEN",
        "CIN",
+       "SF",
        "MIN",
-       "NO"
+       "NO",
+       "LV"
       ]
      },
      "tiebreakers": {
@@ -5309,6 +5328,7 @@
       "16": [
        "CHI",
        "CIN",
+       "SF",
        "MIN",
        "NO",
        "HOU"
@@ -5786,6 +5806,7 @@
        "CHI",
        "CIN",
        "MIN",
+       "LV",
        "HOU",
        "SEA"
       ]
@@ -6354,7 +6375,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1798398477142,
+   "fetchedAt": 1798407245587,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
