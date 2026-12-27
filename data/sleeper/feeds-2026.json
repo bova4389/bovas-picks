@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-26T19:05:23.340Z",
+ "generated": "2026-12-27T19:07:57.144Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
@@ -432,17 +432,22 @@
      "complete": false
     },
     "16": {
-     "entrants": 1,
-     "distinctTeams": 1,
+     "entrants": 2,
+     "distinctTeams": 2,
      "picks": [
       {
        "team": "CHI",
        "count": 1,
-       "pct": 100
+       "pct": 50
+      },
+      {
+       "team": "NO",
+       "count": 1,
+       "pct": 50
       }
      ],
      "submitted": 3,
-     "revealed": 1,
+     "revealed": 2,
      "expected": 20,
      "complete": false
     }
@@ -871,7 +876,8 @@
       "12": "DAL",
       "13": "GB",
       "14": "CHI",
-      "15": "SEA"
+      "15": "SEA",
+      "16": "NO"
      },
      "problems": [],
      "alive": true,
@@ -890,7 +896,8 @@
       "DAL",
       "GB",
       "CHI",
-      "SEA"
+      "SEA",
+      "NO"
      ]
     },
     {
@@ -968,7 +975,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1798311923119,
+   "fetchedAt": 1798398477007,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -2138,8 +2145,32 @@
     "16": {
      "rows": [
       {
+       "team": "CIN",
+       "count": 13
+      },
+      {
+       "team": "MIN",
+       "count": 13
+      },
+      {
        "team": "HOU",
        "count": 11
+      },
+      {
+       "team": "NO",
+       "count": 11
+      },
+      {
+       "team": "LAC",
+       "count": 7
+      },
+      {
+       "team": "TB",
+       "count": 7
+      },
+      {
+       "team": "CAR",
+       "count": 6
       },
       {
        "team": "CHI",
@@ -2154,13 +2185,25 @@
        "count": 5
       },
       {
+       "team": "CLE",
+       "count": 4
+      },
+      {
+       "team": "NE",
+       "count": 4
+      },
+      {
        "team": "DEN",
        "count": 2
+      },
+      {
+       "team": "ATL",
+       "count": 1
       }
      ],
-     "submitted": 119,
-     "revealed": 30,
-     "locked": 89,
+     "submitted": 127,
+     "revealed": 96,
+     "locked": 31,
      "entrants": 18
     }
    },
@@ -2322,8 +2365,12 @@
        "WAS"
       ],
       "16": [
+       "TB",
        "BUF",
-       "HOU"
+       "CIN",
+       "LAC",
+       "HOU",
+       "CAR"
       ]
      },
      "tiebreakers": {
@@ -2555,6 +2602,8 @@
       ],
       "16": [
        "BUF",
+       "MIN",
+       "NO",
        "HOU"
       ]
      },
@@ -2768,6 +2817,10 @@
        "WAS"
       ],
       "16": [
+       "CIN",
+       "MIN",
+       "NO",
+       "NE",
        "HOU",
        "SEA"
       ]
@@ -3009,6 +3062,10 @@
       "16": [
        "CHI",
        "BUF",
+       "CIN",
+       "LAC",
+       "MIN",
+       "NO",
        "SEA"
       ]
      },
@@ -3239,7 +3296,13 @@
        "WAS"
       ],
       "16": [
-       "HOU"
+       "TB",
+       "LAC",
+       "MIN",
+       "NO",
+       "NE",
+       "HOU",
+       "CAR"
       ]
      },
      "tiebreakers": {
@@ -3472,7 +3535,12 @@
        "WAS"
       ],
       "16": [
-       "HOU"
+       "TB",
+       "CIN",
+       "LAC",
+       "NO",
+       "HOU",
+       "CAR"
       ]
      },
      "tiebreakers": {
@@ -3712,7 +3780,10 @@
       "16": [
        "CHI",
        "DEN",
+       "CIN",
+       "NO",
        "HOU",
+       "CAR",
        "SEA"
       ]
      },
@@ -4172,6 +4243,14 @@
        "SF",
        "TB",
        "WAS"
+      ],
+      "16": [
+       "TB",
+       "CLE",
+       "LAC",
+       "MIN",
+       "NE",
+       "CAR"
       ]
      },
      "tiebreakers": {
@@ -4356,7 +4435,11 @@
        "WAS"
       ],
       "16": [
-       "BUF"
+       "ATL",
+       "BUF",
+       "CIN",
+       "MIN",
+       "NE"
       ]
      },
      "tiebreakers": {
@@ -4591,7 +4674,11 @@
        "IND"
       ],
       "16": [
-       "DEN"
+       "CLE",
+       "DEN",
+       "CIN",
+       "MIN",
+       "NO"
       ]
      },
      "tiebreakers": {
@@ -5001,7 +5088,11 @@
        "WAS"
       ],
       "16": [
+       "TB",
        "CHI",
+       "CIN",
+       "MIN",
+       "NO",
        "HOU",
        "SEA"
       ]
@@ -5217,6 +5308,9 @@
       ],
       "16": [
        "CHI",
+       "CIN",
+       "MIN",
+       "NO",
        "HOU"
       ]
      },
@@ -5457,6 +5551,10 @@
       "16": [
        "CHI",
        "BUF",
+       "CIN",
+       "LAC",
+       "MIN",
+       "NO",
        "HOU"
       ]
      },
@@ -5686,6 +5784,8 @@
       ],
       "16": [
        "CHI",
+       "CIN",
+       "MIN",
        "HOU",
        "SEA"
       ]
@@ -5925,6 +6025,12 @@
        "TB"
       ],
       "16": [
+       "TB",
+       "CLE",
+       "CIN",
+       "LAC",
+       "MIN",
+       "NO",
        "HOU"
       ]
      },
@@ -6158,6 +6264,11 @@
        "TB"
       ],
       "16": [
+       "TB",
+       "CLE",
+       "CIN",
+       "MIN",
+       "CAR",
        "SEA"
       ]
      },
@@ -6243,7 +6354,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1798311923337,
+   "fetchedAt": 1798398477142,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
