@@ -1924,5 +1924,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-26T20:57:01.416592+00:00"
+ },
+ {
+  "id": "74cb0e112d069cdbda1671ae85531f43",
+  "commenceTime": "2026-12-27T18:00:00Z",
+  "home": "Pittsburgh Steelers",
+  "away": "Carolina Panthers",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.4346,
+  "rawAwayProb": 0.6071,
+  "homeWinProb": 0.4172,
+  "awayWinProb": 0.5828,
+  "vig": 0.0417,
+  "total": 43.0,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-27T02:39:06.271275+00:00"
  }
 ]
