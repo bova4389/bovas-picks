@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-27T21:34:05.589Z",
+ "generated": "2026-12-28T01:36:58.861Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
@@ -975,7 +975,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1798407245425,
+   "fetchedAt": 1798421818775,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -2161,6 +2161,10 @@
        "count": 11
       },
       {
+       "team": "JAC",
+       "count": 9
+      },
+      {
        "team": "LAC",
        "count": 7
       },
@@ -2214,8 +2218,8 @@
       }
      ],
      "submitted": 127,
-     "revealed": 105,
-     "locked": 22,
+     "revealed": 114,
+     "locked": 13,
      "entrants": 18
     }
    },
@@ -2614,6 +2618,7 @@
        "IND"
       ],
       "16": [
+       "JAC",
        "BUF",
        "MIN",
        "NO",
@@ -2831,6 +2836,7 @@
        "WAS"
       ],
       "16": [
+       "JAC",
        "CIN",
        "MIN",
        "NO",
@@ -3075,6 +3081,7 @@
       ],
       "16": [
        "CHI",
+       "JAC",
        "BUF",
        "CIN",
        "LAC",
@@ -3551,6 +3558,7 @@
       ],
       "16": [
        "TB",
+       "JAC",
        "CIN",
        "LAC",
        "NO",
@@ -3794,6 +3802,7 @@
       ],
       "16": [
        "CHI",
+       "JAC",
        "DEN",
        "CIN",
        "NO",
@@ -4452,6 +4461,7 @@
       ],
       "16": [
        "ATL",
+       "JAC",
        "BUF",
        "CIN",
        "MIN",
@@ -5327,6 +5337,7 @@
       ],
       "16": [
        "CHI",
+       "JAC",
        "CIN",
        "SF",
        "MIN",
@@ -5804,6 +5815,7 @@
       ],
       "16": [
        "CHI",
+       "JAC",
        "CIN",
        "MIN",
        "LV",
@@ -6287,6 +6299,7 @@
       "16": [
        "TB",
        "CLE",
+       "JAC",
        "CIN",
        "MIN",
        "CAR",
@@ -6375,7 +6388,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1798407245587,
+   "fetchedAt": 1798421818859,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
