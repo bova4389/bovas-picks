@@ -1716,5 +1716,21 @@
   "totalBookCount": 6,
   "bucket": 1,
   "fetchedAt": "2026-12-27T02:39:06.271275+00:00"
+ },
+ {
+  "id": "e5dd9cc3fd5452d55c250949e946743d",
+  "commenceTime": "2027-01-03T18:00:00Z",
+  "home": "Atlanta Falcons",
+  "away": "New Orleans Saints",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.4184,
+  "rawAwayProb": 0.6227,
+  "homeWinProb": 0.4019,
+  "awayWinProb": 0.5981,
+  "vig": 0.041,
+  "total": 45.0,
+  "totalBookCount": 9,
+  "bucket": 1,
+  "fetchedAt": "2026-12-28T23:48:43.401768+00:00"
  }
 ]

@@ -1700,5 +1700,21 @@
   "totalBookCount": 4,
   "bucket": 1,
   "fetchedAt": "2026-12-27T02:39:06.271275+00:00"
+ },
+ {
+  "id": "12089441cea51add4694cdde98b4a5b7",
+  "commenceTime": "2027-01-03T21:25:00Z",
+  "home": "Chicago Bears",
+  "away": "Detroit Lions",
+  "bookmakerCount": 6,
+  "rawHomeProb": 0.6823,
+  "rawAwayProb": 0.3611,
+  "homeWinProb": 0.6539,
+  "awayWinProb": 0.3461,
+  "vig": 0.0434,
+  "total": 51.25,
+  "totalBookCount": 6,
+  "bucket": 1,
+  "fetchedAt": "2026-12-28T23:48:43.401768+00:00"
  }
 ]
