@@ -1,10 +1,10 @@
 {
  "season": 2026,
- "generated": "2026-12-28T01:36:58.861Z",
+ "generated": "2026-12-29T07:38:09.135Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
-   "currentWeek": 16,
+   "currentWeek": 17,
    "weeks": {
     "1": {
      "entrants": 20,
@@ -432,22 +432,36 @@
      "complete": false
     },
     "16": {
-     "entrants": 2,
-     "distinctTeams": 2,
+     "entrants": 3,
+     "distinctTeams": 3,
      "picks": [
       {
        "team": "CHI",
        "count": 1,
-       "pct": 50
+       "pct": 33.3
+      },
+      {
+       "team": "DET",
+       "count": 1,
+       "pct": 33.3
       },
       {
        "team": "NO",
        "count": 1,
-       "pct": 50
+       "pct": 33.3
       }
      ],
      "submitted": 3,
-     "revealed": 2,
+     "revealed": 3,
+     "expected": 20,
+     "complete": false
+    },
+    "17": {
+     "entrants": 0,
+     "distinctTeams": 0,
+     "picks": [],
+     "submitted": 0,
+     "revealed": 0,
      "expected": 20,
      "complete": false
     }
@@ -528,7 +542,8 @@
       "12": "JAC",
       "13": "DEN",
       "14": "CHI",
-      "15": "GB"
+      "15": "GB",
+      "16": "DET"
      },
      "problems": [],
      "alive": true,
@@ -547,7 +562,8 @@
       "JAC",
       "DEN",
       "CHI",
-      "GB"
+      "GB",
+      "DET"
      ]
     },
     {
@@ -975,7 +991,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1798421818775,
+   "fetchedAt": 1798529888993,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -984,7 +1000,7 @@
   },
   "1400511807180828672": {
    "year": 2026,
-   "currentWeek": 16,
+   "currentWeek": 17,
    "weeks": {
     "1": {
      "rows": [
@@ -2153,6 +2169,10 @@
        "count": 13
       },
       {
+       "team": "DET",
+       "count": 12
+      },
+      {
        "team": "HOU",
        "count": 11
       },
@@ -2215,11 +2235,22 @@
       {
        "team": "KC",
        "count": 1
+      },
+      {
+       "team": "NYG",
+       "count": 1
       }
      ],
      "submitted": 127,
-     "revealed": 114,
-     "locked": 13,
+     "revealed": 127,
+     "locked": 0,
+     "entrants": 18
+    },
+    "17": {
+     "rows": [],
+     "submitted": 8,
+     "revealed": 0,
+     "locked": 8,
      "entrants": 18
     }
    },
@@ -2383,6 +2414,7 @@
       "16": [
        "TB",
        "BUF",
+       "DET",
        "CIN",
        "KC",
        "LAC",
@@ -2465,6 +2497,11 @@
        "guess": 42,
        "away": "NE",
        "home": "KC"
+      },
+      "16": {
+       "guess": 54,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     },
@@ -2620,6 +2657,7 @@
       "16": [
        "JAC",
        "BUF",
+       "DET",
        "MIN",
        "NO",
        "LV",
@@ -2676,6 +2714,11 @@
        "guess": 58,
        "away": "DAL",
        "home": "SEA"
+      },
+      "16": {
+       "guess": 45,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     },
@@ -2837,6 +2880,7 @@
       ],
       "16": [
        "JAC",
+       "DET",
        "CIN",
        "MIN",
        "NO",
@@ -2920,6 +2964,11 @@
        "guess": 41,
        "away": "NE",
        "home": "KC"
+      },
+      "16": {
+       "guess": 46,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     },
@@ -3160,6 +3209,11 @@
        "guess": 39,
        "away": "NE",
        "home": "KC"
+      },
+      "16": {
+       "guess": 50,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     },
@@ -3559,6 +3613,7 @@
       "16": [
        "TB",
        "JAC",
+       "DET",
        "CIN",
        "LAC",
        "NO",
@@ -3641,6 +3696,11 @@
        "guess": 38,
        "away": "NE",
        "home": "KC"
+      },
+      "16": {
+       "guess": 52,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     },
@@ -3886,6 +3946,11 @@
        "guess": 43,
        "away": "NE",
        "home": "KC"
+      },
+      "16": {
+       "guess": 46,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     },
@@ -4271,6 +4336,7 @@
       "16": [
        "TB",
        "CLE",
+       "DET",
        "SF",
        "LAC",
        "MIN",
@@ -4303,6 +4369,11 @@
        "guess": 35,
        "away": "NE",
        "home": "KC"
+      },
+      "16": {
+       "guess": 42,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     },
@@ -4463,6 +4534,7 @@
        "ATL",
        "JAC",
        "BUF",
+       "DET",
        "CIN",
        "MIN",
        "NE",
@@ -4544,6 +4616,11 @@
        "guess": 43,
        "away": "NE",
        "home": "KC"
+      },
+      "16": {
+       "guess": 47,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     },
@@ -4703,6 +4780,7 @@
       "16": [
        "CLE",
        "DEN",
+       "DET",
        "CIN",
        "SF",
        "MIN",
@@ -5119,6 +5197,7 @@
       "16": [
        "TB",
        "CHI",
+       "DET",
        "CIN",
        "MIN",
        "NO",
@@ -5176,6 +5255,11 @@
        "guess": 45,
        "away": "NE",
        "home": "KC"
+      },
+      "16": {
+       "guess": 45,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     },
@@ -5338,6 +5422,7 @@
       "16": [
        "CHI",
        "JAC",
+       "DET",
        "CIN",
        "SF",
        "MIN",
@@ -5420,6 +5505,11 @@
        "guess": 42,
        "away": "NE",
        "home": "KC"
+      },
+      "16": {
+       "guess": 42,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     },
@@ -5582,6 +5672,7 @@
       "16": [
        "CHI",
        "BUF",
+       "NYG",
        "CIN",
        "LAC",
        "MIN",
@@ -5654,6 +5745,11 @@
        "guess": 54,
        "away": "DAL",
        "home": "SEA"
+      },
+      "16": {
+       "guess": 52,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     },
@@ -5816,6 +5912,7 @@
       "16": [
        "CHI",
        "JAC",
+       "DET",
        "CIN",
        "MIN",
        "LV",
@@ -5898,6 +5995,11 @@
        "guess": 38,
        "away": "NE",
        "home": "KC"
+      },
+      "16": {
+       "guess": 51,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     },
@@ -6060,6 +6162,7 @@
       "16": [
        "TB",
        "CLE",
+       "DET",
        "CIN",
        "LAC",
        "MIN",
@@ -6137,6 +6240,11 @@
        "guess": 44,
        "away": "NE",
        "home": "KC"
+      },
+      "16": {
+       "guess": 48,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     },
@@ -6300,6 +6408,7 @@
        "TB",
        "CLE",
        "JAC",
+       "DET",
        "CIN",
        "MIN",
        "CAR",
@@ -6381,6 +6490,11 @@
        "guess": 51,
        "away": "NE",
        "home": "KC"
+      },
+      "16": {
+       "guess": 64,
+       "away": "NYG",
+       "home": "DET"
       }
      }
     }
@@ -6388,7 +6502,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1798421818859,
+   "fetchedAt": 1798529889131,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
