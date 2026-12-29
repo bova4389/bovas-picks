@@ -2451,26 +2451,197 @@
     }
    ],
    "tiedAtTop": 3
+  },
+  {
+   "week": 16,
+   "entrants": 260,
+   "games": 16,
+   "k": 2.38,
+   "cards": {
+    "actual": {
+     "chance": 0.0144,
+     "correct": 11,
+     "dogs": [
+      {
+       "team": "Packers",
+       "p": 0.379,
+       "share": 0.135,
+       "won": false
+      },
+      {
+       "team": "Broncos",
+       "p": 0.386,
+       "share": 0.227,
+       "won": false
+      },
+      {
+       "team": "Titans",
+       "p": 0.416,
+       "share": 0.204,
+       "won": false
+      },
+      {
+       "team": "Chiefs",
+       "p": 0.388,
+       "share": 0.204,
+       "won": true
+      },
+      {
+       "team": "Giants",
+       "p": 0.299,
+       "share": 0.065,
+       "won": false
+      }
+     ],
+     "mnf": 57
+    },
+    "chalk": {
+     "chance": 0.00653,
+     "correct": 14,
+     "dogs": [],
+     "mnf": 57
+    },
+    "rules": {
+     "chance": 0.01214,
+     "correct": 11,
+     "dogs": [
+      {
+       "team": "Broncos",
+       "p": 0.386,
+       "share": 0.227,
+       "won": false
+      },
+      {
+       "team": "Falcons",
+       "p": 0.419,
+       "share": 0.408,
+       "won": false
+      },
+      {
+       "team": "Titans",
+       "p": 0.416,
+       "share": 0.204,
+       "won": false
+      },
+      {
+       "team": "Chiefs",
+       "p": 0.388,
+       "share": 0.204,
+       "won": true
+      },
+      {
+       "team": "Giants",
+       "p": 0.299,
+       "share": 0.065,
+       "won": false
+      }
+     ],
+     "mnf": 57
+    },
+    "rulesKnown": {
+     "chance": 0.01346,
+     "correct": 12,
+     "dogs": [
+      {
+       "team": "Broncos",
+       "p": 0.386,
+       "share": 0.227,
+       "won": false
+      },
+      {
+       "team": "Titans",
+       "p": 0.416,
+       "share": 0.204,
+       "won": false
+      },
+      {
+       "team": "Chiefs",
+       "p": 0.388,
+       "share": 0.204,
+       "won": true
+      },
+      {
+       "team": "Giants",
+       "p": 0.299,
+       "share": 0.065,
+       "won": false
+      }
+     ],
+     "mnf": 57
+    },
+    "best": {
+     "chance": 0.02151,
+     "correct": 12,
+     "dogs": [
+      {
+       "team": "Packers",
+       "p": 0.379,
+       "share": 0.135,
+       "won": false
+      },
+      {
+       "team": "Rams",
+       "p": 0.362,
+       "share": 0.204,
+       "won": false
+      },
+      {
+       "team": "Titans",
+       "p": 0.416,
+       "share": 0.204,
+       "won": false
+      },
+      {
+       "team": "Chiefs",
+       "p": 0.388,
+       "share": 0.204,
+       "won": true
+      }
+     ],
+     "mnf": 57
+    }
+   },
+   "random": 0.00385,
+   "actualWithRuleTiebreak": 0.0144,
+   "rank": 138,
+   "myCorrect": 11,
+   "top": 14,
+   "median": 11.0,
+   "fieldDogsAvg": 3.95,
+   "mnfTotal": 27,
+   "marketTotal": 50.0,
+   "myMnf": 57,
+   "ruleMnf": 57,
+   "winners": [
+    {
+     "nick": "Porch Swing Angel",
+     "correct": 14,
+     "mnf": 36,
+     "dogs": 0,
+     "dogsWon": 0
+    }
+   ],
+   "tiedAtTop": 9
   }
  ],
  "calibration": [
   {
    "band": "50-60%",
-   "games": 55,
-   "favWon": 31,
-   "expected": 30.6
+   "games": 60,
+   "favWon": 35,
+   "expected": 33.5
   },
   {
    "band": "60-70%",
-   "games": 78,
-   "favWon": 51,
-   "expected": 50.0
+   "games": 84,
+   "favWon": 57,
+   "expected": 53.8
   },
   {
    "band": "70-80%",
-   "games": 52,
-   "favWon": 38,
-   "expected": 38.8
+   "games": 57,
+   "favWon": 42,
+   "expected": 42.5
   },
   {
    "band": "80-90%",
@@ -2485,231 +2656,231 @@
    "expected": 3.6
   }
  ],
- "fullSeasonWeeks": 15,
+ "fullSeasonWeeks": 16,
  "field": [
   {
-   "name": "Tyler Harris",
-   "nick": "Harrisite",
-   "weeks": 15,
-   "correct": 146,
-   "chalk": 139,
-   "dogs": 29,
-   "dogsWon": 18,
-   "wins": 1,
-   "top5": 1,
-   "vsChalk": 7,
+   "name": "James D'Amico",
+   "nick": "James D",
+   "weeks": 16,
+   "correct": 157,
+   "chalk": 153,
+   "dogs": 30,
+   "dogsWon": 16,
+   "wins": 0,
+   "top5": 0,
+   "vsChalk": 4,
    "me": false,
    "rank": 1
   },
   {
-   "name": "James D'Amico",
-   "nick": "James D",
-   "weeks": 15,
-   "correct": 145,
-   "chalk": 139,
-   "dogs": 26,
-   "dogsWon": 15,
+   "name": "Larry Niedert",
+   "nick": "DLN",
+   "weeks": 16,
+   "correct": 156,
+   "chalk": 153,
+   "dogs": 44,
+   "dogsWon": 23,
    "wins": 0,
    "top5": 0,
-   "vsChalk": 6,
+   "vsChalk": 3,
    "me": false,
    "rank": 2
   },
   {
-   "name": "Josh Colvenback",
-   "nick": "WhoDat",
-   "weeks": 15,
-   "correct": 144,
-   "chalk": 139,
-   "dogs": 24,
-   "dogsWon": 14,
-   "wins": 0,
-   "top5": 0,
-   "vsChalk": 5,
-   "me": false,
-   "rank": 3
-  },
-  {
-   "name": "Dick Degroat",
-   "nick": "Bills Dad",
-   "weeks": 15,
-   "correct": 143,
-   "chalk": 139,
-   "dogs": 24,
-   "dogsWon": 14,
-   "wins": 0,
-   "top5": 1,
-   "vsChalk": 4,
-   "me": false,
-   "rank": 4
-  },
-  {
-   "name": "Larry Niedert",
-   "nick": "DLN",
-   "weeks": 15,
-   "correct": 143,
-   "chalk": 139,
-   "dogs": 41,
-   "dogsWon": 22,
-   "wins": 0,
-   "top5": 0,
-   "vsChalk": 4,
-   "me": false,
-   "rank": 4
-  },
-  {
    "name": "Louis Batelli",
    "nick": "Frankie D",
-   "weeks": 15,
-   "correct": 143,
-   "chalk": 139,
-   "dogs": 21,
+   "weeks": 16,
+   "correct": 156,
+   "chalk": 153,
+   "dogs": 22,
    "dogsWon": 12,
    "wins": 0,
    "top5": 0,
-   "vsChalk": 4,
+   "vsChalk": 3,
    "me": false,
-   "rank": 4
+   "rank": 2
   },
   {
    "name": "Kyle Rayburn",
    "nick": "Lil Kyle",
-   "weeks": 15,
-   "correct": 143,
-   "chalk": 139,
-   "dogs": 33,
+   "weeks": 16,
+   "correct": 156,
+   "chalk": 153,
+   "dogs": 34,
    "dogsWon": 18,
    "wins": 0,
    "top5": 1,
-   "vsChalk": 4,
+   "vsChalk": 3,
    "me": false,
-   "rank": 4
-  },
-  {
-   "name": "Ervin Funke",
-   "nick": "Swingin",
-   "weeks": 15,
-   "correct": 143,
-   "chalk": 139,
-   "dogs": 26,
-   "dogsWon": 15,
-   "wins": 0,
-   "top5": 1,
-   "vsChalk": 4,
-   "me": false,
-   "rank": 4
+   "rank": 2
   },
   {
    "name": "Tom Sr (sue dad)",
    "nick": "Tom Sr",
-   "weeks": 15,
-   "correct": 143,
-   "chalk": 139,
-   "dogs": 25,
+   "weeks": 16,
+   "correct": 156,
+   "chalk": 153,
+   "dogs": 26,
    "dogsWon": 14,
    "wins": 0,
    "top5": 2,
-   "vsChalk": 4,
+   "vsChalk": 3,
    "me": false,
-   "rank": 4
+   "rank": 2
   },
   {
-   "name": "Amanda Ferguson",
-   "nick": "BAMF",
-   "weeks": 15,
-   "correct": 142,
-   "chalk": 139,
-   "dogs": 31,
-   "dogsWon": 17,
+   "name": "Tyler Harris",
+   "nick": "Harrisite",
+   "weeks": 16,
+   "correct": 155,
+   "chalk": 153,
+   "dogs": 34,
+   "dogsWon": 18,
+   "wins": 1,
+   "top5": 1,
+   "vsChalk": 2,
+   "me": false,
+   "rank": 6
+  },
+  {
+   "name": "Josh Colvenback",
+   "nick": "WhoDat",
+   "weeks": 16,
+   "correct": 155,
+   "chalk": 153,
+   "dogs": 27,
+   "dogsWon": 14,
    "wins": 0,
    "top5": 0,
-   "vsChalk": 3,
+   "vsChalk": 2,
+   "me": false,
+   "rank": 6
+  },
+  {
+   "name": "Dick Degroat",
+   "nick": "Bills Dad",
+   "weeks": 16,
+   "correct": 154,
+   "chalk": 153,
+   "dogs": 27,
+   "dogsWon": 14,
+   "wins": 0,
+   "top5": 1,
+   "vsChalk": 1,
+   "me": false,
+   "rank": 8
+  },
+  {
+   "name": "Ervin Funke",
+   "nick": "Swingin",
+   "weeks": 16,
+   "correct": 153,
+   "chalk": 153,
+   "dogs": 30,
+   "dogsWon": 15,
+   "wins": 0,
+   "top5": 1,
+   "vsChalk": 0,
+   "me": false,
+   "rank": 9
+  },
+  {
+   "name": "Allie Scuffil",
+   "nick": "Allie",
+   "weeks": 16,
+   "correct": 152,
+   "chalk": 153,
+   "dogs": 21,
+   "dogsWon": 10,
+   "wins": 0,
+   "top5": 0,
+   "vsChalk": -1,
    "me": false,
    "rank": 10
   },
   {
-   "name": "Dan Napadano",
-   "nick": "Nap",
-   "weeks": 15,
-   "correct": 142,
-   "chalk": 139,
-   "dogs": 33,
-   "dogsWon": 18,
+   "name": "Amanda Ferguson",
+   "nick": "BAMF",
+   "weeks": 16,
+   "correct": 152,
+   "chalk": 153,
+   "dogs": 35,
+   "dogsWon": 17,
    "wins": 0,
    "top5": 0,
-   "vsChalk": 3,
+   "vsChalk": -1,
    "me": false,
    "rank": 10
   },
   {
    "name": "Big Mike",
    "nick": "Big Mike 1",
-   "weeks": 15,
-   "correct": 141,
-   "chalk": 139,
-   "dogs": 21,
+   "weeks": 16,
+   "correct": 152,
+   "chalk": 153,
+   "dogs": 24,
    "dogsWon": 11,
    "wins": 0,
    "top5": 0,
-   "vsChalk": 2,
+   "vsChalk": -1,
    "me": false,
-   "rank": 12
+   "rank": 10
   },
   {
-   "name": "Allie Scuffil",
-   "nick": "Allie",
-   "weeks": 15,
-   "correct": 140,
-   "chalk": 139,
-   "dogs": 19,
-   "dogsWon": 10,
+   "name": null,
+   "nick": "Bryant Whittaker",
+   "weeks": 16,
+   "correct": 152,
+   "chalk": 153,
+   "dogs": 29,
+   "dogsWon": 14,
    "wins": 0,
    "top5": 0,
-   "vsChalk": 1,
+   "vsChalk": -1,
    "me": false,
-   "rank": 13
-  },
-  {
-   "name": "Jon Paul Jackson",
-   "nick": "Ball & Achane",
-   "weeks": 15,
-   "correct": 140,
-   "chalk": 139,
-   "dogs": 23,
-   "dogsWon": 12,
-   "wins": 0,
-   "top5": 0,
-   "vsChalk": 1,
-   "me": false,
-   "rank": 13
+   "rank": 10
   },
   {
    "name": "Patricia Vince",
    "nick": "Cryin Colts Fan",
-   "weeks": 15,
-   "correct": 140,
-   "chalk": 139,
-   "dogs": 23,
+   "weeks": 16,
+   "correct": 152,
+   "chalk": 153,
+   "dogs": 25,
    "dogsWon": 12,
    "wins": 0,
    "top5": 0,
-   "vsChalk": 1,
+   "vsChalk": -1,
    "me": false,
-   "rank": 13
+   "rank": 10
+  },
+  {
+   "name": "Andrea Weldemeyer",
+   "nick": "Hail Andi",
+   "weeks": 16,
+   "correct": 152,
+   "chalk": 153,
+   "dogs": 19,
+   "dogsWon": 8,
+   "wins": 0,
+   "top5": 0,
+   "vsChalk": -1,
+   "me": false,
+   "rank": 10
   },
   {
    "name": "Matt Bova",
    "nick": "Bova",
-   "weeks": 15,
-   "correct": 120,
-   "chalk": 139,
-   "dogs": 67,
-   "dogsWon": 24,
+   "weeks": 16,
+   "correct": 131,
+   "chalk": 153,
+   "dogs": 72,
+   "dogsWon": 25,
    "wins": 0,
    "top5": 0,
-   "vsChalk": -19,
+   "vsChalk": -22,
    "me": true,
-   "rank": 214
+   "rank": 206
   }
  ],
  "fieldSize": 289

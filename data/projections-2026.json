@@ -9,229 +9,53 @@
   "carryover": 0.4,
   "seed": "2025 final ratings (272 games), regressed 0.40"
  },
- "trainedOnThisSeason": 224,
- "ratingSpread": 16.2,
- "maxWinProb": 0.8819,
+ "trainedOnThisSeason": 240,
+ "ratingSpread": 17.04,
+ "maxWinProb": 0.8717,
  "ratings": {
-  "ARI": -8.57,
-  "ATL": -4.51,
-  "BAL": -2.82,
-  "BUF": 6.83,
-  "CAR": 1.44,
-  "CHI": 5.12,
-  "CIN": 2.26,
-  "CLE": -1.53,
-  "DAL": -1.42,
-  "DEN": 2.67,
-  "DET": 3.98,
-  "GB": 1.76,
-  "HOU": 2.0,
-  "IND": -3.28,
-  "JAC": 7.47,
-  "KC": 5.17,
-  "LAC": -5.26,
-  "LAR": 3.71,
-  "LV": -4.78,
-  "MIA": -7.79,
-  "MIN": 2.96,
-  "NE": 2.43,
-  "NO": -3.87,
-  "NYG": -1.5,
-  "NYJ": -2.74,
-  "PHI": -5.75,
-  "PIT": 1.0,
-  "SEA": 6.41,
-  "SF": 7.64,
-  "TB": -1.26,
-  "TEN": -5.71,
-  "WAS": -2.07
+  "ARI": -9.61,
+  "ATL": -5.43,
+  "BAL": -2.71,
+  "BUF": 6.97,
+  "CAR": 2.26,
+  "CHI": 4.95,
+  "CIN": 3.27,
+  "CLE": -1.51,
+  "DAL": -1.49,
+  "DEN": 2.53,
+  "DET": 3.94,
+  "GB": 1.97,
+  "HOU": 1.97,
+  "IND": -4.26,
+  "JAC": 7.43,
+  "KC": 5.76,
+  "LAC": -5.14,
+  "LAR": 3.53,
+  "LV": -4.6,
+  "MIA": -7.88,
+  "MIN": 2.1,
+  "NE": 0.46,
+  "NO": -2.75,
+  "NYG": -1.48,
+  "NYJ": -0.78,
+  "PHI": -5.77,
+  "PIT": 0.26,
+  "SEA": 6.43,
+  "SF": 6.94,
+  "TB": -0.23,
+  "TEN": -5.83,
+  "WAS": -1.31
  },
  "games": [
-  {
-   "id": "401873140",
-   "week": 16,
-   "date": "2026-12-25T01:15Z",
-   "home": "PHI",
-   "away": "HOU",
-   "projMargin": -5.15,
-   "homeWinProb": 0.3515,
-   "awayWinProb": 0.6485,
-   "source": "projected"
-  },
-  {
-   "id": "401873141",
-   "week": 16,
-   "date": "2026-12-25T18:00Z",
-   "home": "CHI",
-   "away": "GB",
-   "projMargin": 5.96,
-   "homeWinProb": 0.6706,
-   "awayWinProb": 0.3294,
-   "source": "projected"
-  },
-  {
-   "id": "401873142",
-   "week": 16,
-   "date": "2026-12-25T21:30Z",
-   "home": "DEN",
-   "away": "BUF",
-   "projMargin": -1.56,
-   "homeWinProb": 0.4541,
-   "awayWinProb": 0.5459,
-   "source": "projected"
-  },
-  {
-   "id": "401873143",
-   "week": 16,
-   "date": "2026-12-26T01:15Z",
-   "home": "SEA",
-   "away": "LAR",
-   "projMargin": 5.3,
-   "homeWinProb": 0.6527,
-   "awayWinProb": 0.3473,
-   "source": "projected"
-  },
-  {
-   "id": "401873145",
-   "week": 16,
-   "date": "2026-12-26T21:30Z",
-   "home": "IND",
-   "away": "CIN",
-   "projMargin": -2.93,
-   "homeWinProb": 0.414,
-   "awayWinProb": 0.586,
-   "source": "projected"
-  },
-  {
-   "id": "401873147",
-   "week": 16,
-   "date": "2026-12-27T01:00Z",
-   "home": "MIN",
-   "away": "WAS",
-   "projMargin": 7.63,
-   "homeWinProb": 0.7141,
-   "awayWinProb": 0.2859,
-   "source": "projected"
-  },
-  {
-   "id": "401873146",
-   "week": 16,
-   "date": "2026-12-27T18:00Z",
-   "home": "ATL",
-   "away": "TB",
-   "projMargin": -0.65,
-   "homeWinProb": 0.4809,
-   "awayWinProb": 0.5191,
-   "source": "projected"
-  },
-  {
-   "id": "401873150",
-   "week": 16,
-   "date": "2026-12-27T18:00Z",
-   "home": "MIA",
-   "away": "LAC",
-   "projMargin": 0.07,
-   "homeWinProb": 0.5021,
-   "awayWinProb": 0.4979,
-   "source": "projected"
-  },
-  {
-   "id": "401873148",
-   "week": 16,
-   "date": "2026-12-27T18:00Z",
-   "home": "NO",
-   "away": "ARI",
-   "projMargin": 7.29,
-   "homeWinProb": 0.7054,
-   "awayWinProb": 0.2946,
-   "source": "projected"
-  },
-  {
-   "id": "401873151",
-   "week": 16,
-   "date": "2026-12-27T18:00Z",
-   "home": "NYJ",
-   "away": "NE",
-   "projMargin": -2.57,
-   "homeWinProb": 0.4247,
-   "awayWinProb": 0.5753,
-   "source": "projected"
-  },
-  {
-   "id": "401873144",
-   "week": 16,
-   "date": "2026-12-27T18:00Z",
-   "home": "PIT",
-   "away": "CAR",
-   "projMargin": 2.16,
-   "homeWinProb": 0.5636,
-   "awayWinProb": 0.4364,
-   "source": "projected"
-  },
-  {
-   "id": "401873149",
-   "week": 16,
-   "date": "2026-12-27T18:00Z",
-   "home": "BAL",
-   "away": "CLE",
-   "projMargin": 1.31,
-   "homeWinProb": 0.5387,
-   "awayWinProb": 0.4613,
-   "source": "projected"
-  },
-  {
-   "id": "401873152",
-   "week": 16,
-   "date": "2026-12-27T21:05Z",
-   "home": "LV",
-   "away": "TEN",
-   "projMargin": 3.53,
-   "homeWinProb": 0.6031,
-   "awayWinProb": 0.3969,
-   "source": "projected"
-  },
-  {
-   "id": "401873153",
-   "week": 16,
-   "date": "2026-12-27T21:25Z",
-   "home": "KC",
-   "away": "SF",
-   "projMargin": 0.14,
-   "homeWinProb": 0.504,
-   "awayWinProb": 0.496,
-   "source": "projected"
-  },
-  {
-   "id": "401873154",
-   "week": 16,
-   "date": "2026-12-28T01:20Z",
-   "home": "DAL",
-   "away": "JAC",
-   "projMargin": -6.29,
-   "homeWinProb": 0.3206,
-   "awayWinProb": 0.6794,
-   "source": "projected"
-  },
-  {
-   "id": "401873155",
-   "week": 16,
-   "date": "2026-12-29T01:15Z",
-   "home": "DET",
-   "away": "NYG",
-   "projMargin": 8.08,
-   "homeWinProb": 0.7252,
-   "awayWinProb": 0.2748,
-   "source": "projected"
-  },
   {
    "id": "401873156",
    "week": 17,
    "date": "2027-01-01T01:15Z",
    "home": "CIN",
    "away": "BAL",
-   "projMargin": 7.68,
-   "homeWinProb": 0.7152,
-   "awayWinProb": 0.2848,
+   "projMargin": 8.58,
+   "homeWinProb": 0.7375,
+   "awayWinProb": 0.2625,
    "source": "projected"
   },
   {
@@ -240,9 +64,9 @@
    "date": "2027-01-02T21:30Z",
    "home": "JAC",
    "away": "WAS",
-   "projMargin": 12.14,
-   "homeWinProb": 0.8158,
-   "awayWinProb": 0.1842,
+   "projMargin": 11.34,
+   "homeWinProb": 0.7996,
+   "awayWinProb": 0.2004,
    "source": "projected"
   },
   {
@@ -251,9 +75,9 @@
    "date": "2027-01-03T01:00Z",
    "home": "LAC",
    "away": "KC",
-   "projMargin": -7.84,
-   "homeWinProb": 0.2808,
-   "awayWinProb": 0.7192,
+   "projMargin": -8.3,
+   "homeWinProb": 0.2694,
+   "awayWinProb": 0.7306,
    "source": "projected"
   },
   {
@@ -262,9 +86,9 @@
    "date": "2027-01-03T18:00Z",
    "home": "ATL",
    "away": "NO",
-   "projMargin": 1.97,
-   "homeWinProb": 0.5579,
-   "awayWinProb": 0.4421,
+   "projMargin": -0.08,
+   "homeWinProb": 0.4976,
+   "awayWinProb": 0.5024,
    "source": "projected"
   },
   {
@@ -273,9 +97,9 @@
    "date": "2027-01-03T18:00Z",
    "home": "CLE",
    "away": "IND",
-   "projMargin": 4.35,
-   "homeWinProb": 0.6262,
-   "awayWinProb": 0.3738,
+   "projMargin": 5.35,
+   "homeWinProb": 0.6539,
+   "awayWinProb": 0.3461,
    "source": "projected"
   },
   {
@@ -284,9 +108,9 @@
    "date": "2027-01-03T18:00Z",
    "home": "DAL",
    "away": "NYG",
-   "projMargin": 2.68,
-   "homeWinProb": 0.5786,
-   "awayWinProb": 0.4214,
+   "projMargin": 2.6,
+   "homeWinProb": 0.5762,
+   "awayWinProb": 0.4238,
    "source": "projected"
   },
   {
@@ -295,9 +119,9 @@
    "date": "2027-01-03T18:00Z",
    "home": "TEN",
    "away": "PIT",
-   "projMargin": -4.11,
-   "homeWinProb": 0.3805,
-   "awayWinProb": 0.6195,
+   "projMargin": -3.5,
+   "homeWinProb": 0.3978,
+   "awayWinProb": 0.6022,
    "source": "projected"
   },
   {
@@ -306,9 +130,9 @@
    "date": "2027-01-03T18:00Z",
    "home": "MIA",
    "away": "BUF",
-   "projMargin": -12.02,
-   "homeWinProb": 0.1866,
-   "awayWinProb": 0.8134,
+   "projMargin": -12.25,
+   "homeWinProb": 0.1822,
+   "awayWinProb": 0.8178,
    "source": "projected"
   },
   {
@@ -317,9 +141,9 @@
    "date": "2027-01-03T18:00Z",
    "home": "NYJ",
    "away": "MIN",
-   "projMargin": -3.1,
-   "homeWinProb": 0.4092,
-   "awayWinProb": 0.5908,
+   "projMargin": -0.28,
+   "homeWinProb": 0.4917,
+   "awayWinProb": 0.5083,
    "source": "projected"
   },
   {
@@ -328,9 +152,9 @@
    "date": "2027-01-03T18:00Z",
    "home": "TB",
    "away": "LAR",
-   "projMargin": -2.37,
-   "homeWinProb": 0.4302,
-   "awayWinProb": 0.5698,
+   "projMargin": -1.16,
+   "homeWinProb": 0.4657,
+   "awayWinProb": 0.5343,
    "source": "projected"
   },
   {
@@ -339,9 +163,9 @@
    "date": "2027-01-03T18:00Z",
    "home": "CAR",
    "away": "SEA",
-   "projMargin": -2.37,
-   "homeWinProb": 0.4302,
-   "awayWinProb": 0.5698,
+   "projMargin": -1.57,
+   "homeWinProb": 0.4538,
+   "awayWinProb": 0.5462,
    "source": "projected"
   },
   {
@@ -350,9 +174,9 @@
    "date": "2027-01-03T21:05Z",
    "home": "ARI",
    "away": "LV",
-   "projMargin": -1.19,
-   "homeWinProb": 0.465,
-   "awayWinProb": 0.535,
+   "projMargin": -2.41,
+   "homeWinProb": 0.4292,
+   "awayWinProb": 0.5708,
    "source": "projected"
   },
   {
@@ -361,9 +185,9 @@
    "date": "2027-01-03T21:25Z",
    "home": "CHI",
    "away": "DET",
-   "projMargin": 3.74,
-   "homeWinProb": 0.609,
-   "awayWinProb": 0.391,
+   "projMargin": 3.6,
+   "homeWinProb": 0.6053,
+   "awayWinProb": 0.3947,
    "source": "projected"
   },
   {
@@ -372,9 +196,9 @@
    "date": "2027-01-03T21:25Z",
    "home": "SF",
    "away": "PHI",
-   "projMargin": 15.99,
-   "homeWinProb": 0.8819,
-   "awayWinProb": 0.1181,
+   "projMargin": 15.31,
+   "homeWinProb": 0.8717,
+   "awayWinProb": 0.1283,
    "source": "projected"
   },
   {
@@ -383,9 +207,9 @@
    "date": "2027-01-04T01:20Z",
    "home": "NE",
    "away": "DEN",
-   "projMargin": 2.35,
-   "homeWinProb": 0.5692,
-   "awayWinProb": 0.4308,
+   "projMargin": 0.53,
+   "homeWinProb": 0.5157,
+   "awayWinProb": 0.4843,
    "source": "projected"
   },
   {
@@ -394,9 +218,9 @@
    "date": "2027-01-05T01:15Z",
    "home": "GB",
    "away": "HOU",
-   "projMargin": 2.36,
-   "homeWinProb": 0.5694,
-   "awayWinProb": 0.4306,
+   "projMargin": 2.6,
+   "homeWinProb": 0.5764,
+   "awayWinProb": 0.4236,
    "source": "projected"
   },
   {
@@ -405,9 +229,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "BUF",
    "away": "NYJ",
-   "projMargin": 12.17,
-   "homeWinProb": 0.8163,
-   "awayWinProb": 0.1837,
+   "projMargin": 10.35,
+   "homeWinProb": 0.7783,
+   "awayWinProb": 0.2217,
    "source": "projected"
   },
   {
@@ -416,9 +240,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "CIN",
    "away": "CLE",
-   "projMargin": 6.39,
-   "homeWinProb": 0.682,
-   "awayWinProb": 0.318,
+   "projMargin": 7.38,
+   "homeWinProb": 0.7077,
+   "awayWinProb": 0.2923,
    "source": "projected"
   },
   {
@@ -427,9 +251,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "DEN",
    "away": "LAC",
-   "projMargin": 10.54,
-   "homeWinProb": 0.7825,
-   "awayWinProb": 0.2175,
+   "projMargin": 10.27,
+   "homeWinProb": 0.7766,
+   "awayWinProb": 0.2234,
    "source": "projected"
   },
   {
@@ -438,9 +262,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "GB",
    "away": "DET",
-   "projMargin": 0.38,
-   "homeWinProb": 0.5111,
-   "awayWinProb": 0.4889,
+   "projMargin": 0.63,
+   "homeWinProb": 0.5187,
+   "awayWinProb": 0.4813,
    "source": "projected"
   },
   {
@@ -449,9 +273,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "IND",
    "away": "JAC",
-   "projMargin": -8.15,
-   "homeWinProb": 0.2731,
-   "awayWinProb": 0.7269,
+   "projMargin": -9.09,
+   "homeWinProb": 0.2503,
+   "awayWinProb": 0.7497,
    "source": "projected"
   },
   {
@@ -460,9 +284,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "KC",
    "away": "LV",
-   "projMargin": 12.55,
-   "homeWinProb": 0.8238,
-   "awayWinProb": 0.1762,
+   "projMargin": 12.96,
+   "homeWinProb": 0.8314,
+   "awayWinProb": 0.1686,
    "source": "projected"
   },
   {
@@ -471,9 +295,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "LAR",
    "away": "SEA",
-   "projMargin": -0.1,
-   "homeWinProb": 0.497,
-   "awayWinProb": 0.503,
+   "projMargin": -0.29,
+   "homeWinProb": 0.4914,
+   "awayWinProb": 0.5086,
    "source": "projected"
   },
   {
@@ -482,9 +306,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "MIN",
    "away": "CHI",
-   "projMargin": 0.44,
-   "homeWinProb": 0.5131,
-   "awayWinProb": 0.4869,
+   "projMargin": -0.25,
+   "homeWinProb": 0.4927,
+   "awayWinProb": 0.5073,
    "source": "projected"
   },
   {
@@ -493,9 +317,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "NE",
    "away": "MIA",
-   "projMargin": 12.82,
-   "homeWinProb": 0.8288,
-   "awayWinProb": 0.1712,
+   "projMargin": 10.95,
+   "homeWinProb": 0.7913,
+   "awayWinProb": 0.2087,
    "source": "projected"
   },
   {
@@ -504,9 +328,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "NO",
    "away": "TB",
-   "projMargin": -0.01,
-   "homeWinProb": 0.4997,
-   "awayWinProb": 0.5003,
+   "projMargin": 0.08,
+   "homeWinProb": 0.5024,
+   "awayWinProb": 0.4976,
    "source": "projected"
   },
   {
@@ -515,9 +339,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "NYG",
    "away": "PHI",
-   "projMargin": 6.85,
-   "homeWinProb": 0.6942,
-   "awayWinProb": 0.3058,
+   "projMargin": 6.89,
+   "homeWinProb": 0.6952,
+   "awayWinProb": 0.3048,
    "source": "projected"
   },
   {
@@ -526,9 +350,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "ARI",
    "away": "SF",
-   "projMargin": -13.6,
-   "homeWinProb": 0.1568,
-   "awayWinProb": 0.8432,
+   "projMargin": -13.95,
+   "homeWinProb": 0.1507,
+   "awayWinProb": 0.8493,
    "source": "projected"
   },
   {
@@ -537,9 +361,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "WAS",
    "away": "DAL",
-   "projMargin": 1.95,
-   "homeWinProb": 0.5574,
-   "awayWinProb": 0.4426,
+   "projMargin": 2.78,
+   "homeWinProb": 0.5815,
+   "awayWinProb": 0.4185,
    "source": "projected"
   },
   {
@@ -548,9 +372,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "CAR",
    "away": "ATL",
-   "projMargin": 8.54,
-   "homeWinProb": 0.7366,
-   "awayWinProb": 0.2634,
+   "projMargin": 10.29,
+   "homeWinProb": 0.777,
+   "awayWinProb": 0.223,
    "source": "projected"
   },
   {
@@ -559,9 +383,9 @@
    "date": "2027-01-10T05:00Z",
    "home": "BAL",
    "away": "PIT",
-   "projMargin": -1.21,
-   "homeWinProb": 0.4642,
-   "awayWinProb": 0.5358,
+   "projMargin": -0.38,
+   "homeWinProb": 0.4888,
+   "awayWinProb": 0.5112,
    "source": "projected"
   },
   {
@@ -570,844 +394,652 @@
    "date": "2027-01-10T05:00Z",
    "home": "HOU",
    "away": "TEN",
-   "projMargin": 10.31,
-   "homeWinProb": 0.7774,
-   "awayWinProb": 0.2226,
+   "projMargin": 10.41,
+   "homeWinProb": 0.7796,
+   "awayWinProb": 0.2204,
    "source": "projected"
   }
  ],
  "teamOutlook": {
   "ARI": {
-   "rating": -8.57,
+   "rating": -9.61,
    "byeWeek": 14,
    "games": [
-    {
-     "week": 16,
-     "opp": "NO",
-     "home": false,
-     "winProb": 0.2946
-    },
     {
      "week": 17,
      "opp": "LV",
      "home": true,
-     "winProb": 0.465
+     "winProb": 0.4292
     },
     {
      "week": 18,
      "opp": "SF",
      "home": true,
-     "winProb": 0.1568
+     "winProb": 0.1507
     }
    ],
    "bestWeek": 17,
-   "bestWinProb": 0.465
+   "bestWinProb": 0.4292
   },
   "ATL": {
-   "rating": -4.51,
+   "rating": -5.43,
    "byeWeek": 11,
    "games": [
-    {
-     "week": 16,
-     "opp": "TB",
-     "home": true,
-     "winProb": 0.4809
-    },
     {
      "week": 17,
      "opp": "NO",
      "home": true,
-     "winProb": 0.5579
+     "winProb": 0.4976
     },
     {
      "week": 18,
      "opp": "CAR",
      "home": false,
-     "winProb": 0.2634
+     "winProb": 0.223
     }
    ],
    "bestWeek": 17,
-   "bestWinProb": 0.5579
+   "bestWinProb": 0.4976
   },
   "BAL": {
-   "rating": -2.82,
+   "rating": -2.71,
    "byeWeek": 13,
    "games": [
-    {
-     "week": 16,
-     "opp": "CLE",
-     "home": true,
-     "winProb": 0.5387
-    },
     {
      "week": 17,
      "opp": "CIN",
      "home": false,
-     "winProb": 0.2848
+     "winProb": 0.2625
     },
     {
      "week": 18,
      "opp": "PIT",
      "home": true,
-     "winProb": 0.4642
+     "winProb": 0.4888
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.5387
+   "bestWeek": 18,
+   "bestWinProb": 0.4888
   },
   "BUF": {
-   "rating": 6.83,
+   "rating": 6.97,
    "byeWeek": 7,
    "games": [
-    {
-     "week": 16,
-     "opp": "DEN",
-     "home": false,
-     "winProb": 0.5459
-    },
     {
      "week": 17,
      "opp": "MIA",
      "home": false,
-     "winProb": 0.8134
+     "winProb": 0.8178
     },
     {
      "week": 18,
      "opp": "NYJ",
      "home": true,
-     "winProb": 0.8163
+     "winProb": 0.7783
     }
    ],
-   "bestWeek": 18,
-   "bestWinProb": 0.8163
+   "bestWeek": 17,
+   "bestWinProb": 0.8178
   },
   "CAR": {
-   "rating": 1.44,
+   "rating": 2.26,
    "byeWeek": 5,
    "games": [
-    {
-     "week": 16,
-     "opp": "PIT",
-     "home": false,
-     "winProb": 0.4364
-    },
     {
      "week": 17,
      "opp": "SEA",
      "home": true,
-     "winProb": 0.4302
+     "winProb": 0.4538
     },
     {
      "week": 18,
      "opp": "ATL",
      "home": true,
-     "winProb": 0.7366
+     "winProb": 0.777
     }
    ],
    "bestWeek": 18,
-   "bestWinProb": 0.7366
+   "bestWinProb": 0.777
   },
   "CHI": {
-   "rating": 5.12,
+   "rating": 4.95,
    "byeWeek": 10,
    "games": [
-    {
-     "week": 16,
-     "opp": "GB",
-     "home": true,
-     "winProb": 0.6706
-    },
     {
      "week": 17,
      "opp": "DET",
      "home": true,
-     "winProb": 0.609
+     "winProb": 0.6053
     },
     {
      "week": 18,
      "opp": "MIN",
      "home": false,
-     "winProb": 0.4869
+     "winProb": 0.5073
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.6706
+   "bestWeek": 17,
+   "bestWinProb": 0.6053
   },
   "CIN": {
-   "rating": 2.26,
+   "rating": 3.27,
    "byeWeek": 6,
    "games": [
-    {
-     "week": 16,
-     "opp": "IND",
-     "home": false,
-     "winProb": 0.586
-    },
     {
      "week": 17,
      "opp": "BAL",
      "home": true,
-     "winProb": 0.7152
+     "winProb": 0.7375
     },
     {
      "week": 18,
      "opp": "CLE",
      "home": true,
-     "winProb": 0.682
+     "winProb": 0.7077
     }
    ],
    "bestWeek": 17,
-   "bestWinProb": 0.7152
+   "bestWinProb": 0.7375
   },
   "CLE": {
-   "rating": -1.53,
+   "rating": -1.51,
    "byeWeek": 11,
    "games": [
-    {
-     "week": 16,
-     "opp": "BAL",
-     "home": false,
-     "winProb": 0.4613
-    },
     {
      "week": 17,
      "opp": "IND",
      "home": true,
-     "winProb": 0.6262
+     "winProb": 0.6539
     },
     {
      "week": 18,
      "opp": "CIN",
      "home": false,
-     "winProb": 0.318
+     "winProb": 0.2923
     }
    ],
    "bestWeek": 17,
-   "bestWinProb": 0.6262
+   "bestWinProb": 0.6539
   },
   "DAL": {
-   "rating": -1.42,
+   "rating": -1.49,
    "byeWeek": 14,
    "games": [
     {
-     "week": 16,
-     "opp": "JAC",
-     "home": true,
-     "winProb": 0.3206
-    },
-    {
      "week": 17,
      "opp": "NYG",
      "home": true,
-     "winProb": 0.5786
+     "winProb": 0.5762
     },
     {
      "week": 18,
      "opp": "WAS",
      "home": false,
-     "winProb": 0.4426
+     "winProb": 0.4185
     }
    ],
    "bestWeek": 17,
-   "bestWinProb": 0.5786
+   "bestWinProb": 0.5762
   },
   "DEN": {
-   "rating": 2.67,
+   "rating": 2.53,
    "byeWeek": 10,
    "games": [
-    {
-     "week": 16,
-     "opp": "BUF",
-     "home": true,
-     "winProb": 0.4541
-    },
     {
      "week": 17,
      "opp": "NE",
      "home": false,
-     "winProb": 0.4308
+     "winProb": 0.4843
     },
     {
      "week": 18,
      "opp": "LAC",
      "home": true,
-     "winProb": 0.7825
+     "winProb": 0.7766
     }
    ],
    "bestWeek": 18,
-   "bestWinProb": 0.7825
+   "bestWinProb": 0.7766
   },
   "DET": {
-   "rating": 3.98,
+   "rating": 3.94,
    "byeWeek": 6,
    "games": [
-    {
-     "week": 16,
-     "opp": "NYG",
-     "home": true,
-     "winProb": 0.7252
-    },
     {
      "week": 17,
      "opp": "CHI",
      "home": false,
-     "winProb": 0.391
+     "winProb": 0.3947
     },
     {
      "week": 18,
      "opp": "GB",
      "home": false,
-     "winProb": 0.4889
+     "winProb": 0.4813
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.7252
+   "bestWeek": 18,
+   "bestWinProb": 0.4813
   },
   "GB": {
-   "rating": 1.76,
+   "rating": 1.97,
    "byeWeek": 11,
    "games": [
-    {
-     "week": 16,
-     "opp": "CHI",
-     "home": false,
-     "winProb": 0.3294
-    },
     {
      "week": 17,
      "opp": "HOU",
      "home": true,
-     "winProb": 0.5694
+     "winProb": 0.5764
     },
     {
      "week": 18,
      "opp": "DET",
      "home": true,
-     "winProb": 0.5111
+     "winProb": 0.5187
     }
    ],
    "bestWeek": 17,
-   "bestWinProb": 0.5694
+   "bestWinProb": 0.5764
   },
   "HOU": {
-   "rating": 2.0,
+   "rating": 1.97,
    "byeWeek": 8,
    "games": [
-    {
-     "week": 16,
-     "opp": "PHI",
-     "home": false,
-     "winProb": 0.6485
-    },
     {
      "week": 17,
      "opp": "GB",
      "home": false,
-     "winProb": 0.4306
+     "winProb": 0.4236
     },
     {
      "week": 18,
      "opp": "TEN",
      "home": true,
-     "winProb": 0.7774
+     "winProb": 0.7796
     }
    ],
    "bestWeek": 18,
-   "bestWinProb": 0.7774
+   "bestWinProb": 0.7796
   },
   "IND": {
-   "rating": -3.28,
+   "rating": -4.26,
    "byeWeek": 13,
    "games": [
-    {
-     "week": 16,
-     "opp": "CIN",
-     "home": true,
-     "winProb": 0.414
-    },
     {
      "week": 17,
      "opp": "CLE",
      "home": false,
-     "winProb": 0.3738
+     "winProb": 0.3461
     },
     {
      "week": 18,
      "opp": "JAC",
      "home": true,
-     "winProb": 0.2731
+     "winProb": 0.2503
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.414
+   "bestWeek": 17,
+   "bestWinProb": 0.3461
   },
   "JAC": {
-   "rating": 7.47,
+   "rating": 7.43,
    "byeWeek": 7,
    "games": [
-    {
-     "week": 16,
-     "opp": "DAL",
-     "home": false,
-     "winProb": 0.6794
-    },
     {
      "week": 17,
      "opp": "WAS",
      "home": true,
-     "winProb": 0.8158
+     "winProb": 0.7996
     },
     {
      "week": 18,
      "opp": "IND",
      "home": false,
-     "winProb": 0.7269
+     "winProb": 0.7497
     }
    ],
    "bestWeek": 17,
-   "bestWinProb": 0.8158
+   "bestWinProb": 0.7996
   },
   "KC": {
-   "rating": 5.17,
+   "rating": 5.76,
    "byeWeek": 5,
    "games": [
-    {
-     "week": 16,
-     "opp": "SF",
-     "home": true,
-     "winProb": 0.504
-    },
     {
      "week": 17,
      "opp": "LAC",
      "home": false,
-     "winProb": 0.7192
+     "winProb": 0.7306
     },
     {
      "week": 18,
      "opp": "LV",
      "home": true,
-     "winProb": 0.8238
+     "winProb": 0.8314
     }
    ],
    "bestWeek": 18,
-   "bestWinProb": 0.8238
+   "bestWinProb": 0.8314
   },
   "LAC": {
-   "rating": -5.26,
+   "rating": -5.14,
    "byeWeek": 7,
    "games": [
-    {
-     "week": 16,
-     "opp": "MIA",
-     "home": false,
-     "winProb": 0.4979
-    },
     {
      "week": 17,
      "opp": "KC",
      "home": true,
-     "winProb": 0.2808
+     "winProb": 0.2694
     },
     {
      "week": 18,
      "opp": "DEN",
      "home": false,
-     "winProb": 0.2175
+     "winProb": 0.2234
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.4979
+   "bestWeek": 17,
+   "bestWinProb": 0.2694
   },
   "LAR": {
-   "rating": 3.71,
+   "rating": 3.53,
    "byeWeek": 11,
    "games": [
-    {
-     "week": 16,
-     "opp": "SEA",
-     "home": false,
-     "winProb": 0.3473
-    },
     {
      "week": 17,
      "opp": "TB",
      "home": false,
-     "winProb": 0.5698
+     "winProb": 0.5343
     },
     {
      "week": 18,
      "opp": "SEA",
      "home": true,
-     "winProb": 0.497
+     "winProb": 0.4914
     }
    ],
    "bestWeek": 17,
-   "bestWinProb": 0.5698
+   "bestWinProb": 0.5343
   },
   "LV": {
-   "rating": -4.78,
+   "rating": -4.6,
    "byeWeek": 13,
    "games": [
-    {
-     "week": 16,
-     "opp": "TEN",
-     "home": true,
-     "winProb": 0.6031
-    },
     {
      "week": 17,
      "opp": "ARI",
      "home": false,
-     "winProb": 0.535
+     "winProb": 0.5708
     },
     {
      "week": 18,
      "opp": "KC",
      "home": false,
-     "winProb": 0.1762
+     "winProb": 0.1686
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.6031
+   "bestWeek": 17,
+   "bestWinProb": 0.5708
   },
   "MIA": {
-   "rating": -7.79,
+   "rating": -7.88,
    "byeWeek": 6,
    "games": [
-    {
-     "week": 16,
-     "opp": "LAC",
-     "home": true,
-     "winProb": 0.5021
-    },
     {
      "week": 17,
      "opp": "BUF",
      "home": true,
-     "winProb": 0.1866
+     "winProb": 0.1822
     },
     {
      "week": 18,
      "opp": "NE",
      "home": false,
-     "winProb": 0.1712
+     "winProb": 0.2087
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.5021
+   "bestWeek": 18,
+   "bestWinProb": 0.2087
   },
   "MIN": {
-   "rating": 2.96,
+   "rating": 2.1,
    "byeWeek": 6,
    "games": [
-    {
-     "week": 16,
-     "opp": "WAS",
-     "home": true,
-     "winProb": 0.7141
-    },
     {
      "week": 17,
      "opp": "NYJ",
      "home": false,
-     "winProb": 0.5908
+     "winProb": 0.5083
     },
     {
      "week": 18,
      "opp": "CHI",
      "home": true,
-     "winProb": 0.5131
+     "winProb": 0.4927
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.7141
+   "bestWeek": 17,
+   "bestWinProb": 0.5083
   },
   "NE": {
-   "rating": 2.43,
+   "rating": 0.46,
    "byeWeek": 11,
    "games": [
-    {
-     "week": 16,
-     "opp": "NYJ",
-     "home": false,
-     "winProb": 0.5753
-    },
     {
      "week": 17,
      "opp": "DEN",
      "home": true,
-     "winProb": 0.5692
+     "winProb": 0.5157
     },
     {
      "week": 18,
      "opp": "MIA",
      "home": true,
-     "winProb": 0.8288
+     "winProb": 0.7913
     }
    ],
    "bestWeek": 18,
-   "bestWinProb": 0.8288
+   "bestWinProb": 0.7913
   },
   "NO": {
-   "rating": -3.87,
+   "rating": -2.75,
    "byeWeek": 8,
    "games": [
-    {
-     "week": 16,
-     "opp": "ARI",
-     "home": true,
-     "winProb": 0.7054
-    },
     {
      "week": 17,
      "opp": "ATL",
      "home": false,
-     "winProb": 0.4421
+     "winProb": 0.5024
     },
     {
      "week": 18,
      "opp": "TB",
      "home": true,
-     "winProb": 0.4997
+     "winProb": 0.5024
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.7054
+   "bestWeek": 17,
+   "bestWinProb": 0.5024
   },
   "NYG": {
-   "rating": -1.5,
+   "rating": -1.48,
    "byeWeek": 8,
    "games": [
-    {
-     "week": 16,
-     "opp": "DET",
-     "home": false,
-     "winProb": 0.2748
-    },
     {
      "week": 17,
      "opp": "DAL",
      "home": false,
-     "winProb": 0.4214
+     "winProb": 0.4238
     },
     {
      "week": 18,
      "opp": "PHI",
      "home": true,
-     "winProb": 0.6942
+     "winProb": 0.6952
     }
    ],
    "bestWeek": 18,
-   "bestWinProb": 0.6942
+   "bestWinProb": 0.6952
   },
   "NYJ": {
-   "rating": -2.74,
+   "rating": -0.78,
    "byeWeek": 13,
    "games": [
-    {
-     "week": 16,
-     "opp": "NE",
-     "home": true,
-     "winProb": 0.4247
-    },
     {
      "week": 17,
      "opp": "MIN",
      "home": true,
-     "winProb": 0.4092
+     "winProb": 0.4917
     },
     {
      "week": 18,
      "opp": "BUF",
      "home": false,
-     "winProb": 0.1837
+     "winProb": 0.2217
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.4247
+   "bestWeek": 17,
+   "bestWinProb": 0.4917
   },
   "PHI": {
-   "rating": -5.75,
+   "rating": -5.77,
    "byeWeek": 10,
    "games": [
-    {
-     "week": 16,
-     "opp": "HOU",
-     "home": true,
-     "winProb": 0.3515
-    },
     {
      "week": 17,
      "opp": "SF",
      "home": false,
-     "winProb": 0.1181
+     "winProb": 0.1283
     },
     {
      "week": 18,
      "opp": "NYG",
      "home": false,
-     "winProb": 0.3058
+     "winProb": 0.3048
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.3515
+   "bestWeek": 18,
+   "bestWinProb": 0.3048
   },
   "PIT": {
-   "rating": 1.0,
+   "rating": 0.26,
    "byeWeek": 9,
    "games": [
-    {
-     "week": 16,
-     "opp": "CAR",
-     "home": true,
-     "winProb": 0.5636
-    },
     {
      "week": 17,
      "opp": "TEN",
      "home": false,
-     "winProb": 0.6195
+     "winProb": 0.6022
     },
     {
      "week": 18,
      "opp": "BAL",
      "home": false,
-     "winProb": 0.5358
+     "winProb": 0.5112
     }
    ],
    "bestWeek": 17,
-   "bestWinProb": 0.6195
+   "bestWinProb": 0.6022
   },
   "SEA": {
-   "rating": 6.41,
+   "rating": 6.43,
    "byeWeek": 11,
    "games": [
-    {
-     "week": 16,
-     "opp": "LAR",
-     "home": true,
-     "winProb": 0.6527
-    },
     {
      "week": 17,
      "opp": "CAR",
      "home": false,
-     "winProb": 0.5698
+     "winProb": 0.5462
     },
     {
      "week": 18,
      "opp": "LAR",
      "home": false,
-     "winProb": 0.503
+     "winProb": 0.5086
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.6527
+   "bestWeek": 17,
+   "bestWinProb": 0.5462
   },
   "SF": {
-   "rating": 7.64,
+   "rating": 6.94,
    "byeWeek": 8,
    "games": [
-    {
-     "week": 16,
-     "opp": "KC",
-     "home": false,
-     "winProb": 0.496
-    },
     {
      "week": 17,
      "opp": "PHI",
      "home": true,
-     "winProb": 0.8819
+     "winProb": 0.8717
     },
     {
      "week": 18,
      "opp": "ARI",
      "home": false,
-     "winProb": 0.8432
+     "winProb": 0.8493
     }
    ],
    "bestWeek": 17,
-   "bestWinProb": 0.8819
+   "bestWinProb": 0.8717
   },
   "TB": {
-   "rating": -1.26,
+   "rating": -0.23,
    "byeWeek": 10,
    "games": [
-    {
-     "week": 16,
-     "opp": "ATL",
-     "home": false,
-     "winProb": 0.5191
-    },
     {
      "week": 17,
      "opp": "LAR",
      "home": true,
-     "winProb": 0.4302
+     "winProb": 0.4657
     },
     {
      "week": 18,
      "opp": "NO",
      "home": false,
-     "winProb": 0.5003
+     "winProb": 0.4976
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.5191
+   "bestWeek": 18,
+   "bestWinProb": 0.4976
   },
   "TEN": {
-   "rating": -5.71,
+   "rating": -5.83,
    "byeWeek": 9,
    "games": [
-    {
-     "week": 16,
-     "opp": "LV",
-     "home": false,
-     "winProb": 0.3969
-    },
     {
      "week": 17,
      "opp": "PIT",
      "home": true,
-     "winProb": 0.3805
+     "winProb": 0.3978
     },
     {
      "week": 18,
      "opp": "HOU",
      "home": false,
-     "winProb": 0.2226
+     "winProb": 0.2204
     }
    ],
-   "bestWeek": 16,
-   "bestWinProb": 0.3969
+   "bestWeek": 17,
+   "bestWinProb": 0.3978
   },
   "WAS": {
-   "rating": -2.07,
+   "rating": -1.31,
    "byeWeek": 7,
    "games": [
-    {
-     "week": 16,
-     "opp": "MIN",
-     "home": false,
-     "winProb": 0.2859
-    },
     {
      "week": 17,
      "opp": "JAC",
      "home": false,
-     "winProb": 0.1842
+     "winProb": 0.2004
     },
     {
      "week": 18,
      "opp": "DAL",
      "home": true,
-     "winProb": 0.5574
+     "winProb": 0.5815
     }
    ],
    "bestWeek": 18,
-   "bestWinProb": 0.5574
+   "bestWinProb": 0.5815
   }
  }
 }
