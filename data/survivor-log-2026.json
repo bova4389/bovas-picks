@@ -572,6 +572,32 @@
           "teamsLeft": 17
         }
       ]
+    },
+    "17": {
+      "week": 17,
+      "builtAt": "2026-12-29T21:12:13.143Z",
+      "oddsFetchedAt": "2026-12-29T21:12:06.987804+00:00",
+      "confidence": "provisional",
+      "exposure": {
+        "tickets": 1,
+        "games": 1,
+        "pAllLose": 0.2944
+      },
+      "picks": [
+        {
+          "pool": "deadpool",
+          "team": "LV",
+          "p": 0.7056,
+          "gap": 0,
+          "fvCost": -0.3588,
+          "share": null,
+          "basis": "win-probability",
+          "entrants": 20,
+          "swappedFrom": null,
+          "swapClause": null,
+          "teamsLeft": 16
+        }
+      ]
     }
   }
 }
