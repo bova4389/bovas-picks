@@ -1556,5 +1556,21 @@
   "totalBookCount": 9,
   "bucket": 1,
   "fetchedAt": "2026-12-29T21:12:06.987804+00:00"
+ },
+ {
+  "id": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
+  "commenceTime": "2027-01-03T18:01:00Z",
+  "home": "Tampa Bay Buccaneers",
+  "away": "Los Angeles Rams",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.3726,
+  "rawAwayProb": 0.668,
+  "homeWinProb": 0.3581,
+  "awayWinProb": 0.6419,
+  "vig": 0.0406,
+  "total": 40.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-30T20:46:07.284296+00:00"
  }
 ]
