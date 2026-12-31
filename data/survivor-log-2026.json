@@ -575,21 +575,21 @@
     },
     "17": {
       "week": 17,
-      "builtAt": "2026-12-31T09:33:17.318Z",
-      "oddsFetchedAt": "2026-12-31T09:33:12.845152+00:00",
+      "builtAt": "2026-12-31T18:51:46.237Z",
+      "oddsFetchedAt": "2026-12-31T18:51:42.251748+00:00",
       "confidence": "firming",
       "exposure": {
         "tickets": 1,
         "games": 1,
-        "pAllLose": 0.2977
+        "pAllLose": 0.2882
       },
       "picks": [
         {
           "pool": "deadpool",
-          "team": "LV",
-          "p": 0.7023,
+          "team": "CLE",
+          "p": 0.7118,
           "gap": 0,
-          "fvCost": -0.4022,
+          "fvCost": -0.3616,
           "share": null,
           "basis": "win-probability",
           "entrants": 20,

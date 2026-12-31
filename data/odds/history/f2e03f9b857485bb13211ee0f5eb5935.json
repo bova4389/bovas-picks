@@ -1780,5 +1780,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-31T09:33:12.845152+00:00"
+ },
+ {
+  "id": "f2e03f9b857485bb13211ee0f5eb5935",
+  "commenceTime": "2027-01-03T18:01:00Z",
+  "home": "Cleveland Browns",
+  "away": "Indianapolis Colts",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.7417,
+  "rawAwayProb": 0.3003,
+  "homeWinProb": 0.7118,
+  "awayWinProb": 0.2882,
+  "vig": 0.042,
+  "total": 41.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-31T18:51:42.251748+00:00"
  }
 ]
