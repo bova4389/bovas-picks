@@ -1764,5 +1764,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2026-12-30T20:46:07.284296+00:00"
+ },
+ {
+  "id": "67d842cb73300ef923959105698b63bb",
+  "commenceTime": "2027-01-03T01:01:00Z",
+  "home": "Los Angeles Chargers",
+  "away": "Kansas City Chiefs",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.2435,
+  "rawAwayProb": 0.7988,
+  "homeWinProb": 0.2336,
+  "awayWinProb": 0.7664,
+  "vig": 0.0423,
+  "total": 43.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2026-12-31T09:33:12.845152+00:00"
  }
 ]

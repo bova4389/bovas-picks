@@ -575,19 +575,19 @@
     },
     "17": {
       "week": 17,
-      "builtAt": "2026-12-30T20:46:14.114Z",
-      "oddsFetchedAt": "2026-12-30T20:46:07.284296+00:00",
-      "confidence": "provisional",
+      "builtAt": "2026-12-31T09:33:17.318Z",
+      "oddsFetchedAt": "2026-12-31T09:33:12.845152+00:00",
+      "confidence": "firming",
       "exposure": {
         "tickets": 1,
         "games": 1,
-        "pAllLose": 0.296
+        "pAllLose": 0.2977
       },
       "picks": [
         {
           "pool": "deadpool",
           "team": "LV",
-          "p": 0.704,
+          "p": 0.7023,
           "gap": 0,
           "fvCost": -0.4022,
           "share": null,
