@@ -1828,5 +1828,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2027-01-01T09:53:46.698556+00:00"
+ },
+ {
+  "id": "c8945d476449633912cf51a346ac98ca",
+  "commenceTime": "2027-01-03T18:01:00Z",
+  "home": "Dallas Cowboys",
+  "away": "New York Giants",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.6062,
+  "rawAwayProb": 0.4355,
+  "homeWinProb": 0.582,
+  "awayWinProb": 0.418,
+  "vig": 0.0416,
+  "total": 53.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2027-01-01T18:53:52.755691+00:00"
  }
 ]
