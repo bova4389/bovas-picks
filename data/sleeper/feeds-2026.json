@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-31T21:02:23.974Z",
+ "generated": "2027-01-01T07:39:35.810Z",
  "pools": {
   "1400514368084451328": {
    "year": 2026,
@@ -991,7 +991,7 @@
    "source": "sleeper",
    "leagueId": "1400514368084451328",
    "leagueName": "Deadpool",
-   "fetchedAt": 1798750943741,
+   "fetchedAt": 1798789175592,
    "settings": {
     "revivesAllowed": 2,
     "picksPerTeam": 1,
@@ -2247,10 +2247,15 @@
      "entrants": 18
     },
     "17": {
-     "rows": [],
-     "submitted": 68,
-     "revealed": 0,
-     "locked": 68,
+     "rows": [
+      {
+       "team": "CIN",
+       "count": 12
+      }
+     ],
+     "submitted": 92,
+     "revealed": 12,
+     "locked": 80,
      "entrants": 18
     }
    },
@@ -2420,6 +2425,9 @@
        "LAC",
        "HOU",
        "CAR"
+      ],
+      "17": [
+       "CIN"
       ]
      },
      "tiebreakers": {
@@ -2662,6 +2670,9 @@
        "NO",
        "LV",
        "HOU"
+      ],
+      "17": [
+       "CIN"
       ]
      },
      "tiebreakers": {
@@ -2887,6 +2898,9 @@
        "NE",
        "HOU",
        "SEA"
+      ],
+      "17": [
+       "CIN"
       ]
      },
      "tiebreakers": {
@@ -3137,6 +3151,9 @@
        "MIN",
        "NO",
        "SEA"
+      ],
+      "17": [
+       "CIN"
       ]
      },
      "tiebreakers": {
@@ -3379,6 +3396,9 @@
        "LV",
        "HOU",
        "CAR"
+      ],
+      "17": [
+       "CIN"
       ]
      },
      "tiebreakers": {
@@ -3619,6 +3639,9 @@
        "NO",
        "HOU",
        "CAR"
+      ],
+      "17": [
+       "CIN"
       ]
      },
      "tiebreakers": {
@@ -4786,6 +4809,9 @@
        "MIN",
        "NO",
        "LV"
+      ],
+      "17": [
+       "CIN"
       ]
      },
      "tiebreakers": {
@@ -5428,6 +5454,9 @@
        "MIN",
        "NO",
        "HOU"
+      ],
+      "17": [
+       "CIN"
       ]
      },
      "tiebreakers": {
@@ -5678,6 +5707,9 @@
        "MIN",
        "NO",
        "HOU"
+      ],
+      "17": [
+       "CIN"
       ]
      },
      "tiebreakers": {
@@ -5918,6 +5950,9 @@
        "LV",
        "HOU",
        "SEA"
+      ],
+      "17": [
+       "CIN"
       ]
      },
      "tiebreakers": {
@@ -6168,6 +6203,9 @@
        "MIN",
        "NO",
        "HOU"
+      ],
+      "17": [
+       "CIN"
       ]
      },
      "tiebreakers": {
@@ -6413,6 +6451,9 @@
        "MIN",
        "CAR",
        "SEA"
+      ],
+      "17": [
+       "CIN"
       ]
      },
      "tiebreakers": {
@@ -6502,7 +6543,7 @@
    "source": "sleeper",
    "leagueId": "1400511807180828672",
    "leagueName": "Inifnity War",
-   "fetchedAt": 1798750943970,
+   "fetchedAt": 1798789175807,
    "settings": {
     "weeklyPickLimit": 8,
     "useConfidence": false,
