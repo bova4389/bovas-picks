@@ -1812,5 +1812,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2027-01-01T01:26:25.234075+00:00"
+ },
+ {
+  "id": "d0ffa5ed13cbd7610f9176041464404a",
+  "commenceTime": "2027-01-03T18:01:00Z",
+  "home": "Tennessee Titans",
+  "away": "Pittsburgh Steelers",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.4496,
+  "rawAwayProb": 0.5916,
+  "homeWinProb": 0.4318,
+  "awayWinProb": 0.5682,
+  "vig": 0.0412,
+  "total": 38.0,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2027-01-01T09:53:46.698556+00:00"
  }
 ]
