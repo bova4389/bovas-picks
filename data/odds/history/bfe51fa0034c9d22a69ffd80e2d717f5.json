@@ -1844,5 +1844,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2027-01-02T01:15:12.395991+00:00"
+ },
+ {
+  "id": "bfe51fa0034c9d22a69ffd80e2d717f5",
+  "commenceTime": "2027-01-03T18:01:00Z",
+  "home": "New York Jets",
+  "away": "Minnesota Vikings",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.3789,
+  "rawAwayProb": 0.6606,
+  "homeWinProb": 0.3645,
+  "awayWinProb": 0.6355,
+  "vig": 0.0395,
+  "total": 38.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2027-01-02T09:17:27.655910+00:00"
  }
 ]
