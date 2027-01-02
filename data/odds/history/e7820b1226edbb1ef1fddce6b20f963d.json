@@ -1652,5 +1652,21 @@
   "totalBookCount": 9,
   "bucket": 0,
   "fetchedAt": "2027-01-01T18:53:52.755691+00:00"
+ },
+ {
+  "id": "e7820b1226edbb1ef1fddce6b20f963d",
+  "commenceTime": "2027-01-03T21:26:00Z",
+  "home": "San Francisco 49ers",
+  "away": "Philadelphia Eagles",
+  "bookmakerCount": 9,
+  "rawHomeProb": 0.9417,
+  "rawAwayProb": 0.0997,
+  "homeWinProb": 0.9043,
+  "awayWinProb": 0.0957,
+  "vig": 0.0414,
+  "total": 38.5,
+  "totalBookCount": 9,
+  "bucket": 0,
+  "fetchedAt": "2027-01-02T01:15:12.395991+00:00"
  }
 ]
